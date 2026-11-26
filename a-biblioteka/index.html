@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>Strefa projektanta Schedpol</title>
+<!-- 24.11.2026: stary adres portalu przenosi na V2 z zachowaniem podstrony (katalog, produkt, akademia…). V1 = a-biblioteka/v1.html -->
+<script>
+(function () {
+  var h = location.hash || '', m = h.match(/^#\/([a-z]+)/), s = m ? m[1] : 'start';
+  var k = (h.match(/sek=([a-z]+)/) || [])[1], t;
+  if (s === 'start') t = k === 'cad' ? '../podstrony.html#/pliki' : '../index.html' + (k === 'kontakt' ? '#sek-kontakt' : '');
+  else t = '../podstrony.html' + h;
+  location.replace(t);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=../index.html"></noscript>
+</head>
+<body><p><a href="../index.html">Przejdź do Strefy projektanta Schedpol</a></p></body>
+</html>

@@ -1,0 +1,22 @@
+Narzędzia portalu Castorama (26.11.2026) — Python 3.12 (openpyxl, Pillow, PyMuPDF), Blender 5.2 dla modeli 3D.
+Materiały źródłowe: folder „20. Castorama - Portal\materiały” (ścieżki liczone względem portal\..\materiały).
+Klucz produktu: EAN (na castorama.pl „Kod produktu”). Ceny z cenników NIE trafiają do portalu.
+
+Kolejność odświeżania:
+  30_castorama_dane.py        -> assets\data.js (192 indeksy, 12 serii) z „Przegląd oferty\wsad excel do przegladu 2026.07-roboczy.xlsx”
+                                 (arkusze: oferta regularna / produkty Schedpol / kody marżowe). Gama pusta lub #N/A = „Zapytaj o dostępność”.
+  31_castorama_zdjecia.py     -> assets\img\ca-*, assets\img\rys\, assets\packshoty.js, assets\rysunki.js, img-manifest.json
+                                 (z „CASTORAMA — DLA MAGDY”; serie na kodach marżowych — zdjęcia serii katalogowych)
+  32_castorama_modele_3d.py   -> assets\cad\*, assets\modele3d.js (bryły serii katalogowych z bazy 3D Schedpol; mapa w data.js: pole geo)
+  16_rozmiary_plikow.py       -> assets\rozmiary.js (rozmiary plików do paczek ZIP)
+  18_slownik.py               -> assets\i18n-en.js (słownik PL→EN; kolumna RO w słowniku zostaje, nie jest generowana)
+  19_wersje_jezykowe.py       -> en\index.html, en\podstrony.html z v2\*.html (uruchamiać po każdej zmianie v2\*.html)
+  7_karty_pdf.py              -> assets\karty\Karta-produktu_<EAN>.pdf (wymaga podglądu „portal-castorama” na porcie 8768)
+  9_publikacja_github.py      -> folder „20. Castorama - Portal\github-portal-castorama” (repo Bartek-Schedpol/portal-projektanci-castorama);
+                                 potem git add -A, commit, push — TYLKO po „Tak, publikuj” użytkownika.
+
+Mapa serii Castoramy na serie katalogowe (modele 3D, zdjęcia serii na zamówienie) — decyzja użytkownika 26.11.2026:
+  Atla = Caspar New · Lena New = Competia New · Vina = Medium · Luma = Zefir · Persena = Grawello · Merida = Grando Plus · Orion = Regular Flow (model od użytkownika)
+  Minera / Minera Plus — bez przypisania (brak modelu 3D).
+  32_castorama_modele_3d.py [--plan]   -> assets\cad\* + assets\modele3d.js dla indeksów Castoramy (klucz EAN; baza brył czytana z folderu LM,
+                                            parametr --src); potem 16_rozmiary_plikow.py. Rendery kontrolne: 10c -> _kontrola_3d

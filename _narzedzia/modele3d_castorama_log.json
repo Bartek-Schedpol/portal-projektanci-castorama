@@ -1,0 +1,1219 @@
+{
+ "bryly": {
+  "Schedpol_Atla_80x80x4,5-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 27.0) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Atla_90x90x4,5-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 32.0) -> (30.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Atla_80x80x5-5k-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    5.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 80x80",
+    "odpływ (26.7, 26.7) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.62 cm (dno 2.47)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 117 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Atla_90x90x5-5k-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    5.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 2.26 cm (dno 2.11)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 116 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Atla_100x70x4,5-oN": {
+   "dims": [
+    70.0,
+    100.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 75x100 -> 70x100",
+    "odpływ (22.8, 37.0) -> (20.0, 35.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.35 cm (dno 2.20)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    20.0,
+    35.0
+   ]
+  },
+  "Schedpol_Atla_120x70x4,5-oN": {
+   "dims": [
+    70.0,
+    120.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 75x120 -> 70x120",
+    "odpływ (22.8, 47.0) -> (20.0, 45.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.34 cm (dno 2.19)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    20.0,
+    45.0
+   ]
+  },
+  "Schedpol_Atla_140x70x4,5-oN": {
+   "dims": [
+    70.0,
+    140.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 75x140 -> 70x140",
+    "odpływ (22.8, 57.0) -> (20.0, 55.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.34 cm (dno 2.19)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    20.0,
+    55.0
+   ]
+  },
+  "Schedpol_Atla_90x70x4,5-oN": {
+   "dims": [
+    70.0,
+    90.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 75x90 -> 70x90",
+    "odpływ (22.8, 32.0) -> (20.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.35 cm (dno 2.20)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    20.0,
+    30.0
+   ]
+  },
+  "Schedpol_Atla_100x80x4,5-oN": {
+   "dims": [
+    80.0,
+    100.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 37.0) -> (25.0, 35.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    35.0
+   ]
+  },
+  "Schedpol_Atla_120x80x4,5-oN": {
+   "dims": [
+    80.0,
+    120.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 47.0) -> (25.0, 45.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    45.0
+   ]
+  },
+  "Schedpol_Atla_140x80x4,5-oN": {
+   "dims": [
+    80.0,
+    140.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 57.0) -> (25.0, 55.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    55.0
+   ]
+  },
+  "Schedpol_Atla_90x80x4,5-oN": {
+   "dims": [
+    80.0,
+    90.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 32.0) -> (25.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    30.0
+   ]
+  },
+  "Schedpol_Atla_100x90x4,5-oN": {
+   "dims": [
+    90.0,
+    100.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 37.0) -> (30.0, 35.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    35.0
+   ]
+  },
+  "Schedpol_Atla_120x90x4,5-oN": {
+   "dims": [
+    90.0,
+    120.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 47.0) -> (30.0, 45.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    45.0
+   ]
+  },
+  "Schedpol_Atla_140x90x4,5-oN": {
+   "dims": [
+    90.0,
+    140.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 57.0) -> (30.0, 55.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    55.0
+   ]
+  },
+  "Schedpol_Atla_80x80x4,5-R55-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 27.0) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.37 cm (dno 2.22)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Atla_90x90x4,5-R55-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    4.5
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 32.0) -> (30.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.37 cm (dno 2.22)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Lena-New_80x80x14-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (27.0, 27.0) -> (24.8, 24.8)",
+    "maskownica płaska Ø100 mm, wierzch 11.84 cm (dno 11.69)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    24.8,
+    24.8
+   ]
+  },
+  "Schedpol_Lena-New_90x90x14-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (32.0, 32.0) -> (29.8, 29.8)",
+    "maskownica płaska Ø100 mm, wierzch 11.84 cm (dno 11.69)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    29.8,
+    29.8
+   ]
+  },
+  "Schedpol_Lena-New_80x80x12-5k-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 80x80",
+    "odpływ (26.7, 26.7) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 9.62 cm (dno 9.47)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Lena-New_90x90x12-5k-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    12.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 9.26 cm (dno 9.11)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Lena-New_100x70x14-oD": {
+   "dims": [
+    100.0,
+    70.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (37.0, 22.0) -> (0.0, 21.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.13 cm (dno 11.98)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    21.0
+   ]
+  },
+  "Schedpol_Lena-New_120x70x14-oD": {
+   "dims": [
+    120.0,
+    70.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (47.0, 22.0) -> (0.0, 21.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.14 cm (dno 11.99)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    21.0
+   ]
+  },
+  "Schedpol_Lena-New_80x70x14-oD": {
+   "dims": [
+    70.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 75x75 -> 70x80",
+    "odpływ (22.9, 26.1) -> (21.0, 0.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.13 cm (dno 11.98)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    21.0,
+    0.0
+   ]
+  },
+  "Schedpol_Lena-New_90x70x14-oD": {
+   "dims": [
+    90.0,
+    70.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 90x75 -> 90x70",
+    "odpływ (32.0, 22.8) -> (0.0, 21.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.14 cm (dno 11.99)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    21.0
+   ]
+  },
+  "Schedpol_Lena-New_100x80x14-oD": {
+   "dims": [
+    100.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 100x70 -> 100x80",
+    "odpływ (37.0, 25.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.11 cm (dno 11.96)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_120x80x14-oD": {
+   "dims": [
+    120.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 120x70 -> 120x80",
+    "odpływ (47.0, 25.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.12 cm (dno 11.97)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_140x80x14-oD": {
+   "dims": [
+    140.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 140x70 -> 140x80",
+    "odpływ (57.0, 25.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.12 cm (dno 11.97)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_90x80x14-oD": {
+   "dims": [
+    90.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 90x75 -> 90x80",
+    "odpływ (32.0, 26.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.11 cm (dno 11.96)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_100x90x14-oD": {
+   "dims": [
+    90.0,
+    100.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 100x100 -> 90x100",
+    "odpływ (33.3, 37.0) -> (31.0, 0.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.12 cm (dno 11.97)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    31.0,
+    0.0
+   ]
+  },
+  "Schedpol_Lena-New_120x90x14-oD": {
+   "dims": [
+    120.0,
+    90.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 120x70 -> 120x90",
+    "odpływ (47.0, 28.2) -> (0.0, 31.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.10 cm (dno 11.95)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    31.0
+   ]
+  },
+  "Schedpol_Lena-New_140x90x14-oD": {
+   "dims": [
+    140.0,
+    90.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "wymiar 140x70 -> 140x90",
+    "odpływ (57.0, 28.2) -> (0.0, 31.0)",
+    "maskownica płaska Ø100 mm, wierzch 12.11 cm (dno 11.96)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    31.0
+   ]
+  },
+  "Schedpol_Lena-New_80x80x14-R55-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (27.0, 27.0) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 11.87 cm (dno 11.72)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Lena-New_90x90x14-R55-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    14.0
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 2.0 cm (wysokość 14.0 cm)",
+    "odpływ (32.0, 32.0) -> (30.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 11.87 cm (dno 11.72)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Lena-New_80x80x12-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 27.0) -> (24.8, 24.8)",
+    "maskownica płaska Ø100 mm, wierzch 9.84 cm (dno 9.69)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    24.8,
+    24.8
+   ]
+  },
+  "Schedpol_Lena-New_90x90x12-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 32.0) -> (29.8, 29.8)",
+    "maskownica płaska Ø100 mm, wierzch 9.84 cm (dno 9.69)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    29.8,
+    29.8
+   ]
+  },
+  "Schedpol_Lena-New_100x80x12-oD": {
+   "dims": [
+    100.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 100x70 -> 100x80",
+    "odpływ (37.0, 25.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 10.11 cm (dno 9.96)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_120x80x12-oD": {
+   "dims": [
+    120.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 120x70 -> 120x80",
+    "odpływ (47.0, 25.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 10.12 cm (dno 9.97)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_90x80x12-oD": {
+   "dims": [
+    90.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x75 -> 90x80",
+    "odpływ (32.0, 26.1) -> (0.0, 26.0)",
+    "maskownica płaska Ø100 mm, wierzch 10.11 cm (dno 9.96)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    26.0
+   ]
+  },
+  "Schedpol_Lena-New_100x90x12-oD": {
+   "dims": [
+    90.0,
+    100.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 100x100 -> 90x100",
+    "odpływ (33.3, 37.0) -> (31.0, 0.0)",
+    "maskownica płaska Ø100 mm, wierzch 10.12 cm (dno 9.97)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    31.0,
+    0.0
+   ]
+  },
+  "Schedpol_Lena-New_120x90x12-oD": {
+   "dims": [
+    120.0,
+    90.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 120x70 -> 120x90",
+    "odpływ (47.0, 28.2) -> (0.0, 31.0)",
+    "maskownica płaska Ø100 mm, wierzch 10.10 cm (dno 9.95)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    0.0,
+    31.0
+   ]
+  },
+  "Schedpol_Lena-New_80x80x12-R55-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (27.0, 27.0) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 9.87 cm (dno 9.72)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Lena-New_90x90x12-R55-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    12.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ (32.0, 32.0) -> (30.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 9.87 cm (dno 9.72)",
+    "spód zintegrowany (nośnik 6.0 cm)"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Vina_80x80x16-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-25.1, -25.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.77 cm (dno 9.62)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_90x90x16-oN": {
+   "dims": [
+    90.1,
+    90.1,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-30.1, 30.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.73 cm (dno 9.58)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_100x80x16-oN": {
+   "dims": [
+    100.0,
+    80.0,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-35.1, -25.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.80 cm (dno 9.65)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_100x90x16-oN": {
+   "dims": [
+    100.0,
+    90.0,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-35.1, -30.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.77 cm (dno 9.62)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_120x90x16-oN": {
+   "dims": [
+    120.0,
+    90.0,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-45.1, -30.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.70 cm (dno 9.55)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_80x80x16-R55-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-25.1, -25.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.75 cm (dno 9.60)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Vina_90x90x16-R55-oN": {
+   "dims": [
+    90.1,
+    90.1,
+    16.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-30.1, 30.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.79 cm (dno 9.64)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Merida_70x70x17-oN": {
+   "dims": [
+    70.0,
+    70.0,
+    17.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (17.1, 16.8)",
+    "maskownica płaska Ø100 mm, wierzch 10.52 cm (dno 10.37)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Merida_80x80x17-oN": {
+   "dims": [
+    80.0,
+    80.1,
+    17.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (22.2, 21.9)",
+    "maskownica płaska Ø100 mm, wierzch 10.51 cm (dno 10.36)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Merida_90x90x17-oN": {
+   "dims": [
+    90.2,
+    90.1,
+    17.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (27.2, 26.9)",
+    "maskownica płaska Ø100 mm, wierzch 10.53 cm (dno 10.38)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Merida_80x80x17-R55": {
+   "dims": [
+    80.1,
+    80.0,
+    17.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (21.8, 22.8)",
+    "maskownica płaska Ø100 mm, wierzch 10.41 cm (dno 10.26)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Merida_90x90x17-R55": {
+   "dims": [
+    89.4,
+    89.9,
+    17.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (26.8, 27.8)",
+    "maskownica płaska Ø100 mm, wierzch 10.41 cm (dno 10.26)",
+    "spód zintegrowany (nośnik 7.0 cm)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_80x80x26-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (24.0, 24.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_90x90x26-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (29.0, 29.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_100x80x26-oN": {
+   "dims": [
+    99.9,
+    80.0,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-34.0, 24.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_120x90x26-oN": {
+   "dims": [
+    120.0,
+    90.0,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-44.0, 29.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_80x80x26-R55": {
+   "dims": [
+    80.1,
+    79.8,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (24.1, 23.8)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Persena_90x90x26-R55": {
+   "dims": [
+    89.8,
+    90.0,
+    26.1
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (28.9, 29.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "podbudowa EPS 14.2 cm (skorupa na skrzyni EPS)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Luma_80x80x26-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    26.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (24.0, 24.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "stelaż 2 szyny + 4 nogi (rysunek), 14.2 cm pod skorupą",
+    "spód standardowy głęboki (laminat)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Luma_90x90x26-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    26.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (29.0, 29.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "stelaż 2 szyny + 4 nogi (rysunek), 14.2 cm pod skorupą",
+    "spód standardowy głęboki (laminat)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Luma_80x80x26-R55-oN": {
+   "dims": [
+    80.1,
+    79.8,
+    26.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (24.1, 23.8)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "stelaż 2 szyny + 4 nogi (rysunek), 14.2 cm pod skorupą",
+    "spód standardowy głęboki (laminat)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Luma_90x90x26-R55-oN": {
+   "dims": [
+    89.8,
+    90.0,
+    26.0
+   ],
+   "modified": true,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (28.9, 29.0)",
+    "maskownica płaska Ø70 mm, wierzch 0.87 cm (dno 0.72)",
+    "stelaż 2 szyny + 4 nogi (rysunek), 14.2 cm pod skorupą",
+    "spód standardowy głęboki (laminat)",
+    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Panel-Luma_80x80x22,5-R55": {
+   "dims": [
+    79.8,
+    80.1,
+    23.5
+   ],
+   "modified": false,
+   "log": [],
+   "drain": null
+  },
+  "Schedpol_Panel-Luma_90x90x22,5-R55": {
+   "dims": [
+    89.6,
+    89.2,
+    24.2
+   ],
+   "modified": false,
+   "log": [],
+   "drain": null
+  }
+ },
+ "orion": {
+  "Schedpol_Orion-Black_600": {
+   "dims_mm": [
+    630.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=200 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  },
+  "Schedpol_Orion-Black_700": {
+   "dims_mm": [
+    730.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=250 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  },
+  "Schedpol_Orion-Black_800": {
+   "dims_mm": [
+    830.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=300 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  },
+  "Schedpol_Orion_600": {
+   "dims_mm": [
+    630.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=200 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  },
+  "Schedpol_Orion_700": {
+   "dims_mm": [
+    730.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=250 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  },
+  "Schedpol_Orion_800": {
+   "dims_mm": [
+    830.0,
+    193.9,
+    95.0
+   ],
+   "log": [
+    "syfon x=300 mm, wylot boczny"
+   ],
+   "parts": {
+    "syfon": 3,
+    "ruszt": 1,
+    "koncowki": 2,
+    "nozki": 23
+   }
+  }
+ }
+}
