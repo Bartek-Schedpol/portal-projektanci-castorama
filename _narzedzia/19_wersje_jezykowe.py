@@ -26,7 +26,7 @@ for f in PAGES:
     for lang in ('en',):
         d = os.path.join(ROOT, lang); os.makedirs(d, exist_ok=True)
         t = base.replace('<html lang="pl">', '<html lang="%s" class="i18n-wait">' % lang, 1)
-        t = t.replace('url(hero-castorama-2.jpg)', 'url(../v2/hero-castorama-2.jpg)').replace('src="hero-castorama-2.jpg"', 'src="../v2/hero-castorama-2.jpg"')
+        t = t.replace('url(hero-castorama-3.jpg)', 'url(../v2/hero-castorama-3.jpg)').replace('src="hero-castorama-3.jpg"', 'src="../v2/hero-castorama-3.jpg"')
         # znak „30 lat” (SVG — tłumacz w i18n.js go pomija): napisy na wstędze i pod spodem
         Z30 = {'en': ('YEARS', 'OF PARTNERSHIP', '2'), 'ro': ('DE ANI', 'DE COLABORARE', '1.6')}[lang]
         t = t.replace('letter-spacing="4" fill="#fff">LAT</text>', 'letter-spacing="%s" fill="#fff">%s</text>' % (Z30[2], Z30[0])).replace('>WSPÓŁPRACY</text>', '>%s</text>' % Z30[1])
