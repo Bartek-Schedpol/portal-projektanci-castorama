@@ -136,9 +136,21 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 @media (max-width:760px){.hnews-box .hnews-bs .hnew-bs{grid-column:span 1}}
 /* 26.11: paralaksa zdjęcia w hero — warstwa wyższa o 15%, przesuwana wolniej niż strona (bez background-attachment:fixed — nie działa na iOS) */
 .mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(v2/hero-castorama-2.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
+/* 27.11.2026: przycisk menu na telefonie (jak na podstronach) — ciemny panel z linkami i przełącznikiem języka */
+.mb-nav .mb-ic{flex:none}
+.mb-burger{display:none;position:relative;width:40px;height:40px;flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;padding:0}
+.mb-burger span{position:absolute;left:11px;right:11px;height:1.5px;background:#fff;border-radius:2px;transition:transform .4s}
+.mb-burger span:nth-child(1){top:15px}.mb-burger span:nth-child(2){top:22px}
+.mb-burger.is-open span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}.mb-burger.is-open span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
+@media (max-width:900px){.mb-burger{display:block}.mb-nav .mb-wrap{position:relative;gap:8px}.mb-nav img{height:20px}.mb-nav .mb-ic{width:36px;height:36px}.mb-nav .mb-cta{padding:8px 12px;font-size:12.5px}
+ .mb-nav ul.is-open{display:grid;position:absolute;left:8px;right:8px;top:calc(100% + 6px);margin:0;padding:8px 18px;gap:0;background:rgba(20,20,20,.97);border-radius:16px;box-shadow:0 24px 48px -20px rgba(0,0,0,.6);z-index:30}
+ .mb-nav ul.is-open li{opacity:.9;border-bottom:1px solid rgba(255,255,255,.1);padding:0}.mb-nav ul.is-open li:last-of-type{border-bottom:0}
+ .mb-nav ul.is-open li a{display:block;padding:13px 0;font-size:16px}
+ .mb-nav ul.is-open li.mb-on{opacity:1;box-shadow:inset 3px 0 0 var(--brand);padding-left:12px;border-bottom:1px solid rgba(255,255,255,.1)}
+ .mb-nav ul.is-open .sp-lang-m{border-top-color:rgba(255,255,255,.14);padding-bottom:6px}.mb-nav ul.is-open .sp-lang-m a{color:#fff;border-color:rgba(255,255,255,.35)}.mb-nav ul.is-open .sp-lang-m a[aria-current]{background:#fff;color:#141414}}
 </style>
-<script src="assets/staty.js?v=20261127a9" defer></script>
-<script src="assets/i18n.js?v=20261127a9" defer></script>
+<script src="assets/staty.js?v=20261127b2" defer></script>
+<script src="assets/i18n.js?v=20261127b2" defer></script>
 </head>
 <body class="mbx">
 
@@ -147,9 +159,10 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 <section class="mb-hero"><div class="mb-hero-bg" aria-hidden="true"></div>
   <nav class="mb-nav"><div class="mb-wrap">
     <img src="assets/logo-white.svg" alt="Schedpol">
-    <ul><li class="mb-on"><a href="index.html">Start</a></li><li><a href="podstrony.html#/katalog">Katalog</a></li><li><a href="podstrony.html#/pliki">Pliki</a></li><li><a href="podstrony.html#/akademia">Akademia</a></li><li><a href="#sek-kontakt">Kontakt</a></li></ul>
+    <ul id="navLinks"><li class="mb-on"><a href="index.html">Start</a></li><li><a href="podstrony.html#/katalog">Katalog</a></li><li><a href="podstrony.html#/pliki">Pliki</a></li><li><a href="podstrony.html#/akademia">Akademia</a></li><li><a href="#sek-kontakt">Kontakt</a></li></ul>
     <a class="mb-ic" aria-label="Szukaj w katalogu" href="podstrony.html#/katalog"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
     <a class="mb-cta" href="podstrony.html#/pliki">Centrum plików</a>
+    <button class="mb-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
   </div></nav>
   <div class="mb-wrap mb-body">
     <div>
@@ -289,5 +302,11 @@ document.querySelectorAll('.mb-bk').forEach(function(r){
  r.addEventListener('mouseleave',function(){map.classList.remove('is-hov');});});})();
 </script>
 <script>/* paralaksa hero (26.11) */(function(){var h=document.querySelector(".mb-hero"),b=h&&h.querySelector(".mb-hero-bg");if(!b||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;var q=0;function f(){q=0;var y=window.pageYOffset||0,hh=h.offsetHeight;if(y>hh*1.2)return;b.style.transform="translate3d(0,"+Math.round(y*0.35)+"px,0)";}addEventListener("scroll",function(){if(!q){q=1;requestAnimationFrame(f);}},{passive:true});f();})();</script>
+<script>/* 27.11: menu mobilne Start */(function(){var b=document.querySelector('.mb-burger'),u=document.getElementById('navLinks');if(!b||!u)return;
+function set(o){u.classList.toggle('is-open',o);b.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(e){e.stopPropagation();set(!u.classList.contains('is-open'));});
+document.addEventListener('click',function(e){if(u.classList.contains('is-open')&&!u.contains(e.target))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+u.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});})();</script>
 </body>
 </html>
