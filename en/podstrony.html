@@ -8,8 +8,8 @@
 <meta name="description" content="Portal Schedpol dla projektantów — oferta w Castoramie: wyszukaj produkt, pobierz pliki, karty produktów, instrukcje i filmy.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../assets/fonts/fonts.css?v=20261126d2">
-<link rel="stylesheet" href="../a-biblioteka/a.css?v=20261126d2">
+<link rel="stylesheet" href="../assets/fonts/fonts.css?v=20261127a1">
+<link rel="stylesheet" href="../a-biblioteka/a.css?v=20261127a1">
 <style>
 body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbt{background:#0E0E0E;color:#C9C9C9;font-size:12.5px}.mbt-in{max-width:1400px;margin:0 auto;padding:0 var(--gut,32px);display:flex;justify-content:space-between;align-items:center;height:38px}
@@ -152,6 +152,13 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbx .nav-teczka .count{min-width:20px;height:20px;font-size:11px}
 .mbx .nav-teczka .count.is-zero{display:none}
 @media (max-width:900px){.mbx .nav-in{height:64px;padding:0 8px 0 14px;gap:8px}.mbx .nav-links{margin-left:0}.mbx .nav-links a{padding:12px 0;border-bottom:0}.mbx .nav-tools{gap:8px;margin-left:auto}.mbx .brand-logo{height:20px!important}.mbx .nav-search{width:36px;height:36px}.mbx .nav-teczka{padding:8px 12px;font-size:12.5px;white-space:nowrap}.mbx .nav-teczka span{display:inline}}
+/* 27.11.2026: menu podstron jak na Starcie — przezroczyste, leży na zdjęciu (bez czarnego paska); przewija się razem ze stroną.
+   Z banerem (katalog, pliki, akademia): menu nad zdjęciem banera. Bez banera (karta produktu): pasek z tym samym zdjęciem i gradientem co Start. */
+.mbx .nav,.mbx .nav.is-scrolled{position:absolute;top:0;left:0;right:0;width:100%;height:78px;margin:0;border-radius:0;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border-bottom:1px solid rgba(255,255,255,.14);z-index:60}
+body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;background:linear-gradient(90deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.70) 42%,rgba(10,10,10,.35) 100%),#222 url(../v2/hero-castorama.jpg) center 30%/cover no-repeat}
+.mbb-in{padding-top:132px}
+@media (max-width:900px){.mbx .nav,.mbx .nav.is-scrolled{height:64px}.mbb-in{padding-top:104px}}
+@media (max-width:980px){.mbx .nav-links{left:8px;right:8px;top:calc(100% + 6px);padding:8px 18px;background:rgba(20,20,20,.97);border-radius:16px;box-shadow:0 24px 48px -20px rgba(0,0,0,.6);gap:0}.mbx .nav-links a{height:auto;padding:13px 0!important;font-size:16px;color:#fff;opacity:.9;border-bottom:1px solid rgba(255,255,255,.1)!important}.mbx .nav-links a:last-child{border-bottom:0!important}.mbx .nav-links a.is-on{opacity:1;color:#fff;box-shadow:inset 3px 0 0 var(--brand);padding-left:12px!important}.mbx .nav-links .sp-lang-m{border-top-color:rgba(255,255,255,.14)}.mbx .nav-links .sp-lang-m a{padding:8px 0!important;font-size:13px;border:1px solid rgba(255,255,255,.35)!important;border-radius:7px;color:#fff;opacity:1;justify-content:center}.mbx .nav-links .sp-lang-m a[aria-current]{background:#fff!important;color:#141414}}
 </style>
 <script>
 (function(){
@@ -208,16 +215,17 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
       ph.classList.add('mb-moved'); b.hidden=false;}
     else if(s==='produkt'){b.hidden=true;order();gallery();var z=app.querySelector('.zestaw');if(z&&z.closest('.pd-sec'))z.closest('.pd-sec').remove();}   // V2: bez sekcji „Produkty możliwe do dobrania” (24.11.2026)   // karta produktu: bez banera, nazwa i zdjęcie zostają nad zgięciem
     else b.hidden=true;
+    document.body.classList.toggle('mb-nob',b.hidden);   // 27.11: menu bez banera — własne tło ze zdjęciem
   }
   document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('mbx');
     new MutationObserver(function(){sync();}).observe(document.getElementById('app'),{childList:true});sync();});
   window.addEventListener('hashchange',function(){setTimeout(sync,0);});
 })();
 </script>
-<script src="../assets/staty.js?v=20261126d2" defer></script>
+<script src="../assets/staty.js?v=20261127a1" defer></script>
 <style>.i18n-wait body{visibility:hidden}</style>
-<script src="../assets/i18n-en.js?v=20261126d2"></script>
-<script src="../assets/i18n.js?v=20261126d2"></script>
+<script src="../assets/i18n-en.js?v=20261127a1"></script>
+<script src="../assets/i18n.js?v=20261127a1"></script>
 </head>
 <body>
 <a class="skip" href="#app">Przejdź do treści</a>
@@ -238,8 +246,8 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
     </nav>
 
     <div class="nav-tools">
-      <button class="nav-search" type="button" data-act="open-search" aria-label="Szukaj: nr ref., seria, wymiar (skrót: ukośnik)">
-        <i data-i="search" data-size="16"></i><span>Szukaj: nr ref., seria, wymiar…</span><kbd>/</kbd>
+      <button class="nav-search" type="button" data-act="open-search" aria-label="Szukaj: EAN, seria, wymiar (skrót: ukośnik)">
+        <i data-i="search" data-size="16"></i><span>Szukaj: EAN, seria, wymiar…</span><kbd>/</kbd>
       </button>
       <a class="nav-teczka" href="#/pliki" aria-label="Centrum plików">
         <span>Centrum plików</span><b class="count" id="teczkaCount">0</b>
@@ -299,17 +307,17 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 <div class="scrim" id="scrim" data-act="close-all"></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="../assets/data.js?v=20261126d2"></script>
-<script src="../assets/bokmapa.js?v=20261126d2"></script>
-<script src="../assets/rozmiary.js?v=20261126d2"></script>
-<script src="../assets/packshoty.js?v=20261126d2"></script>
-<script src="../assets/rysunki.js?v=20261126d2"></script>
-<script src="../assets/dokumenty.js?v=20261126d2"></script>
-<script src="../assets/filmy.js?v=20261126d2"></script>
-<script src="../assets/modele3d.js?v=20261126d2"></script>
-<script src="../assets/icons.js?v=20261126d2"></script>
+<script src="../assets/data.js?v=20261127a1"></script>
+<script src="../assets/bokmapa.js?v=20261127a1"></script>
+<script src="../assets/rozmiary.js?v=20261127a1"></script>
+<script src="../assets/packshoty.js?v=20261127a1"></script>
+<script src="../assets/rysunki.js?v=20261127a1"></script>
+<script src="../assets/dokumenty.js?v=20261127a1"></script>
+<script src="../assets/filmy.js?v=20261127a1"></script>
+<script src="../assets/modele3d.js?v=20261127a1"></script>
+<script src="../assets/icons.js?v=20261127a1"></script>
 <script>window.SPP_SOLO = 1;</script>
-<script src="../assets/proto.js?v=20261126d2"></script>
-<script src="../a-biblioteka/a.js?v=20261126d2"></script>
+<script src="../assets/proto.js?v=20261127a1"></script>
+<script src="../a-biblioteka/a.js?v=20261127a1"></script>
 </body>
 </html>
