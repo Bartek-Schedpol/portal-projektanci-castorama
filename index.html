@@ -35,6 +35,7 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 .mb-btns{display:flex;gap:14px;flex-wrap:wrap}.mb-pill{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:15px;border-radius:99px;padding:8px 8px 8px 24px}
 .mb-pill b{width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
 .mb-pill.mb-p{background:var(--brand);color:#fff}.mb-pill.mb-p b{background:#fff;color:var(--brand)}
+.mb-hero .mb-pill.mb-p{background:var(--lm)}.mb-hero .mb-pill.mb-p b{color:var(--lm)}   /* 27.11: przycisk „Przejdź do katalogu” w niebieskim Castoramy */
 .mb-pill.mb-g{border:1px solid rgba(255,255,255,.5);color:#fff;padding:8px 24px}
 .mb-ticks{display:flex;gap:28px;margin-top:44px;font-size:14px;color:#DADADA;flex-wrap:wrap}.mb-ticks span{display:flex;align-items:center;gap:10px}
 .mb-ticks span:before{content:"✓";width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.45);display:grid;place-items:center;font-size:11px}
@@ -136,8 +137,8 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 /* 26.11: paralaksa zdjęcia w hero — warstwa wyższa o 15%, przesuwana wolniej niż strona (bez background-attachment:fixed — nie działa na iOS) */
 .mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(v2/hero-castorama-2.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
 </style>
-<script src="assets/staty.js?v=20261127a5" defer></script>
-<script src="assets/i18n.js?v=20261127a5" defer></script>
+<script src="assets/staty.js?v=20261127a6" defer></script>
+<script src="assets/i18n.js?v=20261127a6" defer></script>
 </head>
 <body class="mbx">
 
