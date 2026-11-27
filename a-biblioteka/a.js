@@ -134,7 +134,7 @@
     return p.brand + '_' + ser + (dim ? '_' + dim : '') + ver;
   }
   /* karta produktu PDF: prawdziwe pliki z _narzedzia/7_karty_pdf.py (szablon ../karta/index.html) */
-  const KARTY_V = '20261126ca';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
+  const KARTY_V = '20261127cb';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
   /* 26.11: prefiks ścieżek — '../' dla stron w podfolderach (v2/, en/, ro/, a-biblioteka/), '' dla wersji PL w katalogu głównym (window.SP_UP) */
   const UP = window.SP_UP != null ? window.SP_UP : '../';
   function kartaPdf(p) { return UP + 'assets/karty/Karta-produktu_' + p.ref + '.pdf?v=' + KARTY_V; }
@@ -146,7 +146,7 @@
   }
   /* modele 3D (assets/modele3d.js) i podgląd w przeglądarce (<model-viewer>, ładowany przy pierwszym użyciu) */
   const CAD_BASE = UP + 'assets/cad/';
-  const CAD_Q = '?v=20261126cb';   // wersja modeli 3D — zmień po przebudowie brył (pamięć podręczna przeglądarek)
+  const CAD_Q = '?v=20261127cc';   // wersja modeli 3D — zmień po przebudowie brył (pamięć podręczna przeglądarek)
   function cadFor(p) { return SP.cad && SP.cad[p.ref]; }
   function glbFor(p) { const c = cadFor(p); const g = c && c.files.filter(function (x) { return x.ext === 'GLB'; })[0]; return g ? CAD_BASE + g.f + CAD_Q : ''; }
   let mvLoading = null;

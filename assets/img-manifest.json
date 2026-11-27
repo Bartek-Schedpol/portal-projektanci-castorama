@@ -1,2340 +1,2652 @@
 {
-"tex-white-stone": {
-"file": "tex-white-stone.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "BALANS\\BALANS BIAŁY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500 px\\BALANS BIAŁY KAMIEŃ KWADRAT\\5. ZDJĘCIA DODATKOWE\\BIAŁY KAMIEŃ - TEKSTURA.png",
-"base": "p",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"tex-black-stone": {
-"file": "tex-black-stone.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "BALANS\\BALANS CZARNY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500px i 300dpi\\BALANS CZARNY KAMIEŃ KWADRAT\\zdjęcia dodatkowe\\tekstura - black 01 A 3k.jpg",
-"base": "p",
-"orig": [
-3000,
-3000
-],
-"tb": false
-},
-"tex-cashmere": {
-"file": "tex-cashmere.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "BALANS\\BALANS KASZMIROWY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500px i 300dpi\\Bezszwowy kaszmir.jpg",
-"base": "p",
-"orig": [
-3600,
-3600
-],
-"tb": false
-},
-"wc-tex-sw": {
-"file": "wc-tex-sw.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "ŚCIANKA\\1. Thin (1cm)\\1. Smooth White Thin (1 cm)\\1. Aranżacja\\Aranżacja_zbliżenie_ścianka_thin_1cm_Smooth_White_2500x2500px_300dpi_JPG.jpg",
-"base": "p",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-lena-sw-pr-p": {
-"file": "ca-lena-sw-pr-p.webp",
-"w": 760,
-"h": 502,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi prostokąt PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-sw-pr-a1": {
-"file": "ca-lena-sw-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\lena prostokąt aranżacja.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-lena-sw-pr70-p": {
-"file": "ca-lena-sw-pr70-p.webp",
-"w": 760,
-"h": 591,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\rozmiar 70x80,70x90\\packshot\\lena_prostokąt_packshot1.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-sw-kw-p": {
-"file": "ca-lena-sw-kw-p.webp",
-"w": 760,
-"h": 590,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\02.01. Kwadrat (dziura do góry)\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi kawadrat do góry PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-sw-kw-a1": {
-"file": "ca-lena-sw-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\02.01. Kwadrat (dziura do góry)\\lena kwadrat aranżacja.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-lena-sw-pol-p": {
-"file": "ca-lena-sw-pol-p.webp",
-"w": 760,
-"h": 545,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\03. Półokrągły\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi półokrągły PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-sw-pol-a1": {
-"file": "ca-lena-sw-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\03. Półokrągły\\Photorealistic_modern_bathroom_Nano_Banana_Pro_67241.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-lena-sw-5k-p": {
-"file": "ca-lena-sw-5k-p.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi PIECIOKĄT PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-sw-5k-a1": {
-"file": "ca-lena-sw-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\Photorealistic_modern_bathroom_Nano_Banana_Pro_69531.png",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-minera-bs-kw-p": {
-"file": "ca-minera-bs-kw-p.webp",
-"w": 760,
-"h": 586,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi kwadrat PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-bs-kw-a1": {
-"file": "ca-minera-bs-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi kwadrat kopia.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-bs-kw-tex": {
-"file": "ca-minera-bs-kw-tex.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\4. ZDJĘCIE DODATKOWE\\Czarny kamień struktura.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-bs-pr-p": {
-"file": "ca-minera-bs-pr-p.webp",
-"w": 760,
-"h": 509,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\01. Minera Black Stone\\Prostokąt\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi prostokąt PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-bs-pr-a1": {
-"file": "ca-minera-bs-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\01. Minera Black Stone\\Prostokąt\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi prostokąt kopia.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-bs-pol-p": {
-"file": "ca-minera-bs-pol-p.webp",
-"w": 760,
-"h": 704,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\01. Minera Black Stone\\Półokrągły\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi PÓŁOKRĄGŁY PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-bs-pol-a1": {
-"file": "ca-minera-bs-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\01. Minera Black Stone\\Półokrągły\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi półokrągły kopia.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-ws-pr-p": {
-"file": "ca-minera-ws-pr-p.webp",
-"w": 760,
-"h": 356,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\02. Packshot\\minera_prostokąt_whitestone_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ws-pr-p2": {
-"file": "ca-minera-ws-pr-p2.webp",
-"w": 760,
-"h": 569,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\Minera_prostokąt.png",
-"base": "ca",
-"orig": [
-3600,
-3600
-],
-"tb": true
-},
-"ca-minera-ws-pr-a1": {
-"file": "ca-minera-ws-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi prostokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-ws-pr-tex": {
-"file": "ca-minera-ws-pr-tex.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\4. ZDJĘCIA DODATKOWE\\tekstura White Stone RAL 9016.jpg",
-"base": "ca",
-"orig": [
-3000,
-3000
-],
-"tb": false
-},
-"ca-minera-ws-kw-p": {
-"file": "ca-minera-ws-kw-p.webp",
-"w": 760,
-"h": 402,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\minera_kwadrat_WS_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ws-kw-p2": {
-"file": "ca-minera-ws-kw-p2.webp",
-"w": 760,
-"h": 402,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\5905805718271_packshot.png",
-"base": "ca",
-"orig": [
-3600,
-3600
-],
-"tb": true
-},
-"ca-minera-ws-kw-a1": {
-"file": "ca-minera-ws-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi kwadrat.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-ws-pol-p": {
-"file": "ca-minera-ws-pol-p.webp",
-"w": 760,
-"h": 338,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ws-pol-p2": {
-"file": "ca-minera-ws-pol-p2.webp",
-"w": 760,
-"h": 754,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły.png",
-"base": "ca",
-"orig": [
-3600,
-3600
-],
-"tb": true
-},
-"ca-minera-ws-pol-a1": {
-"file": "ca-minera-ws-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi półokrągły.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-kw-p": {
-"file": "ca-atla-bs-kw-p.webp",
-"w": 760,
-"h": 643,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\02. Packshoot\\Packshot Atla BS 2500x2500px 300 dpi kwadrat JPG.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-kw-p2": {
-"file": "ca-atla-bs-kw-p2.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\02. Packshoot\\Atla CS kwadrat.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-kw-a1": {
-"file": "ca-atla-bs-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi kwadrat #2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-pr-p": {
-"file": "ca-atla-bs-pr-p.webp",
-"w": 760,
-"h": 544,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi prostokąt PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-bs-pr-p2": {
-"file": "ca-atla-bs-pr-p2.webp",
-"w": 760,
-"h": 508,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\02. Packshot\\Atla czarny strukturalny prostokątny.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-bs-pr-a1": {
-"file": "ca-atla-bs-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi prostokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-pr-a2": {
-"file": "ca-atla-bs-pr-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi prostokąt #2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-5k-p": {
-"file": "ca-atla-bs-5k-p.webp",
-"w": 760,
-"h": 717,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Black Stone\\03. Pieciokąt\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi pieciokąt PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-bs-5k-a1": {
-"file": "ca-atla-bs-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\03. Pieciokąt\\01. Aranżacja\\Atla BS 2500x2500px 300 dpi pieciokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-pol-p": {
-"file": "ca-atla-bs-pol-p.webp",
-"w": 760,
-"h": 522,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi półkrągły PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-bs-pol-a1": {
-"file": "ca-atla-bs-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\01. Aranżacja\\Atla black stone połokrągły.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-bs-pol-tex": {
-"file": "ca-atla-bs-pol-tex.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\04. zdjęcia dodatkowe\\tekstura - black 01 A 3k.jpg",
-"base": "ca",
-"orig": [
-3000,
-3000
-],
-"tb": false
-},
-"ca-atla-sw-kw-p": {
-"file": "ca-atla-sw-kw-p.webp",
-"w": 760,
-"h": 591,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-sw-kw-p2": {
-"file": "ca-atla-sw-kw-p2.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-sw-kw-a1": {
-"file": "ca-atla-sw-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla SW 2500x2500px 300dpi kwadrat.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-sw-pr-p": {
-"file": "ca-atla-sw-pr-p.webp",
-"w": 760,
-"h": 482,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi prostokąt.pdf PNG.png",
-"base": "ca",
-"orig": [
-2459,
-2158
-],
-"tb": true
-},
-"ca-atla-sw-pr-p2": {
-"file": "ca-atla-sw-pr-p2.webp",
-"w": 586,
-"h": 760,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi prostokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-sw-pr-a1": {
-"file": "ca-atla-sw-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla SW 2500x2500px 300dpi prostokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-sw-5k-p": {
-"file": "ca-atla-sw-5k-p.webp",
-"w": 760,
-"h": 717,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi pieciokąt PNG.png",
-"base": "ca",
-"orig": [
-2454,
-2398
-],
-"tb": true
-},
-"ca-atla-sw-5k-a1": {
-"file": "ca-atla-sw-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\01. Aranżacja\\Alta smooth white pięciokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-sw-pol-p": {
-"file": "ca-atla-sw-pol-p.webp",
-"w": 760,
-"h": 497,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi półokrągły PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-sw-pol-a1": {
-"file": "ca-atla-sw-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\01. Aranżacja\\atla połokrąbły biały gładki.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-atla-ws-kw-p": {
-"file": "ca-atla-ws-kw-p.webp",
-"w": 760,
-"h": 475,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_kwadrat_białastruktura_2500x2500_300dpi1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-kw-p2": {
-"file": "ca-atla-ws-kw-p2.webp",
-"w": 760,
-"h": 759,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_WS_kwadrat_2500x2500 PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-ws-kw-a1": {
-"file": "ca-atla-ws-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla WS 2500x2500px 300 dpi kwadrat.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-pr-p": {
-"file": "ca-atla-ws-pr-p.webp",
-"w": 760,
-"h": 483,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\5905805717809_01c_CP.png",
-"base": "ca",
-"orig": [
-3600,
-3600
-],
-"tb": true
-},
-"ca-atla-ws-pr-p2": {
-"file": "ca-atla-ws-pr-p2.webp",
-"w": 760,
-"h": 526,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\Atla White Stoneprostokątny 2020_odplyw dół.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-pr-a1": {
-"file": "ca-atla-ws-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla WS 2500x2500px 300 dpi prostokąt _2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-pol-p": {
-"file": "ca-atla-ws-pol-p.webp",
-"w": 760,
-"h": 759,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\02. Packshot\\atla_whitestone_zdjęcie dodatkowo.png",
-"base": "ca",
-"orig": [
-2600,
-2600
-],
-"tb": true
-},
-"ca-atla-ws-pol-a1": {
-"file": "ca-atla-ws-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\01. Aranżacja\\atla_white stone_półokrągły jpg.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-pol-tex": {
-"file": "ca-atla-ws-pol-tex.jpg",
-"w": 720,
-"h": 720,
-"kind": "tex",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\04. zdjęcie dodatkowe\\Biały Kamień struktura.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-ws-5k-p": {
-"file": "ca-atla-ws-5k-p.webp",
-"w": 760,
-"h": 717,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-ws-5k-p2": {
-"file": "ca-atla-ws-5k-p2.webp",
-"w": 760,
-"h": 759,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-ws-5k-a1": {
-"file": "ca-atla-ws-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\01. Aranżacja\\Atla_White_Stone_2500x2500px_300dpi_pięciokąt_JPG #2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-cm-kw-p": {
-"file": "ca-atla-cm-kw-p.webp",
-"w": 760,
-"h": 591,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Cashmere mat\\kwadrat\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG kopia(1).png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-cm-kw-a1": {
-"file": "ca-atla-cm-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Cashmere mat\\kwadrat\\Atla kaszmir - kwadrat aranżacja.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-atla-cm-pr-p": {
-"file": "ca-atla-cm-pr-p.webp",
-"w": 760,
-"h": 482,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Packshot Atls SW 2500x2500px 300dpi prostokąt.pdf PNG kopia.png",
-"base": "ca",
-"orig": [
-2459,
-2158
-],
-"tb": true
-},
-"ca-atla-cm-pr-a1": {
-"file": "ca-atla-cm-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Atla Kaszmir - prostokąt aranżacja.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-atla-cm-pr-a2": {
-"file": "ca-atla-cm-pr-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Atla Kaszmir - prostokąt aranżacja_2.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-atla-cm-5k-p": {
-"file": "ca-atla-cm-5k-p.webp",
-"w": 760,
-"h": 717,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Cashmere mat\\pięciokąt\\Packshot Atls SW 2500x2500px 300dpi pieciokąt PNG kopia.png",
-"base": "ca",
-"orig": [
-2454,
-2398
-],
-"tb": true
-},
-"ca-atla-cm-5k-a1": {
-"file": "ca-atla-cm-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Cashmere mat\\pięciokąt\\Atla kaszmir - pięciokąt aranżacja1.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-atla-cm-pol-p": {
-"file": "ca-atla-cm-pol-p.webp",
-"w": 760,
-"h": 497,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla Cashmere mat\\półokrągły\\Packshot Atls SW 2500x2500px 300dpi półokrągły PNG kopia.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-cm-pol-a1": {
-"file": "ca-atla-cm-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "3.ATLA\\Atla Cashmere mat\\półokrągły\\Atla kaszmir - półokrągły aranażacja.jpg",
-"base": "ca",
-"orig": [
-2048,
-2048
-],
-"tb": false
-},
-"ca-luma-sw-kw-p": {
-"file": "ca-luma-sw-kw-p.webp",
-"w": 760,
-"h": 606,
-"kind": "pack",
-"alpha": true,
-"src": "ZEFIR\\1. kwadrat\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_kwadrat_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-luma-sw-kw-p2": {
-"file": "ca-luma-sw-kw-p2.webp",
-"w": 758,
-"h": 760,
-"kind": "pack",
-"alpha": false,
-"src": "ZEFIR\\1. kwadrat\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_kwadrat_PNG #2.png",
-"base": "ca",
-"orig": [
-2393,
-2399
-],
-"tb": false
-},
-"ca-luma-sw-kw-a1": {
-"file": "ca-luma-sw-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-luma-sw-kw-a2": {
-"file": "ca-luma-sw-kw-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-luma-sw-kw-a3": {
-"file": "ca-luma-sw-kw-a3.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #3.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-luma-sw-pol-p": {
-"file": "ca-luma-sw-pol-p.webp",
-"w": 760,
-"h": 557,
-"kind": "pack",
-"alpha": true,
-"src": "ZEFIR\\2. półokrągły\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-luma-sw-pol-p2": {
-"file": "ca-luma-sw-pol-p2.webp",
-"w": 758,
-"h": 760,
-"kind": "pack",
-"alpha": false,
-"src": "ZEFIR\\2. półokrągły\\1. packshot\\Zefir_polokragly_2_2500x2500px_300dpi.jpg",
-"base": "ca",
-"orig": [
-2500,
-2508
-],
-"tb": false
-},
-"ca-panel-luma-sw-pol80-p": {
-"file": "ca-panel-luma-sw-pol80-p.webp",
-"w": 760,
-"h": 299,
-"kind": "pack",
-"alpha": true,
-"src": "PANEL DO ZEFIRA\\3. 80X80X22,5 R55\\Packshot_panel_do_Zefira_2500x2500px_300dpi_80x80x22,5_R55_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-panel-luma-sw-pol90-p": {
-"file": "ca-panel-luma-sw-pol90-p.webp",
-"w": 760,
-"h": 299,
-"kind": "pack",
-"alpha": true,
-"src": "PANEL DO ZEFIRA\\5. 90X90X22,5 R55\\Packshot_panel_do_Zefir_2500x2500px_300dpi_90x90x22,5_R55_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-merida-sw-kw-p": {
-"file": "ca-merida-sw-kw-p.webp",
-"w": 760,
-"h": 635,
-"kind": "pack",
-"alpha": true,
-"src": "GRANDO PLUS\\1. packshot\\Packshot_Grando_Plus_Smooth_White_2500x2500px_300dpi_KWADRAT_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-merida-sw-kw-a1": {
-"file": "ca-merida-sw-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "GRANDO PLUS\\2. aranżacja\\Aranżacja_Grando_Plus_2500x2500px_300dpi_kwadrat #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-merida-sw-kw-a2": {
-"file": "ca-merida-sw-kw-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "GRANDO PLUS\\2. aranżacja\\Aranżacja_Grando_Plus_2500x2500px_300dpi_kwadrat #2.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-persena-sw-pr-p": {
-"file": "ca-persena-sw-pr-p.webp",
-"w": 760,
-"h": 565,
-"kind": "pack",
-"alpha": true,
-"src": "GRAWELLO\\PROSTOKĄT\\2. Packshot\\Packshot_Grawello_Smooth_White_2500x2500px_300dpi_prostokąt_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-persena-sw-pr-p2": {
-"file": "ca-persena-sw-pr-p2.webp",
-"w": 573,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "GRAWELLO\\PROSTOKĄT\\2. Packshot\\Packshot_Grawello_Smooth_White_2500x2500px_300dpi_prostokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-orion-srebrny-p": {
-"file": "ca-orion-srebrny-p.webp",
-"w": 760,
-"h": 364,
-"kind": "pack",
-"alpha": true,
-"src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\1. PACKSHOT\\Packshot_Orion_Srebny_2500x2500px_300dpi_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-orion-srebrny-a1": {
-"file": "ca-orion-srebrny-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\2. ARANŻACJE\\Aranżacja_Orion_Srebny_2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-orion-black-p": {
-"file": "ca-orion-black-p.webp",
-"w": 760,
-"h": 378,
-"kind": "pack",
-"alpha": true,
-"src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\1. PACKSHOT\\Packshot_Orion_Czarny_2500x2500px_300dpi_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-orion-black-a1": {
-"file": "ca-orion-black-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\2. ARANŻACJE\\Aranżacja_Orion_Czarny_2500x2500px_300dpi.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-nosnik-br-kw-p": {
-"file": "ca-nosnik-br-kw-p.webp",
-"w": 760,
-"h": 611,
-"kind": "pack",
-"alpha": true,
-"src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\Packshot_Nośnik_brodzikowy_2500x2500px_300dpi_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-nosnik-br-kw-p2": {
-"file": "ca-nosnik-br-kw-p2.webp",
-"w": 760,
-"h": 734,
-"kind": "pack",
-"alpha": true,
-"src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\Packshot_Nośnik_brodzikowy_2500x2500px_300dpi_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-nosnik-br-kw-x1": {
-"file": "ca-nosnik-br-kw-x1.webp",
-"w": 1200,
-"h": 670,
-"kind": "extra",
-"alpha": false,
-"src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\schedpol - możliwość obudowy płytkami.jpg",
-"base": "ca",
-"orig": [
-2752,
-1536
-],
-"tb": false
-},
-"ca-nosnik-w-pr-p": {
-"file": "ca-nosnik-w-pr-p.webp",
-"w": 760,
-"h": 561,
-"kind": "pack",
-"alpha": true,
-"src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\2. Packshot\\Packshot_nośnik rozmiar 120-140 z jedną przedłużką 20cm_2500x2500px_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-nosnik-w-pr-a1": {
-"file": "ca-nosnik-w-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\1. Aranżacja\\Aranżacja_nośnik_prostokątny_do_wanien-2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-nosnik-w-pr-x1": {
-"file": "ca-nosnik-w-pr-x1.webp",
-"w": 1200,
-"h": 670,
-"kind": "extra",
-"alpha": false,
-"src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\1. Aranżacja\\schedpol - możliwość obudowania płytkami.jpg",
-"base": "ca",
-"orig": [
-2752,
-1536
-],
-"tb": false
-},
-"ca-nosnik-w-pol-p": {
-"file": "ca-nosnik-w-pol-p.webp",
-"w": 760,
-"h": 507,
-"kind": "pack",
-"alpha": true,
-"src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\1. Packshot\\Packshot_nosnik_do_półokrągłych_wanien_2500x2500px_300dpi_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-nosnik-w-pol-p2": {
-"file": "ca-nosnik-w-pol-p2.webp",
-"w": 760,
-"h": 579,
-"kind": "pack",
-"alpha": true,
-"src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\1. Packshot\\Packshot_nosnik_do_półokrągłych_wanien_2500x2500px_300dpi_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-bs-pr-p": {
-"file": "ca-lena-bs-pr-p.webp",
-"w": 760,
-"h": 544,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BLACK STONE\\01. Prostokąt\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi prostokąt png.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-bs-pr-a1": {
-"file": "ca-lena-bs-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\01. Prostokąt\\lena black stone aranżacja prostokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-lena-bs-kw-p": {
-"file": "ca-lena-bs-kw-p.webp",
-"w": 760,
-"h": 619,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BLACK STONE\\02. Kwadrat\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi kwadrat. PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-bs-kw-a1": {
-"file": "ca-lena-bs-kw-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\02. Kwadrat\\lena black stone aranżacja kwadrat.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-lena-bs-pol-p": {
-"file": "ca-lena-bs-pol-p.webp",
-"w": 760,
-"h": 545,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BLACK STONE\\03. Półokrągły\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi półokrągły PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-bs-pol-a1": {
-"file": "ca-lena-bs-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\03. Półokrągły\\lena black stone aranżacja półokrągły.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-lena-bs-5k-p": {
-"file": "ca-lena-bs-5k-p.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "1.LENA\\Lena NEW BLACK STONE\\04. Pieciokąt\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi pieciokąt PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-lena-bs-5k-a1": {
-"file": "ca-lena-bs-5k-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\04. Pieciokąt\\lena black stone aranżacja pięciokąt.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-sw-kw-p": {
-"file": "ca-vina-sw-kw-p.webp",
-"w": 760,
-"h": 661,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_kwadrat_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-kw-p2": {
-"file": "ca-vina-sw-kw-p2.webp",
-"w": 760,
-"h": 757,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_kwadrat_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-kw-a1": {
-"file": "ca-vina-sw-kw-a1.webp",
-"w": 1597,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Minera_Smooth_White_2500x2500px_300dpi_kwadrat #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2505
-],
-"tb": false
-},
-"ca-vina-sw-pr-p": {
-"file": "ca-vina-sw-pr-p.webp",
-"w": 760,
-"h": 570,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_prostokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-pr-p2": {
-"file": "ca-vina-sw-pr-p2.webp",
-"w": 760,
-"h": 505,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_prostokąt_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-pr-a1": {
-"file": "ca-vina-sw-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_prostokąt #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-sw-pol-p": {
-"file": "ca-vina-sw-pol-p.webp",
-"w": 760,
-"h": 558,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_półokrągły_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-pol-p2": {
-"file": "ca-vina-sw-pol-p2.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_półokrągły_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-sw-pol-a1": {
-"file": "ca-vina-sw-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_półokragły #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-sw-pol-a2": {
-"file": "ca-vina-sw-pol-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_półokragły #3.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-ws-kw-p": {
-"file": "ca-vina-ws-kw-p.webp",
-"w": 760,
-"h": 662,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_kwadrat_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-ws-kw-p2": {
-"file": "ca-vina-ws-kw-p2.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_kwadrat_PNG #2.png",
-"base": "ca",
-"orig": [
-2502,
-2502
-],
-"tb": true
-},
-"ca-vina-ws-kw-a1": {
-"file": "ca-vina-ws-kw-a1.webp",
-"w": 1594,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_kwadrat #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2510
-],
-"tb": false
-},
-"ca-vina-ws-kw-a2": {
-"file": "ca-vina-ws-kw-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_kwadrat #3.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-ws-pr-p": {
-"file": "ca-vina-ws-pr-p.webp",
-"w": 760,
-"h": 570,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_prostokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-ws-pr-p2": {
-"file": "ca-vina-ws-pr-p2.webp",
-"w": 760,
-"h": 505,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_prostokąt_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-ws-pr-a1": {
-"file": "ca-vina-ws-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_prostokąt #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-ws-pol-p": {
-"file": "ca-vina-ws-pol-p.webp",
-"w": 760,
-"h": 555,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_półokragły_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-ws-pol-p2": {
-"file": "ca-vina-ws-pol-p2.webp",
-"w": 760,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_półokragły_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-ws-pol-a1": {
-"file": "ca-vina-ws-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_półokrągły #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-bs-kw-p": {
-"file": "ca-vina-bs-kw-p.webp",
-"w": 760,
-"h": 663,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_kwadrat_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-kw-p2": {
-"file": "ca-vina-bs-kw-p2.webp",
-"w": 760,
-"h": 758,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_kwadrat_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-kw-a1": {
-"file": "ca-vina-bs-kw-a1.webp",
-"w": 1597,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_Black_Stone_2500x2500px_300dpi_kwadrat #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2504
-],
-"tb": false
-},
-"ca-vina-bs-pr-p": {
-"file": "ca-vina-bs-pr-p.webp",
-"w": 760,
-"h": 570,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_prostokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-pr-p2": {
-"file": "ca-vina-bs-pr-p2.webp",
-"w": 760,
-"h": 509,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_prostokąt_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-pr-a1": {
-"file": "ca-vina-bs-pr-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Black-Stone_2500x2500px_300dpi_prostokąt #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-bs-pr-a2": {
-"file": "ca-vina-bs-pr-a2.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Black-Stone_2500x2500px_300dpi_prostokąt #3.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-vina-bs-pol-p": {
-"file": "ca-vina-bs-pol-p.webp",
-"w": 760,
-"h": 555,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_półokrągły_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-pol-p2": {
-"file": "ca-vina-bs-pol-p2.webp",
-"w": 758,
-"h": 760,
-"kind": "pack",
-"alpha": true,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_półokrągły_PNG #2.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-vina-bs-pol-a1": {
-"file": "ca-vina-bs-pol-a1.webp",
-"w": 1600,
-"h": 1600,
-"kind": "scene",
-"alpha": false,
-"src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Black_Stone_2500x2500px_300dpi_półokrągły #1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-minera-cs-pr-p": {
-"file": "ca-minera-cs-pr-p.webp",
-"w": 760,
-"h": 356,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\02. Packshot\\minera_prostokąt_whitestone_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ct-pr-p": {
-"file": "ca-minera-ct-pr-p.webp",
-"w": 760,
-"h": 356,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\02. Packshot\\minera_prostokąt_whitestone_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-cs-kw-p": {
-"file": "ca-minera-cs-kw-p.webp",
-"w": 760,
-"h": 402,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\minera_kwadrat_WS_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ct-kw-p": {
-"file": "ca-minera-ct-kw-p.webp",
-"w": 760,
-"h": 402,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\minera_kwadrat_WS_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-cs-pol-p": {
-"file": "ca-minera-cs-pol-p.webp",
-"w": 760,
-"h": 338,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-minera-ct-pol-p": {
-"file": "ca-minera-ct-pol-p.webp",
-"w": 760,
-"h": 338,
-"kind": "pack",
-"alpha": true,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły_2500x2500.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"ca-atla-cs-kw-p": {
-"file": "ca-atla-cs-kw-p.webp",
-"w": 760,
-"h": 475,
-"kind": "pack",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_kwadrat_białastruktura_2500x2500_300dpi1.jpg",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": false
-},
-"ca-atla-cs-pr-p": {
-"file": "ca-atla-cs-pr-p.webp",
-"w": 760,
-"h": 483,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\5905805717809_01c_CP.png",
-"base": "ca",
-"orig": [
-3600,
-3600
-],
-"tb": true
-},
-"ca-atla-cs-pol-p": {
-"file": "ca-atla-cs-pol-p.webp",
-"w": 760,
-"h": 759,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\02. Packshot\\atla_whitestone_zdjęcie dodatkowo.png",
-"base": "ca",
-"orig": [
-2600,
-2600
-],
-"tb": true
-},
-"ca-atla-cs-5k-p": {
-"file": "ca-atla-cs-5k-p.webp",
-"w": 760,
-"h": 717,
-"kind": "pack",
-"alpha": true,
-"src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG.png",
-"base": "ca",
-"orig": [
-2500,
-2500
-],
-"tb": true
-},
-"rys:ca-atla-sw-kw.jpg": {
-"file": "rys/ca-atla-sw-kw.jpg",
-"w": 1501,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_kwadrat-JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-atla-sw-5k.jpg": {
-"file": "rys/ca-atla-sw-5k.jpg",
-"w": 1384,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\03. Rysunek techniczny\\atla pięciokąt rysunek techniczny.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-atla-sw-pr.jpg": {
-"file": "rys/ca-atla-sw-pr.jpg",
-"w": 1700,
-"h": 1525,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_SMOOTH_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-atla-sw-pol.jpg": {
-"file": "rys/ca-atla-sw-pol.jpg",
-"w": 1486,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_półokrągły_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-atla-ws-pr.jpg": {
-"file": "rys/ca-atla-ws-pr.jpg",
-"w": 1700,
-"h": 1537,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-atla-bs-pr.jpg": {
-"file": "rys/ca-atla-bs-pr.jpg",
-"w": 1700,
-"h": 1537,
-"kind": "draw",
-"alpha": false,
-"src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-sw-kw.png": {
-"file": "rys/ca-lena-sw-kw.png",
-"w": 1700,
-"h": 1696,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\rysunki techniczne lena\\LENA - RYSUNEK TECHNICZNY KWADRAT BIAŁY GŁADKI.png",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-sw-5k.jpg": {
-"file": "rys/ca-lena-sw-5k.jpg",
-"w": 1432,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\03. Rysunek techniczny\\Rysunk_techniczny_Lena_New_2500x2500px_300dpi_pięciokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-sw-pr.jpg": {
-"file": "rys/ca-lena-sw-pr.jpg",
-"w": 1491,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Lena_New_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-sw-pol.png": {
-"file": "rys/ca-lena-sw-pol.png",
-"w": 1700,
-"h": 1696,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\rysunki techniczne lena\\LENA - RYSUNEK TECHNICZNY PÓŁOKRĄGŁY BIAŁY GŁADKI.png",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-bs-kw.jpg": {
-"file": "rys/ca-lena-bs-kw.jpg",
-"w": 1512,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\02. Kwadrat\\03. Rysunek techniczny\\lena black stone.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-bs-pr.jpg": {
-"file": "rys/ca-lena-bs-pr.jpg",
-"w": 1490,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\01. Prostokąt\\03. Rysunek techniczny\\rys techniczny lena new black stone.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-lena-bs-pol.jpg": {
-"file": "rys/ca-lena-bs-pol.jpg",
-"w": 1438,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "1.LENA\\Lena NEW BLACK STONE\\03. Półokrągły\\03. Rysunek techniczny\\rysunek techniczny lena new black stone.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-minera-ws-kw.jpg": {
-"file": "rys/ca-minera-ws-kw.jpg",
-"w": 1423,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\03. Rysunek techniczny\\Rysunek_techniczny_Minera_2500x2500px_300dpi_kwadrat_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-minera-ws-pr.jpg": {
-"file": "rys/ca-minera-ws-pr.jpg",
-"w": 1515,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Minera_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-minera-ws-pol-100.png": {
-"file": "rys/ca-minera-ws-pol-100.png",
-"w": 344,
-"h": 514,
-"kind": "draw",
-"alpha": false,
-"src": "2.MINERA\\5905805718523_rys-tech.png",
-"base": "ca",
-"tb": false
-},
-"rys:ca-minera-ws-pol-80.jpg": {
-"file": "rys/ca-minera-ws-pol-80.jpg",
-"w": 1222,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\03. Rysunek techniczny\\Etrusco_polokragly_2021.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-vina-sw-kw.jpg": {
-"file": "rys/ca-vina-sw-kw.jpg",
-"w": 1381,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_kwadrat_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-vina-sw-pr.jpg": {
-"file": "rys/ca-vina-sw-pr.jpg",
-"w": 1410,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_prostokąt_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-vina-sw-pol.jpg": {
-"file": "rys/ca-vina-sw-pol.jpg",
-"w": 1387,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-merida-sw-kw.jpg": {
-"file": "rys/ca-merida-sw-kw.jpg",
-"w": 1372,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "GRANDO PLUS\\3. rysunek techniczny\\Rysunek_techniczny_Grando_Plus_2500x2500px_300dpi_kwadrat_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-persena-sw-pr.jpg": {
-"file": "rys/ca-persena-sw-pr.jpg",
-"w": 1434,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "GRAWELLO\\PROSTOKĄT\\3. Rys techniczny\\Rysunek_techniczny_Grawello_2500x2500px_300dpi_prostokąt-JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-luma-sw-kw.jpg": {
-"file": "rys/ca-luma-sw-kw.jpg",
-"w": 1402,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "ZEFIR\\1. kwadrat\\3. rysunek techniczny\\Rysunek_Techniczny_Zefir_2500x2500px_300dpi_kwadrat_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-luma-sw-pol.jpg": {
-"file": "rys/ca-luma-sw-pol.jpg",
-"w": 1391,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "ZEFIR\\2. półokrągły\\3. rysunek techniczny\\Rysunek_techniczny_Zefir_2500x2500px_300dpi_półokragły_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-orion-black.jpg": {
-"file": "rys/ca-orion-black.jpg",
-"w": 1700,
-"h": 1375,
-"kind": "draw",
-"alpha": false,
-"src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\3. RYSUNKI TECHNICZNE\\Rysunek_techniczny_Orion_Czarny_2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-orion-srebrny.jpg": {
-"file": "rys/ca-orion-srebrny.jpg",
-"w": 1700,
-"h": 1437,
-"kind": "draw",
-"alpha": false,
-"src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\3. RYSUNKI TECHNICZNE\\Rysunek_techniczny_Orion_Srebny_2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-nosnik-br-kw.jpg": {
-"file": "rys/ca-nosnik-br-kw.jpg",
-"w": 1158,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\3. Rys techniczny\\Rysunek_techniczny_nośnik_brodzikowy-2500x2500px-300dpi_JPG.jpg",
-"base": "ca",
-"tb": false
-},
-"rys:ca-nosnik-w-pol.jpg": {
-"file": "rys/ca-nosnik-w-pol.jpg",
-"w": 1506,
-"h": 1700,
-"kind": "draw",
-"alpha": false,
-"src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\3. Rys techniczny\\_Rysunek_techniczny_Elementy_nosnika_do_wanien_półokrągłych_2500x2500px_300dpi_JPG.jpg",
-"base": "ca",
-"tb": false
-}
+ "tex-white-stone": {
+  "file": "tex-white-stone.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "BALANS\\BALANS BIAŁY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500 px\\BALANS BIAŁY KAMIEŃ KWADRAT\\5. ZDJĘCIA DODATKOWE\\BIAŁY KAMIEŃ - TEKSTURA.png",
+  "base": "p",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "tex-black-stone": {
+  "file": "tex-black-stone.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "BALANS\\BALANS CZARNY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500px i 300dpi\\BALANS CZARNY KAMIEŃ KWADRAT\\zdjęcia dodatkowe\\tekstura - black 01 A 3k.jpg",
+  "base": "p",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "tex-cashmere": {
+  "file": "tex-cashmere.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "BALANS\\BALANS KASZMIROWY KAMIEŃ\\GOTOWE PACZKI - min. 2500x2500px i 300dpi\\Bezszwowy kaszmir.jpg",
+  "base": "p",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": false
+ },
+ "wc-tex-sw": {
+  "file": "wc-tex-sw.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "ŚCIANKA\\1. Thin (1cm)\\1. Smooth White Thin (1 cm)\\1. Aranżacja\\Aranżacja_zbliżenie_ścianka_thin_1cm_Smooth_White_2500x2500px_300dpi_JPG.jpg",
+  "base": "p",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-lena-sw-pr-p": {
+  "file": "ca-lena-sw-pr-p.webp",
+  "w": 760,
+  "h": 502,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi prostokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-sw-pr-a1": {
+  "file": "ca-lena-sw-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\lena prostokąt aranżacja.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-lena-sw-pr70-p": {
+  "file": "ca-lena-sw-pr70-p.webp",
+  "w": 760,
+  "h": 591,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\rozmiar 70x80,70x90\\packshot\\lena_prostokąt_packshot1.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-sw-kw-p": {
+  "file": "ca-lena-sw-kw-p.webp",
+  "w": 760,
+  "h": 590,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\02.01. Kwadrat (dziura do góry)\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi kawadrat do góry PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-sw-kw-a1": {
+  "file": "ca-lena-sw-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\02.01. Kwadrat (dziura do góry)\\lena kwadrat aranżacja.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-lena-sw-pol-p": {
+  "file": "ca-lena-sw-pol-p.webp",
+  "w": 760,
+  "h": 545,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\03. Półokrągły\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi półokrągły PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-sw-pol-a1": {
+  "file": "ca-lena-sw-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\03. Półokrągły\\Photorealistic_modern_bathroom_Nano_Banana_Pro_67241.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-lena-sw-5k-p": {
+  "file": "ca-lena-sw-5k-p.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\02. Packshot\\Packshoot Lena SW 2500x2500px 300dpi PIECIOKĄT PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-sw-5k-a1": {
+  "file": "ca-lena-sw-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\Photorealistic_modern_bathroom_Nano_Banana_Pro_69531.png",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-minera-bs-kw-p": {
+  "file": "ca-minera-bs-kw-p.webp",
+  "w": 760,
+  "h": 586,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi kwadrat PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-bs-kw-a1": {
+  "file": "ca-minera-bs-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi kwadrat kopia.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-bs-kw-tex": {
+  "file": "ca-minera-bs-kw-tex.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "2.MINERA\\01. Minera Black Stone\\Kwadrat\\4. ZDJĘCIE DODATKOWE\\Czarny kamień struktura.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-bs-pr-p": {
+  "file": "ca-minera-bs-pr-p.webp",
+  "w": 760,
+  "h": 509,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\01. Minera Black Stone\\Prostokąt\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi prostokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-bs-pr-a1": {
+  "file": "ca-minera-bs-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\01. Minera Black Stone\\Prostokąt\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi prostokąt kopia.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-bs-pol-p": {
+  "file": "ca-minera-bs-pol-p.webp",
+  "w": 760,
+  "h": 704,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\01. Minera Black Stone\\Półokrągły\\02. Packshot\\Packshot Minera BS 2500x2500pc 300dpi PÓŁOKRĄGŁY PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-bs-pol-a1": {
+  "file": "ca-minera-bs-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\01. Minera Black Stone\\Półokrągły\\01. Aranżacja\\Aranżacja Minera BS 2500x2500px 300dpi półokrągły kopia.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-ws-pr-p": {
+  "file": "ca-minera-ws-pr-p.webp",
+  "w": 760,
+  "h": 356,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\02. Packshot\\minera_prostokąt_whitestone_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-pr-p2": {
+  "file": "ca-minera-ws-pr-p2.webp",
+  "w": 760,
+  "h": 569,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\Minera_prostokąt.png",
+  "base": "ca",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-pr-a1": {
+  "file": "ca-minera-ws-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi prostokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-ws-pr-tex": {
+  "file": "ca-minera-ws-pr-tex.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\4. ZDJĘCIA DODATKOWE\\tekstura White Stone RAL 9016.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-minera-ws-kw-p": {
+  "file": "ca-minera-ws-kw-p.webp",
+  "w": 760,
+  "h": 402,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\minera_kwadrat_WS_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-kw-p2": {
+  "file": "ca-minera-ws-kw-p2.webp",
+  "w": 760,
+  "h": 402,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\5905805718271_packshot.png",
+  "base": "ca",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-kw-a1": {
+  "file": "ca-minera-ws-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi kwadrat.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-ws-pol-p": {
+  "file": "ca-minera-ws-pol-p.webp",
+  "w": 760,
+  "h": 338,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-pol-p2": {
+  "file": "ca-minera-ws-pol-p2.webp",
+  "w": 760,
+  "h": 754,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły.png",
+  "base": "ca",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": true
+ },
+ "ca-minera-ws-pol-a1": {
+  "file": "ca-minera-ws-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\01. Aranżacja\\Aranżacja Minera WS 2500x2500px 300dpi półokrągły.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-kw-p": {
+  "file": "ca-atla-bs-kw-p.webp",
+  "w": 760,
+  "h": 643,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\02. Packshoot\\Packshot Atla BS 2500x2500px 300 dpi kwadrat JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-kw-p2": {
+  "file": "ca-atla-bs-kw-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\02. Packshoot\\Atla CS kwadrat.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-kw-a1": {
+  "file": "ca-atla-bs-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi kwadrat #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-pr-p": {
+  "file": "ca-atla-bs-pr-p.webp",
+  "w": 760,
+  "h": 544,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi prostokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-bs-pr-p2": {
+  "file": "ca-atla-bs-pr-p2.webp",
+  "w": 760,
+  "h": 508,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\02. Packshot\\Atla czarny strukturalny prostokątny.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-bs-pr-a1": {
+  "file": "ca-atla-bs-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi prostokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-pr-a2": {
+  "file": "ca-atla-bs-pr-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla BS 2500x2500px 300dpi prostokąt #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-5k-p": {
+  "file": "ca-atla-bs-5k-p.webp",
+  "w": 760,
+  "h": 717,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Black Stone\\03. Pieciokąt\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi pieciokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-bs-5k-a1": {
+  "file": "ca-atla-bs-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\03. Pieciokąt\\01. Aranżacja\\Atla BS 2500x2500px 300 dpi pieciokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-pol-p": {
+  "file": "ca-atla-bs-pol-p.webp",
+  "w": 760,
+  "h": 522,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\02. Packshot\\Packshot Atla BS 2500x2500px 300 dpi półkrągły PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-bs-pol-a1": {
+  "file": "ca-atla-bs-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\01. Aranżacja\\Atla black stone połokrągły.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-bs-pol-tex": {
+  "file": "ca-atla-bs-pol-tex.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\04. Półokrągły\\04. zdjęcia dodatkowe\\tekstura - black 01 A 3k.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-atla-sw-kw-p": {
+  "file": "ca-atla-sw-kw-p.webp",
+  "w": 760,
+  "h": 591,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-sw-kw-p2": {
+  "file": "ca-atla-sw-kw-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-sw-kw-a1": {
+  "file": "ca-atla-sw-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla SW 2500x2500px 300dpi kwadrat.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-sw-pr-p": {
+  "file": "ca-atla-sw-pr-p.webp",
+  "w": 760,
+  "h": 482,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi prostokąt.pdf PNG.png",
+  "base": "ca",
+  "orig": [
+   2459,
+   2158
+  ],
+  "tb": true
+ },
+ "ca-atla-sw-pr-p2": {
+  "file": "ca-atla-sw-pr-p2.webp",
+  "w": 586,
+  "h": 760,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi prostokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-sw-pr-a1": {
+  "file": "ca-atla-sw-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla SW 2500x2500px 300dpi prostokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-sw-5k-p": {
+  "file": "ca-atla-sw-5k-p.webp",
+  "w": 760,
+  "h": 717,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi pieciokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2454,
+   2398
+  ],
+  "tb": true
+ },
+ "ca-atla-sw-5k-a1": {
+  "file": "ca-atla-sw-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\01. Aranżacja\\Alta smooth white pięciokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-sw-pol-p": {
+  "file": "ca-atla-sw-pol-p.webp",
+  "w": 760,
+  "h": 497,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\02. Packshot\\Packshot Atls SW 2500x2500px 300dpi półokrągły PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-sw-pol-a1": {
+  "file": "ca-atla-sw-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\01. Aranżacja\\atla połokrąbły biały gładki.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-kw-p": {
+  "file": "ca-atla-ws-kw-p.webp",
+  "w": 760,
+  "h": 475,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_kwadrat_białastruktura_2500x2500_300dpi1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-kw-p2": {
+  "file": "ca-atla-ws-kw-p2.webp",
+  "w": 760,
+  "h": 759,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_WS_kwadrat_2500x2500 PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-ws-kw-a1": {
+  "file": "ca-atla-ws-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla WS 2500x2500px 300 dpi kwadrat.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-pr-p": {
+  "file": "ca-atla-ws-pr-p.webp",
+  "w": 760,
+  "h": 483,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\5905805717809_01c_CP.png",
+  "base": "ca",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": true
+ },
+ "ca-atla-ws-pr-p2": {
+  "file": "ca-atla-ws-pr-p2.webp",
+  "w": 760,
+  "h": 526,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\Atla White Stoneprostokątny 2020_odplyw dół.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-pr-a1": {
+  "file": "ca-atla-ws-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla WS 2500x2500px 300 dpi prostokąt _2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-pol-p": {
+  "file": "ca-atla-ws-pol-p.webp",
+  "w": 760,
+  "h": 759,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\02. Packshot\\atla_whitestone_zdjęcie dodatkowo.png",
+  "base": "ca",
+  "orig": [
+   2600,
+   2600
+  ],
+  "tb": true
+ },
+ "ca-atla-ws-pol-a1": {
+  "file": "ca-atla-ws-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\01. Aranżacja\\atla_white stone_półokrągły jpg.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-pol-tex": {
+  "file": "ca-atla-ws-pol-tex.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\04. zdjęcie dodatkowe\\Biały Kamień struktura.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ws-5k-p": {
+  "file": "ca-atla-ws-5k-p.webp",
+  "w": 760,
+  "h": 717,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-ws-5k-p2": {
+  "file": "ca-atla-ws-5k-p2.webp",
+  "w": 760,
+  "h": 759,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-ws-5k-a1": {
+  "file": "ca-atla-ws-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\01. Aranżacja\\Atla_White_Stone_2500x2500px_300dpi_pięciokąt_JPG #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-cm-kw-p": {
+  "file": "ca-atla-cm-kw-p.webp",
+  "w": 760,
+  "h": 591,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cashmere mat\\kwadrat\\Packshot Atls SW 2500x2500px 300dpi KWADRAT PNG kopia(1).png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-cm-kw-a1": {
+  "file": "ca-atla-cm-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cashmere mat\\kwadrat\\Atla kaszmir - kwadrat aranżacja.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-atla-cm-pr-p": {
+  "file": "ca-atla-cm-pr-p.webp",
+  "w": 760,
+  "h": 482,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Packshot Atls SW 2500x2500px 300dpi prostokąt.pdf PNG kopia.png",
+  "base": "ca",
+  "orig": [
+   2459,
+   2158
+  ],
+  "tb": true
+ },
+ "ca-atla-cm-pr-a1": {
+  "file": "ca-atla-cm-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Atla Kaszmir - prostokąt aranżacja.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-atla-cm-pr-a2": {
+  "file": "ca-atla-cm-pr-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cashmere mat\\prostokąt\\Atla Kaszmir - prostokąt aranżacja_2.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-atla-cm-5k-p": {
+  "file": "ca-atla-cm-5k-p.webp",
+  "w": 760,
+  "h": 717,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cashmere mat\\pięciokąt\\Packshot Atls SW 2500x2500px 300dpi pieciokąt PNG kopia.png",
+  "base": "ca",
+  "orig": [
+   2454,
+   2398
+  ],
+  "tb": true
+ },
+ "ca-atla-cm-5k-a1": {
+  "file": "ca-atla-cm-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cashmere mat\\pięciokąt\\Atla kaszmir - pięciokąt aranżacja1.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-atla-cm-pol-p": {
+  "file": "ca-atla-cm-pol-p.webp",
+  "w": 760,
+  "h": 497,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cashmere mat\\półokrągły\\Packshot Atls SW 2500x2500px 300dpi półokrągły PNG kopia.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-cm-pol-a1": {
+  "file": "ca-atla-cm-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cashmere mat\\półokrągły\\Atla kaszmir - półokrągły aranażacja.jpg",
+  "base": "ca",
+  "orig": [
+   2048,
+   2048
+  ],
+  "tb": false
+ },
+ "ca-luma-sw-kw-p": {
+  "file": "ca-luma-sw-kw-p.webp",
+  "w": 760,
+  "h": 606,
+  "kind": "pack",
+  "alpha": true,
+  "src": "ZEFIR\\1. kwadrat\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_kwadrat_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-luma-sw-kw-p2": {
+  "file": "ca-luma-sw-kw-p2.webp",
+  "w": 758,
+  "h": 760,
+  "kind": "pack",
+  "alpha": false,
+  "src": "ZEFIR\\1. kwadrat\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_kwadrat_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2393,
+   2399
+  ],
+  "tb": false
+ },
+ "ca-luma-sw-kw-a1": {
+  "file": "ca-luma-sw-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-luma-sw-kw-a2": {
+  "file": "ca-luma-sw-kw-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-luma-sw-kw-a3": {
+  "file": "ca-luma-sw-kw-a3.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "ZEFIR\\1. kwadrat\\2. aranżacja\\Aranżacja_Zefir-2500x2500px_300dpi_kwadrat #3.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-luma-sw-pol-p": {
+  "file": "ca-luma-sw-pol-p.webp",
+  "w": 760,
+  "h": 557,
+  "kind": "pack",
+  "alpha": true,
+  "src": "ZEFIR\\2. półokrągły\\1. packshot\\Packshot_Zefir_Smooth_White_2500x2500px_300dpi_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-luma-sw-pol-p2": {
+  "file": "ca-luma-sw-pol-p2.webp",
+  "w": 758,
+  "h": 760,
+  "kind": "pack",
+  "alpha": false,
+  "src": "ZEFIR\\2. półokrągły\\1. packshot\\Zefir_polokragly_2_2500x2500px_300dpi.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2508
+  ],
+  "tb": false
+ },
+ "ca-panel-luma-sw-pol80-p": {
+  "file": "ca-panel-luma-sw-pol80-p.webp",
+  "w": 760,
+  "h": 299,
+  "kind": "pack",
+  "alpha": true,
+  "src": "PANEL DO ZEFIRA\\3. 80X80X22,5 R55\\Packshot_panel_do_Zefira_2500x2500px_300dpi_80x80x22,5_R55_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-panel-luma-sw-pol90-p": {
+  "file": "ca-panel-luma-sw-pol90-p.webp",
+  "w": 760,
+  "h": 299,
+  "kind": "pack",
+  "alpha": true,
+  "src": "PANEL DO ZEFIRA\\5. 90X90X22,5 R55\\Packshot_panel_do_Zefir_2500x2500px_300dpi_90x90x22,5_R55_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-merida-sw-kw-p": {
+  "file": "ca-merida-sw-kw-p.webp",
+  "w": 760,
+  "h": 635,
+  "kind": "pack",
+  "alpha": true,
+  "src": "GRANDO PLUS\\1. packshot\\Packshot_Grando_Plus_Smooth_White_2500x2500px_300dpi_KWADRAT_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-merida-sw-kw-a1": {
+  "file": "ca-merida-sw-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "GRANDO PLUS\\2. aranżacja\\Aranżacja_Grando_Plus_2500x2500px_300dpi_kwadrat #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-merida-sw-kw-a2": {
+  "file": "ca-merida-sw-kw-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "GRANDO PLUS\\2. aranżacja\\Aranżacja_Grando_Plus_2500x2500px_300dpi_kwadrat #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-persena-sw-pr-p": {
+  "file": "ca-persena-sw-pr-p.webp",
+  "w": 760,
+  "h": 565,
+  "kind": "pack",
+  "alpha": true,
+  "src": "GRAWELLO\\PROSTOKĄT\\2. Packshot\\Packshot_Grawello_Smooth_White_2500x2500px_300dpi_prostokąt_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-persena-sw-pr-p2": {
+  "file": "ca-persena-sw-pr-p2.webp",
+  "w": 573,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "GRAWELLO\\PROSTOKĄT\\2. Packshot\\Packshot_Grawello_Smooth_White_2500x2500px_300dpi_prostokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-orion-srebrny-p": {
+  "file": "ca-orion-srebrny-p.webp",
+  "w": 760,
+  "h": 364,
+  "kind": "pack",
+  "alpha": true,
+  "src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\1. PACKSHOT\\Packshot_Orion_Srebny_2500x2500px_300dpi_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-orion-srebrny-a1": {
+  "file": "ca-orion-srebrny-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\2. ARANŻACJE\\Aranżacja_Orion_Srebny_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-orion-black-p": {
+  "file": "ca-orion-black-p.webp",
+  "w": 760,
+  "h": 378,
+  "kind": "pack",
+  "alpha": true,
+  "src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\1. PACKSHOT\\Packshot_Orion_Czarny_2500x2500px_300dpi_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-orion-black-a1": {
+  "file": "ca-orion-black-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\2. ARANŻACJE\\Aranżacja_Orion_Czarny_2500x2500px_300dpi.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-nosnik-br-kw-p": {
+  "file": "ca-nosnik-br-kw-p.webp",
+  "w": 760,
+  "h": 611,
+  "kind": "pack",
+  "alpha": true,
+  "src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\Packshot_Nośnik_brodzikowy_2500x2500px_300dpi_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-nosnik-br-kw-p2": {
+  "file": "ca-nosnik-br-kw-p2.webp",
+  "w": 760,
+  "h": 734,
+  "kind": "pack",
+  "alpha": true,
+  "src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\Packshot_Nośnik_brodzikowy_2500x2500px_300dpi_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-nosnik-br-kw-x1": {
+  "file": "ca-nosnik-br-kw-x1.webp",
+  "w": 1200,
+  "h": 670,
+  "kind": "extra",
+  "alpha": false,
+  "src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\2. Packshot\\schedpol - możliwość obudowy płytkami.jpg",
+  "base": "ca",
+  "orig": [
+   2752,
+   1536
+  ],
+  "tb": false
+ },
+ "ca-nosnik-w-pr-p": {
+  "file": "ca-nosnik-w-pr-p.webp",
+  "w": 760,
+  "h": 561,
+  "kind": "pack",
+  "alpha": true,
+  "src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\2. Packshot\\Packshot_nośnik rozmiar 120-140 z jedną przedłużką 20cm_2500x2500px_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-nosnik-w-pr-a1": {
+  "file": "ca-nosnik-w-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\1. Aranżacja\\Aranżacja_nośnik_prostokątny_do_wanien-2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-nosnik-w-pr-x1": {
+  "file": "ca-nosnik-w-pr-x1.webp",
+  "w": 1200,
+  "h": 670,
+  "kind": "extra",
+  "alpha": false,
+  "src": "NOŚNIK\\nośnik do wanien prostokątnych\\1.1  Nosnik PROSTOKĄTNY do wanien\\1. Aranżacja\\schedpol - możliwość obudowania płytkami.jpg",
+  "base": "ca",
+  "orig": [
+   2752,
+   1536
+  ],
+  "tb": false
+ },
+ "ca-nosnik-w-pol-p": {
+  "file": "ca-nosnik-w-pol-p.webp",
+  "w": 760,
+  "h": 507,
+  "kind": "pack",
+  "alpha": true,
+  "src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\1. Packshot\\Packshot_nosnik_do_półokrągłych_wanien_2500x2500px_300dpi_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-nosnik-w-pol-p2": {
+  "file": "ca-nosnik-w-pol-p2.webp",
+  "w": 760,
+  "h": 579,
+  "kind": "pack",
+  "alpha": true,
+  "src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\1. Packshot\\Packshot_nosnik_do_półokrągłych_wanien_2500x2500px_300dpi_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-bs-pr-p": {
+  "file": "ca-lena-bs-pr-p.webp",
+  "w": 760,
+  "h": 544,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\01. Prostokąt\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi prostokąt png.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-bs-pr-a1": {
+  "file": "ca-lena-bs-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\01. Prostokąt\\lena black stone aranżacja prostokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-lena-bs-kw-p": {
+  "file": "ca-lena-bs-kw-p.webp",
+  "w": 760,
+  "h": 619,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\02. Kwadrat\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi kwadrat. PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-bs-kw-a1": {
+  "file": "ca-lena-bs-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\02. Kwadrat\\lena black stone aranżacja kwadrat.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-lena-bs-pol-p": {
+  "file": "ca-lena-bs-pol-p.webp",
+  "w": 760,
+  "h": 545,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\03. Półokrągły\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi półokrągły PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-bs-pol-a1": {
+  "file": "ca-lena-bs-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\03. Półokrągły\\lena black stone aranżacja półokrągły.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-lena-bs-5k-p": {
+  "file": "ca-lena-bs-5k-p.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\04. Pieciokąt\\02. Packshot\\Packshot Lena BS 2500x2500px 300dpi pieciokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-lena-bs-5k-a1": {
+  "file": "ca-lena-bs-5k-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BLACK STONE\\04. Pieciokąt\\lena black stone aranżacja pięciokąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-sw-kw-p": {
+  "file": "ca-vina-sw-kw-p.webp",
+  "w": 760,
+  "h": 661,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_kwadrat_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-kw-p2": {
+  "file": "ca-vina-sw-kw-p2.webp",
+  "w": 760,
+  "h": 757,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_kwadrat_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-kw-a1": {
+  "file": "ca-vina-sw-kw-a1.webp",
+  "w": 1597,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Minera_Smooth_White_2500x2500px_300dpi_kwadrat #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2505
+  ],
+  "tb": false
+ },
+ "ca-vina-sw-pr-p": {
+  "file": "ca-vina-sw-pr-p.webp",
+  "w": 760,
+  "h": 570,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_prostokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-pr-p2": {
+  "file": "ca-vina-sw-pr-p2.webp",
+  "w": 760,
+  "h": 505,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_prostokąt_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-pr-a1": {
+  "file": "ca-vina-sw-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_prostokąt #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-sw-pol-p": {
+  "file": "ca-vina-sw-pol-p.webp",
+  "w": 760,
+  "h": 558,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_półokrągły_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-pol-p2": {
+  "file": "ca-vina-sw-pol-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Smooth_White_2500x2500px_300dpi_półokrągły_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-sw-pol-a1": {
+  "file": "ca-vina-sw-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_półokragły #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-sw-pol-a2": {
+  "file": "ca-vina-sw-pol-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Smooth_White_2500x2500px_300dpi_półokragły #3.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-ws-kw-p": {
+  "file": "ca-vina-ws-kw-p.webp",
+  "w": 760,
+  "h": 662,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_kwadrat_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-kw-p2": {
+  "file": "ca-vina-ws-kw-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_kwadrat_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2502,
+   2502
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-kw-a1": {
+  "file": "ca-vina-ws-kw-a1.webp",
+  "w": 1594,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_kwadrat #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2510
+  ],
+  "tb": false
+ },
+ "ca-vina-ws-kw-a2": {
+  "file": "ca-vina-ws-kw-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_kwadrat #3.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-ws-pr-p": {
+  "file": "ca-vina-ws-pr-p.webp",
+  "w": 760,
+  "h": 570,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_prostokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-pr-p2": {
+  "file": "ca-vina-ws-pr-p2.webp",
+  "w": 760,
+  "h": 505,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_prostokąt_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-pr-a1": {
+  "file": "ca-vina-ws-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_prostokąt #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-ws-pol-p": {
+  "file": "ca-vina-ws-pol-p.webp",
+  "w": 760,
+  "h": 555,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_półokragły_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-pol-p2": {
+  "file": "ca-vina-ws-pol-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_White_Stone_2500x2500px_300dpi_półokragły_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-ws-pol-a1": {
+  "file": "ca-vina-ws-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\2. BIAŁY KAMIEŃ\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_White_Stone_2500x2500px_300dpi_półokrągły #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-bs-kw-p": {
+  "file": "ca-vina-bs-kw-p.webp",
+  "w": 760,
+  "h": 663,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_kwadrat_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-kw-p2": {
+  "file": "ca-vina-bs-kw-p2.webp",
+  "w": 760,
+  "h": 758,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_kwadrat_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-kw-a1": {
+  "file": "ca-vina-bs-kw-a1.webp",
+  "w": 1597,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\1. KWADRAT\\2. ARANŻACJA\\Aranżacja_Medium_Black_Stone_2500x2500px_300dpi_kwadrat #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2504
+  ],
+  "tb": false
+ },
+ "ca-vina-bs-pr-p": {
+  "file": "ca-vina-bs-pr-p.webp",
+  "w": 760,
+  "h": 570,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_prostokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-pr-p2": {
+  "file": "ca-vina-bs-pr-p2.webp",
+  "w": 760,
+  "h": 509,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_prostokąt_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-pr-a1": {
+  "file": "ca-vina-bs-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Black-Stone_2500x2500px_300dpi_prostokąt #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-bs-pr-a2": {
+  "file": "ca-vina-bs-pr-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\2. PROSTOKĄT\\2. ARANŻACJA\\Aranżacja_Medium_Black-Stone_2500x2500px_300dpi_prostokąt #3.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-vina-bs-pol-p": {
+  "file": "ca-vina-bs-pol-p.webp",
+  "w": 760,
+  "h": 555,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_półokrągły_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-pol-p2": {
+  "file": "ca-vina-bs-pol-p2.webp",
+  "w": 758,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\1. PACKSHOT\\Packshot_Medium_Black_Stone_2500x2500px_300dpi_półokrągły_PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-vina-bs-pol-a1": {
+  "file": "ca-vina-bs-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "MEDIUM\\3. CZARNY KAMIEŃ\\3. PÓŁOKRĄGŁY\\2. ARANŻACJA\\Aranżacja_Medium_Black_Stone_2500x2500px_300dpi_półokrągły #1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-cs-pr-p": {
+  "file": "ca-minera-cs-pr-p.webp",
+  "w": 760,
+  "h": 618,
+  "kind": "pack",
+  "alpha": true,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_prostokatny_900px.png",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": true
+ },
+ "ca-minera-cs-pr-a1": {
+  "file": "ca-minera-cs-pr-a1.webp",
+  "w": 706,
+  "h": 1000,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_prostokatny_.jpg",
+  "base": "ca",
+  "orig": [
+   706,
+   1000
+  ],
+  "tb": false
+ },
+ "ca-minera-ct-pr-p": {
+  "file": "ca-minera-ct-pr-p.webp",
+  "w": 760,
+  "h": 356,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\02. Packshot\\minera_prostokąt_whitestone_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-cs-kw-p": {
+  "file": "ca-minera-cs-kw-p.webp",
+  "w": 760,
+  "h": 706,
+  "kind": "pack",
+  "alpha": true,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_kwadrat_900px.png",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": true
+ },
+ "ca-minera-cs-kw-a1": {
+  "file": "ca-minera-cs-kw-a1.webp",
+  "w": 706,
+  "h": 1000,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_kwadratowy_.jpg",
+  "base": "ca",
+  "orig": [
+   706,
+   1000
+  ],
+  "tb": false
+ },
+ "ca-minera-ct-kw-p": {
+  "file": "ca-minera-ct-kw-p.webp",
+  "w": 760,
+  "h": 402,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\02. Packshot\\minera_kwadrat_WS_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-cs-pol-p": {
+  "file": "ca-minera-cs-pol-p.webp",
+  "w": 760,
+  "h": 751,
+  "kind": "pack",
+  "alpha": true,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_półokrągły_900px_PNG.png",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": true
+ },
+ "ca-minera-cs-pol-a1": {
+  "file": "ca-minera-cs-pol-a1.webp",
+  "w": 706,
+  "h": 1000,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_półokrągły_.jpg",
+  "base": "ca",
+  "orig": [
+   706,
+   1000
+  ],
+  "tb": false
+ },
+ "ca-minera-ct-pol-p": {
+  "file": "ca-minera-ct-pol-p.webp",
+  "w": 760,
+  "h": 338,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\02. Packshot\\Minera_półokrągły_2500x2500.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-cs-kw-p": {
+  "file": "ca-atla-cs-kw-p.webp",
+  "w": 760,
+  "h": 475,
+  "kind": "pack",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\01. Kwadrat\\02. Packshot\\Atla_kwadrat_białastruktura_2500x2500_300dpi1.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-cs-pr-p": {
+  "file": "ca-atla-cs-pr-p.webp",
+  "w": 760,
+  "h": 483,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\02. Packshot\\5905805717809_01c_CP.png",
+  "base": "ca",
+  "orig": [
+   3600,
+   3600
+  ],
+  "tb": true
+ },
+ "ca-atla-cs-pol-p": {
+  "file": "ca-atla-cs-pol-p.webp",
+  "w": 760,
+  "h": 759,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\03. Półokrągły\\02. Packshot\\atla_whitestone_zdjęcie dodatkowo.png",
+  "base": "ca",
+  "orig": [
+   2600,
+   2600
+  ],
+  "tb": true
+ },
+ "ca-atla-cs-5k-p": {
+  "file": "ca-atla-cs-5k-p.webp",
+  "w": 760,
+  "h": 717,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla White Stone\\04. Pieciokąt\\02. Packshot\\Packshot_Atla_White_Stone_2500x2500px_300dpi_pięciokąt_PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-minera-sw-kw-p": {
+  "file": "ca-minera-sw-kw-p.webp",
+  "w": 760,
+  "h": 677,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_kwadrat_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-minera-sw-kw-a1": {
+  "file": "ca-minera-sw-kw-a1.webp",
+  "w": 1130,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_kwadrat_1920px.jpg",
+  "base": "ca",
+  "orig": [
+   1356,
+   1920
+  ],
+  "tb": false
+ },
+ "ca-minera-sw-pr-p": {
+  "file": "ca-minera-sw-pr-p.webp",
+  "w": 760,
+  "h": 632,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_prostokat_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-minera-sw-pr-a1": {
+  "file": "ca-minera-sw-pr-a1.webp",
+  "w": 1130,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_prostokat_1920px.jpg",
+  "base": "ca",
+  "orig": [
+   1356,
+   1920
+  ],
+  "tb": false
+ },
+ "ca-minera-sw-pol-p": {
+  "file": "ca-minera-sw-pol-p.webp",
+  "w": 760,
+  "h": 737,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_polokragly_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-minera-sw-pol-a1": {
+  "file": "ca-minera-sw-pol-a1.webp",
+  "w": 1130,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_polokragly_1920px.jpg",
+  "base": "ca",
+  "orig": [
+   1356,
+   1920
+  ],
+  "tb": false
+ },
+ "ca-minera-plus-sw-kw-p": {
+  "file": "ca-minera-plus-sw-kw-p.webp",
+  "w": 760,
+  "h": 722,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_kwadrat_1000px.jpg",
+  "base": "ca",
+  "orig": [
+   1000,
+   1000
+  ],
+  "tb": false
+ },
+ "ca-minera-plus-sw-kw-a1": {
+  "file": "ca-minera-plus-sw-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_kwadrat_4960px.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-minera-plus-sw-pr-p": {
+  "file": "ca-minera-plus-sw-pr-p.webp",
+  "w": 760,
+  "h": 645,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_prostokat_1000px.jpg",
+  "base": "ca",
+  "orig": [
+   1000,
+   1000
+  ],
+  "tb": false
+ },
+ "ca-minera-plus-sw-pr-a1": {
+  "file": "ca-minera-plus-sw-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_prostokat_4960px.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-merida-sw-pol-p": {
+  "file": "ca-merida-sw-pol-p.webp",
+  "w": 760,
+  "h": 560,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\04. Grando Plus\\GrandoPlus_półokrągły_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-persena-sw-kw-p": {
+  "file": "ca-persena-sw-kw-p.webp",
+  "w": 760,
+  "h": 660,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_kwadratowy_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-persena-sw-pol-p": {
+  "file": "ca-persena-sw-pol-p.webp",
+  "w": 760,
+  "h": 572,
+  "kind": "pack",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_półokrągły_900px.jpg",
+  "base": "ca",
+  "orig": [
+   900,
+   900
+  ],
+  "tb": false
+ },
+ "ca-persena-sw-pol-a1": {
+  "file": "ca-persena-sw-pol-a1.webp",
+  "w": 1130,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_1_1920px.jpg",
+  "base": "ca",
+  "orig": [
+   1356,
+   1920
+  ],
+  "tb": false
+ },
+ "ca-persena-sw-pol-a2": {
+  "file": "ca-persena-sw-pol-a2.webp",
+  "w": 1600,
+  "h": 1130,
+  "kind": "scene",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_2_1920px.jpg",
+  "base": "ca",
+  "orig": [
+   1920,
+   1356
+  ],
+  "tb": false
+ },
+ "rys:ca-atla-sw-kw.jpg": {
+  "file": "rys/ca-atla-sw-kw.jpg",
+  "w": 1501,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\01. Kwadrat\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_kwadrat-JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-atla-sw-5k.jpg": {
+  "file": "rys/ca-atla-sw-5k.jpg",
+  "w": 1384,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\03. Pięciokąt\\03. Rysunek techniczny\\atla pięciokąt rysunek techniczny.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-atla-sw-pr.jpg": {
+  "file": "rys/ca-atla-sw-pr.jpg",
+  "w": 1700,
+  "h": 1525,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_SMOOTH_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-atla-sw-pol.jpg": {
+  "file": "rys/ca-atla-sw-pol.jpg",
+  "w": 1486,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Smooth White\\04. Półokrągły\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_półokrągły_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-atla-ws-pr.jpg": {
+  "file": "rys/ca-atla-ws-pr.jpg",
+  "w": 1700,
+  "h": 1537,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla White Stone\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-atla-bs-pr.jpg": {
+  "file": "rys/ca-atla-bs-pr.jpg",
+  "w": 1700,
+  "h": 1537,
+  "kind": "draw",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Black Stone\\02. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Atla_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-sw-kw.png": {
+  "file": "rys/ca-lena-sw-kw.png",
+  "w": 1700,
+  "h": 1696,
+  "kind": "draw",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\rysunki techniczne lena\\LENA - RYSUNEK TECHNICZNY KWADRAT BIAŁY GŁADKI.png",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-sw-5k.jpg": {
+  "file": "rys/ca-lena-sw-5k.jpg",
+  "w": 1432,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\04. Pieciokąt\\03. Rysunek techniczny\\Rysunk_techniczny_Lena_New_2500x2500px_300dpi_pięciokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-sw-pr.jpg": {
+  "file": "rys/ca-lena-sw-pr.jpg",
+  "w": 1491,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\01. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Lena_New_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-sw-pol.png": {
+  "file": "rys/ca-lena-sw-pol.png",
+  "w": 1700,
+  "h": 1696,
+  "kind": "draw",
+  "alpha": false,
+  "src": "1.LENA\\Lena NEW BIAŁY GŁADKI\\rysunki techniczne lena\\LENA - RYSUNEK TECHNICZNY PÓŁOKRĄGŁY BIAŁY GŁADKI.png",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-bs-kw.jpg": {
+  "file": "rys/ca-lena-bs-kw.jpg",
+  "w": 1214,
+  "h": 1309,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\02. Competia New Black Stone\\rys tech\\Competia New Black Stone kwadratowe 2021.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-bs-5k.jpg": {
+  "file": "rys/ca-lena-bs-5k.jpg",
+  "w": 1346,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\02. Competia New Black Stone\\rys tech\\Competia New Black Stone pieciokatne 2021.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-bs-pr.jpg": {
+  "file": "rys/ca-lena-bs-pr.jpg",
+  "w": 1446,
+  "h": 1232,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\02. Competia New Black Stone\\rys tech\\Competia New Black Stone prostokatne 2021.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-lena-bs-pol.jpg": {
+  "file": "rys/ca-lena-bs-pol.jpg",
+  "w": 1198,
+  "h": 1452,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\02. Competia New Black Stone\\rys tech\\Competia New Black Stone polokragle 2021.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-ws-kw.jpg": {
+  "file": "rys/ca-minera-ws-kw.jpg",
+  "w": 1423,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\02. Kwadrat\\03. Rysunek techniczny\\Rysunek_techniczny_Minera_2500x2500px_300dpi_kwadrat_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-ws-pr.jpg": {
+  "file": "rys/ca-minera-ws-pr.jpg",
+  "w": 1515,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\01. Prostokąt\\03. Rysunek techniczny\\Rysunek_techniczny_Minera_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-ws-pol-100.png": {
+  "file": "rys/ca-minera-ws-pol-100.png",
+  "w": 344,
+  "h": 514,
+  "kind": "draw",
+  "alpha": false,
+  "src": "2.MINERA\\5905805718523_rys-tech.png",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-ws-pol-80.jpg": {
+  "file": "rys/ca-minera-ws-pol-80.jpg",
+  "w": 1222,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "2.MINERA\\02. Minera White Stone\\03. Półokrągły\\03. Rysunek techniczny\\Minera_polokragly_2021.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-plus-sw-kw.jpg": {
+  "file": "rys/ca-minera-plus-sw-kw.jpg",
+  "w": 1124,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\rys tech\\Solido kwadratowy 2025.04.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-minera-plus-sw-pr.jpg": {
+  "file": "rys/ca-minera-plus-sw-pr.jpg",
+  "w": 1341,
+  "h": 1406,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\rys tech\\Solido prostokatny 2025.04.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-vina-sw-kw.jpg": {
+  "file": "rys/ca-vina-sw-kw.jpg",
+  "w": 1381,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\1. KWADRAT\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_kwadrat_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-vina-sw-pr.jpg": {
+  "file": "rys/ca-vina-sw-pr.jpg",
+  "w": 1410,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\2. PROSTOKĄT\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_prostokąt_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-vina-sw-pol.jpg": {
+  "file": "rys/ca-vina-sw-pol.jpg",
+  "w": 1387,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "MEDIUM\\1. BIAŁY GŁADKI\\3. PÓŁOKRĄGŁY\\4. RYSUNEK TECHNICZNY\\Rysunek_techniczny_Medium_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-merida-sw-kw.jpg": {
+  "file": "rys/ca-merida-sw-kw.jpg",
+  "w": 1372,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "GRANDO PLUS\\3. rysunek techniczny\\Rysunek_techniczny_Grando_Plus_2500x2500px_300dpi_kwadrat_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-merida-sw-pol.jpg": {
+  "file": "rys/ca-merida-sw-pol.jpg",
+  "w": 1283,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\04. Grando Plus\\rys tech\\Grando Plus półokrągłe 2019.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-persena-sw-kw.png": {
+  "file": "rys/ca-persena-sw-kw.png",
+  "w": 1221,
+  "h": 1496,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\rys tech\\Grawello kwadratowe 2018.pdf",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-persena-sw-pr.jpg": {
+  "file": "rys/ca-persena-sw-pr.jpg",
+  "w": 1434,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "GRAWELLO\\PROSTOKĄT\\3. Rys techniczny\\Rysunek_techniczny_Grawello_2500x2500px_300dpi_prostokąt-JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-persena-sw-pol.png": {
+  "file": "rys/ca-persena-sw-pol.png",
+  "w": 1209,
+  "h": 1503,
+  "kind": "draw",
+  "alpha": false,
+  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\rys tech\\Grawello półokrągłe 2018.pdf",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-luma-sw-kw.jpg": {
+  "file": "rys/ca-luma-sw-kw.jpg",
+  "w": 1402,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "ZEFIR\\1. kwadrat\\3. rysunek techniczny\\Rysunek_Techniczny_Zefir_2500x2500px_300dpi_kwadrat_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-luma-sw-pol.jpg": {
+  "file": "rys/ca-luma-sw-pol.jpg",
+  "w": 1391,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "ZEFIR\\2. półokrągły\\3. rysunek techniczny\\Rysunek_techniczny_Zefir_2500x2500px_300dpi_półokragły_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-orion-black.jpg": {
+  "file": "rys/ca-orion-black.jpg",
+  "w": 1700,
+  "h": 1375,
+  "kind": "draw",
+  "alpha": false,
+  "src": "ORION - ODPŁYWY LINIOWE\\2. ORION - CZARNY\\3. RYSUNKI TECHNICZNE\\Rysunek_techniczny_Orion_Czarny_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-orion-srebrny.jpg": {
+  "file": "rys/ca-orion-srebrny.jpg",
+  "w": 1700,
+  "h": 1437,
+  "kind": "draw",
+  "alpha": false,
+  "src": "ORION - ODPŁYWY LINIOWE\\1. ORION - SREBRNY\\3. RYSUNKI TECHNICZNE\\Rysunek_techniczny_Orion_Srebny_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-nosnik-br-kw.jpg": {
+  "file": "rys/ca-nosnik-br-kw.jpg",
+  "w": 1158,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "NOŚNIK\\NOŚNIK DLA BRODZIKA\\3. Rys techniczny\\Rysunek_techniczny_nośnik_brodzikowy-2500x2500px-300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-nosnik-w-pol.jpg": {
+  "file": "rys/ca-nosnik-w-pol.jpg",
+  "w": 1506,
+  "h": 1700,
+  "kind": "draw",
+  "alpha": false,
+  "src": "NOŚNIK\\2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X\\3. Rys techniczny\\_Rysunek_techniczny_Elementy_nosnika_do_wanien_półokrągłych_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ }
 }

@@ -16,6 +16,8 @@ Luma 26 (skorupa Zefir 11,9) -> stelaż 2 szyny + 4 nogi (rysunek Zefir). Medium
 przeliczenie na cm przed Blenderem; z nich tylko OBJ (cm) + GLB, bez DWG/3DS (jednostki źródła niepewne).
 
 Uruchom:  python 32_castorama_modele_3d.py [--src <01. 3D_SCHEDPOL_2021>] [--plan = tylko przypisanie, bez Blendera]
+          [--fam Minera,"Minera Plus" = przebuduj tylko te serie, reszta assets/cad i modele3d.js bez zmian]
+Minera = bryła Etrusco (decyzja użytkownika 27.11: bryły Libry brak), Minera Plus = Solido 2025 (STEP -> OBJ przez FreeCAD 0.20, 32b).
           -> assets/cad/* (czyszczony) + assets/modele3d.js (nadpisany) + _narzedzia/modele3d_castorama_log.json
 Potem:    python 16_rozmiary_plikow.py
 """
@@ -32,16 +34,23 @@ OUT = os.path.join(ROOT, 'assets', 'cad')
 BLENDER = r'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
 
 SERIES = {'Atla': '17. CASPAR NEW', 'Lena New': '11. COMPETIA NEW', 'Vina': '09. MEDIUM', 'Merida': '12. GRANDO PLUS',
-          'Persena': '13. GRAWELLO', 'Luma': '20. ZEFIR'}
+          'Persena': '13. GRAWELLO', 'Luma': '20. ZEFIR',
+          # 27.11 (decyzja użytkownika): Minera = w Schedpol Libra, ale bryły Libry nie ma -> bryła Etrusco (płaski kompozyt
+          # Stabilsafe do docięcia, wskazany przez użytkownika jako odpowiednik); Minera Plus = Solido (STEP -> OBJ przez FreeCAD)
+          'Minera': '01. ETRUSCO', 'Minera Plus': '00. SOLIDO (STEP)'}
+GEO = {'Atla': 'Caspar New', 'Lena New': 'Competia New', 'Vina': 'Medium', 'Merida': 'Grando Plus', 'Persena': 'Grawello', 'Luma': 'Zefir',
+       'Minera': 'Etrusco', 'Minera Plus': 'Solido', 'Panel Luma': 'Panel Zefir', 'Orion': 'Regular Flow'}   # seria bryły (data.js bez zmian)
+SOLIDO_STP = os.path.join(os.path.dirname(ROOT), 'materiały', '01. E-commerce Schedpol 2026.02', '02. Brodziki zintegrowane Stabilsound Plus',
+                          '00. Solido', 'model 3D')
+FREECAD = os.path.join(r'C:\Program Files', 'FreeCAD 0.20', 'bin', 'FreeCADCmd.exe')
 PANELS = {'Panel Luma': '24. PANEL GRAWELLO - ZEFIR'}
-CONV = {'09. MEDIUM': (2.54, True), '20. ZEFIR': (2.54, False)}   # folder -> (skala do cm, źródło Z-up)
-COVER = {'Atla': 10.0, 'Lena New': 10.0, 'Vina': 10.0, 'Merida': 10.0, 'Persena': 7.0, 'Luma': 7.0}   # Ø dekla odpływu, cm (otwór Ø90 / Ø52 wg rysunków)
+CONV = {'09. MEDIUM': (2.54, True), '20. ZEFIR': (2.54, False), '00. SOLIDO (STEP)': (0.1, True)}   # folder -> (skala do cm, źródło Z-up)
+COVER = {'Atla': 10.0, 'Lena New': 10.0, 'Vina': 10.0, 'Merida': 10.0, 'Persena': 7.0, 'Luma': 7.0, 'Minera': 10.0, 'Minera Plus': 10.0}   # Ø dekla odpływu, cm (otwór Ø90 / Ø52 wg rysunków)
 SHELL_ONLY = ('Persena', 'Luma')    # bryła = sama skorupa (12 cm), wysokość produktu 26 z podbudową/stelażem -> bez filtra wysokości
 H_TOL = 2.0
 CONS = {'kompozytowy': 'kompozyt', 'zintegrowany': 'zintegr', 'laminowany': 'lamin'}
 RULE_TAG = {'corner': 'N', 'corner_opp': 'N', 'corner_adj': 'N', 'short_mid': 'K', 'long_mid': 'D'}
-NO_MODEL = {'Minera': 'brak decyzji o bryle (seria bez odpowiednika w bazie 2021)', 'Minera Plus': 'brak decyzji o bryle',
-            'Nośnik do brodzika': 'portal LM nie ma modeli nośników — nic do reużycia',
+NO_MODEL = {'Nośnik do brodzika': 'portal LM nie ma modeli nośników — nic do reużycia',
             'Nośnik do wanien': 'portal LM nie ma modeli nośników — nic do reużycia'}
 
 
@@ -94,6 +103,17 @@ TMP = None
 
 def catalog(folder):
     out = []
+    if folder == '00. SOLIDO (STEP)':                    # STEP -> OBJ (mm, Z-up) przez FreeCADCmd, potem jak pozostałe konwersje
+        if not os.path.exists(FREECAD): sys.exit('Brak FreeCAD 0.20 (konwersja STEP Solido)')
+        for f in sorted(os.listdir(SOLIDO_STP)):
+            if not f.lower().endswith('.stp'): continue
+            raw = os.path.join(TMP, 'solido_' + re.sub(r'[^\w,.-]+', '_', f[:-4]) + '_mm.obj')
+            subprocess.run([FREECAD, os.path.join(HERE, '32b_freecad_step_obj.py')], check=True, stdout=subprocess.DEVNULL,
+                           stderr=subprocess.DEVNULL, env=dict(os.environ, STP_IN=os.path.join(SOLIDO_STP, f), OBJ_OUT=raw))
+            conv = raw.replace('_mm.obj', '.obj'); convert_obj(raw, conv, *CONV[folder])
+            out.append({'obj': conv, 'orig': os.path.join(SOLIDO_STP, f), 'conv': True, 'folder': folder,
+                        'stem': os.path.splitext(f)[0], 'dims': main_dims(conv), 'shape': None})
+        return out
     for dp, dn, fn in os.walk(os.path.join(SRC, folder)):
         for f in fn:
             if not f.lower().endswith('.obj'): continue
@@ -128,6 +148,11 @@ def sibling(objpath, ext):
 #   (Bryły Grando Plus, Grawello, Zefir, Medium nie mają osobnej maskownicy — 10b nie przenosi wtedy odpływu, zostaje jak w bryle.)
 def drain_rule(p):
     fam, shp = p['fam'], p.get('shape')
+    if fam == 'Minera':      # rysunki Minery (Castorama): narożnik 15; półokrągły 80/90 naprzeciw łuku 15, 100×100 R55 — 22 cm
+        if shp == 'półokrągły': return ['corner_opp', 22 if float(p['a']) >= 100 else 15]
+        return ['corner', 15]
+    if fam == 'Minera Plus': # rysunki Solido 2025.04: narożnik 15
+        return ['corner', 15]
     if fam == 'Atla':
         return {'półokrągły': ['corner_opp', 15], 'pięciokątny': ['corner_adj', 15]}.get(shp, ['corner', 15])
     if fam == 'Lena New':
@@ -190,8 +215,10 @@ def main():
         sys.exit('Brak bazy brył: %s (podaj --src)' % SRC)
     TMP = tempfile.mkdtemp(prefix='cast3d_')
     PLAN = '--plan' in sys.argv          # --plan: tylko przypisanie brył (bez Blendera, bez zmian w assets)
+    # --fam A,B: przebuduj tylko bryły tych serii, resztę plików i wpisów modele3d.js zostaw bez zmian
+    ONLY = set(sys.argv[sys.argv.index('--fam') + 1].split(',')) if '--fam' in sys.argv else None
     os.makedirs(OUT, exist_ok=True)
-    if not PLAN:
+    if not PLAN and not ONLY:
         for f in os.listdir(OUT):
             os.remove(os.path.join(OUT, f))
     t = open(os.path.join(ROOT, 'assets', 'data.js'), encoding='utf-8').read()
@@ -228,18 +255,18 @@ def main():
                                                 400 * (m['dims'][0] / m['dims'][1] - want[0] / want[1]) ** 2)]
                 near = True
             def named(m):                      # nazwy plików w paczce bywają błędne (np. Caspar „70x100” = bryła 100×80) -> wolę zgodną nazwę
-                n = sorted([float(x.replace(',', '.')) for x in re.findall(r'\d+(?:,\d+)?', m['stem'])[:2]], reverse=True)
+                n = sorted([float(x.replace(',', '.')) for x in re.findall(r'\d+(?:,\d+)?', re.sub(r'^BC\d+\s*', '', m['stem']))[:2]], reverse=True)
                 return n == [float(m['dims'][0]), float(m['dims'][1])] or n == [round(m['dims'][0]), round(m['dims'][1])]
             m = sorted(cand, key=lambda m: (abs(m['dims'][2] - h), not named(m), m['stem']))[0]
             if near:
                 approx[p['ref']] = m['dims']; size = want
             rule = drain_rule(p)
             # Persena: skorupa Grawello zostaje cała (wycięcie spodu „zintegrowanego” 10b zjadało misę), EPS = osobna podbudowa
-            cons = None if fam == 'Persena' else CONS.get(p.get('tech'))
+            cons = None if fam in ('Persena', 'Minera Plus') else CONS.get(p.get('tech'))   # Solido: bryła STEP pełna, bez przeróbki spodu
             mh = m['dims'][2]
             if fam == 'Persena': extra['podbudowa'] = round(h - mh, 1)
             elif fam == 'Luma': extra['stelaz'] = round(h - mh, 1)
-            elif h and h - mh > 0.5: extra['h_ext'] = round(h - mh, 1)
+            elif h and h - mh >= 0.45: extra['h_ext'] = round(h - mh, 1)
             dims_name = want + [h if h else mh]
         elif fam in PANELS:
             m = next((m for m in cat(PANELS[fam]) if m['stem'].startswith('%g' % float(p['a']))), None)
@@ -254,8 +281,8 @@ def main():
         tag = '-R55' if m['shape'] == 'półokrągły' else ('-5k' if m['shape'] == 'pięciokątny' else '')
         if rule: tag += '-o' + RULE_TAG[rule[0]]
         key = 'Schedpol_%s_%sx%sx%s%s' % (fam.replace(' ', '-'), fnum(dims_name[0]), fnum(dims_name[1]), fnum(dims_name[2]), tag)
-        src = '2021 · %s · %s' % (m['folder'].split('. ', 1)[1], m['stem'])
-        nm = [float(x.replace(',', '.')) for x in re.findall(r'\d+(?:,\d+)?', m['stem'])[:2]]
+        src = ('Schedpol 2025 · Solido (STEP) · %s' % m['stem']) if fam == 'Minera Plus' else '2021 · %s · %s' % (m['folder'].split('. ', 1)[1], m['stem'])
+        nm = [float(x.replace(',', '.')) for x in re.findall(r'\d+(?:,\d+)?', re.sub(r'^BC\d+\s*', '', m['stem']))[:2]]
         if len(nm) == 2 and max(abs(x - y) for x, y in zip(sorted(nm, reverse=True), m['dims'][:2])) > 1.0 and m['shape'] != 'pięciokątny':
             src += ' (bryła %s×%s)' % (fnum(m['dims'][0]), fnum(m['dims'][1]))
         if size: src += ' · skalowana z %s×%s do %s×%s cm' % (fnum(m['dims'][0]), fnum(m['dims'][1]), fnum(size[0]), fnum(size[1]))
@@ -263,6 +290,12 @@ def main():
         models[key]['refs'].append(p['ref'])
         refs[p['ref']] = key
 
+    if ONLY:
+        models = {k: M for k, M in models.items() if M['fam'] in ONLY}
+        refs = {r: k for r, k in refs.items() if k in models}
+        for k in models:
+            for f in os.listdir(OUT):
+                if f.startswith(k + '.'): os.remove(os.path.join(OUT, f))
     if PLAN:
         for key, M in models.items():
             print('%-42s %-50s rule=%s cons=%s %s EAN=%d' % (key, M['src'], M['rule'], M['cons'], M['extra'], len(M['refs'])))
@@ -317,7 +350,7 @@ def main():
     for ref, key in refs.items():
         M = models[key]
         if 'err' in meas.get(key, {}) or not any(f['ext'] == 'GLB' for f in M['files']): continue
-        e = {'src': M['src'], 'dims': M.get('mdims') or M['dims'], 'files': M['files']}
+        e = {'geo': GEO.get(M['fam'], ''), 'src': M['src'], 'dims': M.get('mdims') or M['dims'], 'files': M['files']}
         if ref in approx: e['approx'] = 1; e['from'] = approx[ref]
         if M['rule']: e['fix'] = 1
         notes = []
@@ -327,16 +360,27 @@ def main():
         if not M['rule'] and M['m']['folder'] not in PANELS.values(): notes.append('odpływ jak w bryle katalogowej (brak rysunku dla tego kształtu)')
         if notes: e['note'] = '; '.join(notes)
         out[ref] = e
-    ometa = orion(prods, out)
+    if ONLY:                                     # dopisz do istniejącego spisu
+        old = open(os.path.join(ROOT, 'assets', 'modele3d.js'), encoding='utf-8').read()
+        old = json.loads(old[old.index('window.SP.cad = ') + 16:].rstrip().rstrip(';'))
+        famof = {p['ref']: p['fam'] for p in prods}
+        old = {r: e for r, e in old.items() if famof.get(r) not in ONLY}
+        for r, e in old.items():
+            if 'geo' not in e: old[r] = dict({'geo': GEO.get(famof.get(r), '')}, **e)
+        old.update(out); out = old
+        lg = json.load(open(os.path.join(HERE, 'modele3d_castorama_log.json'), encoding='utf-8'))
+        lg['bryly'].update(meas); ometa = lg.get('orion')
+    else:
+        ometa = orion(prods, out)
     shutil.rmtree(TMP, ignore_errors=True)
 
     js = ('/* Modele 3D przypisane do indeksów Castoramy (klucz: EAN) — generuje _narzedzia/32_castorama_modele_3d.py (+10b, 10d)\n'
           '   z katalogu brył Schedpol 2021 (Atla = Caspar New, Lena New = Competia New, Vina = Medium, Luma = Zefir, Persena = Grawello,\n'
-          '   Merida = Grando Plus, Panel Luma = panel Zefir) i bryły Regular Flow (Orion). Poprawione: wymiar produktu, odpływ wg rysunku\n'
+          '   Merida = Grando Plus, Panel Luma = panel Zefir, Minera = Etrusco), Solido 2025 ze STEP (Minera Plus) i bryły Regular Flow (Orion). Poprawione: wymiar produktu, odpływ wg rysunku\n'
           '   technicznego Castoramy, spód wg konstrukcji. Kolor nie zmienia bryły — warianty kolorystyczne wskazują na te same pliki. */\n'
           'window.SP = window.SP || {};\nwindow.SP.cad = ' + json.dumps(out, ensure_ascii=False) + ';\n')
     open(os.path.join(ROOT, 'assets', 'modele3d.js'), 'w', encoding='utf-8').write(js)
-    json.dump({'bryly': meas, 'orion': ometa}, open(os.path.join(HERE, 'modele3d_castorama_log.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'bryly': lg['bryly'] if ONLY else meas, 'orion': ometa}, open(os.path.join(HERE, 'modele3d_castorama_log.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     # --- pokrycie ---
     errs = {k: v for k, v in meas.items() if 'err' in v}

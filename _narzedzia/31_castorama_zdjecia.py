@@ -24,6 +24,7 @@ from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); A = os.path.join(ROOT, 'assets')
 OUT = os.path.join(A, 'img'); OUT_R = os.path.join(OUT, 'rys')
 MAT = os.path.join(os.path.dirname(ROOT), 'materiały', 'CASTORAMA — DLA MAGDY')
+EC = os.path.join(os.path.dirname(ROOT), 'materiały', '01. E-commerce Schedpol 2026.02')   # baza e-commerce Schedpol (27.11.2026)
 sys.stdout.reconfigure(encoding='utf-8')
 Image.MAX_IMAGE_PIXELS = None
 
@@ -53,11 +54,18 @@ def resolve(base, rel):
 
 
 def pick(d, spec, many=False):
-    """spec = (podfolder, regex nazwy pliku); podfolder z '@' = względem MAT. Zwraca ścieżkę (lub listę)."""
+    """spec = (podfolder, regex nazwy pliku); podfolder z '@' = względem MAT, z '#' = względem bazy e-commerce (EC);
+    folder d z '#' = w bazie e-commerce. PDF tylko, gdy regex wprost wskazuje 'pdf'. Zwraca ścieżkę (lub listę)."""
     sub, rx = spec
-    base = resolve(MAT, sub[1:]) if sub.startswith('@') else resolve(resolve(MAT, d), sub)
+    if sub.startswith('@'):
+        base = resolve(MAT, sub[1:])
+    elif sub.startswith('#'):
+        base = resolve(EC, sub[1:])
+    else:
+        base = resolve(resolve(EC, d[1:]) if d.startswith('#') else resolve(MAT, d), sub)
+    ext = r'(?i)\.(jpe?g|png|pdf)$' if 'pdf' in rx.lower() else r'(?i)\.(jpe?g|png)$'
     files = sorted(f for f in os.listdir(lp(base)) if os.path.isfile(lp(os.path.join(base, f))) and
-                   re.search(r'(?i)\.(jpe?g|png)$', f) and re.search(rx, unicodedata.normalize('NFC', f), re.I))
+                   re.search(ext, f) and re.search(rx, unicodedata.normalize('NFC', f), re.I))
     if not files:
         raise FileNotFoundError('%s :: %s' % (base, rx))
     paths = [os.path.join(base, f) for f in files]
@@ -188,10 +196,33 @@ for (fam, col, sh) in [k for k in list(SRC) if k[1] == 'ws' and k[0] in ('atla',
         SRC[(fam, c2, sh)] = {'d': w['d'], 'pack': w['pack'][:1], 'tone': c2, 'rys': w.get('rys')} if w.get('rys') else \
             {'d': w['d'], 'pack': w['pack'][:1], 'tone': c2}
 
+# 27.11.2026 — baza e-commerce Schedpol (decyzja użytkownika: Minera = Etrusco, Minera Plus = Solido, Merida = Grando Plus,
+# Persena = Grawello, Lena New = Competia New). Packshoty Etrusco/Solido mają w kadrze syfon (element zestawu).
+# Minera cementowy kamień i Atla kaszmirowy kamień — nadal cyfrowo (brak zdjęć tych kolorów także w bazie e-commerce).
+EK, EZ = '#01. Brodziki kompozytowe Stabilsound Plus', '#02. Brodziki zintegrowane Stabilsound Plus'
+for sh, n1, n2 in (('kw', 'kwadrat', 'kwadrat'), ('pr', 'prostokat', 'prostokatny'), ('pol', 'polokragly', 'półokrągły')):
+    SRC[('minera', 'sw', sh)] = {'d': EK + '/02. Etrusco', 'pack': [('', r'^Etrusco_%s_900px\.jpg$' % n1)],
+                                 'arr': [('', r'^Etrusco_%s_1920px\.jpg$' % n1)]}
+    SRC[('minera', 'cs', sh)] = {'d': EK + '/02. Etrusco Cashmere stone',
+                                 'pack': [('', r'^Etrusco_Cashmere_Stone_%s_900px(_PNG)?\.png$' % n2)],
+                                 'arr': [('', r'^etrusco_cashmere_stone_%s_\.jpg$' % ('kwadratowy' if sh == 'kw' else n2))]}
+SRC[('minera-plus', 'sw', 'kw')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_kwadrat_1000px\.jpg$')],
+                                    'arr': [('', r'^Solido_kwadrat_4960px\.jpg$')], 'rys': ('rys tech', r'^Solido kwadratowy.*\.jpg$')}
+SRC[('minera-plus', 'sw', 'pr')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_prostokat_1000px\.jpg$')],
+                                    'arr': [('', r'^Solido_prostokat_4960px\.jpg$')], 'rys': ('rys tech', r'^Solido prostokatny.*\.jpg$')}
+SRC[('merida', 'sw', 'pol')] = {'d': EZ + '/04. Grando Plus', 'pack': [('', r'^GrandoPlus_półokrągły_900px\.jpg$')],
+                                'rys': ('rys tech', r'półokrągłe.*\.jpg$')}
+SRC[('persena', 'sw', 'kw')] = {'d': EZ + '/05. Grawello', 'pack': [('', r'^Grawello_kwadratowy_900px\.jpg$')],
+                                'rys': ('rys tech', r'kwadratowe.*\.pdf$')}
+SRC[('persena', 'sw', 'pol')] = {'d': EZ + '/05. Grawello', 'pack': [('', r'^Grawello_półokrągły_900px\.jpg$')],
+                                 'arr': [('', r'^Grawello_\d_1920px\.jpg$')], 'rys': ('rys tech', r'półokrągłe.*\.pdf$')}
+for sh, n in (('kw', r'kwadratowe 2021'), ('pr', r'prostokatne 2021'), ('pol', r'polokragle 2021'), ('5k', r'pieciokatne 2021')):
+    SRC[('lena', 'bs', sh)]['rys'] = ('#' + EZ[1:] + '/02. Competia New Black Stone/rys tech', n + r'\.jpg$')
+
 # Rysunki zależne od rozmiaru (nazwy plików nie mają wymiaru — przypisanie ręczne wg treści rysunku)
 RYS_SIZE = {
-    # Minera półokrągły: rysunek serii pokazuje tylko 100×100; dla 80/90 — rysunek z folderu Minera (plik „Etrusco_polokragly_2021”, wymiary 800 (900))
-    ('minera', 'pol'): lambda p: ('@2.MINERA', r'^5905805718523_rys') if p['a'] == 100 else ('@' + MW + '/03. Półokrągły/03. Rysunek techniczny', r'^Etrusco.*\.jpg$'),
+    # Minera półokrągły: rysunek serii pokazuje tylko 100×100; dla 80/90 — rysunek z folderu Minera (plik „Minera_polokragly_2021”, wymiary 800 (900))
+    ('minera', 'pol'): lambda p: ('@2.MINERA', r'^5905805718523_rys') if p['a'] == 100 else ('@' + MW + '/03. Półokrągły/03. Rysunek techniczny', r'^Minera_polokragly.*\.jpg$'),
 }
 # Atla prostokąt: rysunek „SMOOTH” obejmuje 70×… i …×140 — używany dla białego gładkiego (i kaszmiru mat)
 
@@ -217,14 +248,9 @@ def product_key(p):
         sh = {'1.001': 'pr', '1.083': 'pol', '1.002': 'pr'}[p['sup']]
         if p['sup'] == '1.002':
             note.append('elementy przedłużające bez własnego zdjęcia — packshot nośnika prostokątnego (z przedłużką)')
-    if col in ('cs', 'ct'):
-        note.append('Kolor odwzorowany cyfrowo na podstawie zdjęcia wersji biały kamień')
-    if fam == 'minera-plus':
-        fam = 'minera'; col = 'ws'
-        note = ['Minera Plus (zintegrowany, 11 cm) bez zdjęć — packshot brodzika Minera biały kamień, ten sam kształt']
-    elif fam == 'minera' and p['c'] == 'biały gładki':
-        col = 'ws'; note.append('Zdjęcie wersji biały kamień — wersja biały gładki ma gładką powierzchnię')
     k = (fam, col, sh)
+    if SRC.get(k, {}).get('tone') in ('cs', 'ct'):        # tylko gdy kolor powstaje cyfrowo (brak zdjęć tego koloru)
+        note.append('Kolor odwzorowany cyfrowo na podstawie zdjęcia wersji biały kamień')
     if k not in SRC:                                    # inny kolor, ten sam kształt
         for c2 in ('ws', 'sw', 'bs'):
             if (fam, c2, sh) in SRC:
@@ -235,7 +261,7 @@ def product_key(p):
                 note.append('kształt %s → zdjęcie %s (brak zdjęć tego kształtu)' % (p['shape'], SHP_PL.get(k2[2], k2[2]))); k = k2; break
     # rysunek: ta sama seria i kształt (kolor może się różnić — geometria wspólna); bez zastępstw kształtu i serii
     rk = None
-    if FAM[p['fam']] != 'minera-plus':
+    if True:
         for cand in [(k[0], k[1], k[2]), (k[0], COL[p['c']], sh)] + [(k[0], c2, sh) for c2 in ('sw', 'ws', 'bs')]:
             e = SRC.get(cand)
             if e and (e.get('rys') or (e.get('base') and SRC[e['base']].get('rys'))) and cand[2] == sh:
@@ -331,7 +357,12 @@ def conv_rys(src, key):
         return RYS_BY[h]
     assert key not in RYS_KEY, 'ten sam klucz rysunku dla różnych plików: ' + key
     RYS_KEY[key] = h
-    im = Image.open(lp(src))
+    if src.lower().endswith('.pdf'):                  # rysunek tylko w PDF (np. Grawello) → render strony 1, 200 dpi
+        import fitz
+        pix = fitz.open(lp(src))[0].get_pixmap(dpi=200)
+        im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+    else:
+        im = Image.open(lp(src))
     if im.mode in ('RGBA', 'LA', 'P'):
         im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg
     im = im.convert('RGB')
@@ -341,7 +372,7 @@ def conv_rys(src, key):
         pad = int(max(im.size) * 0.015)
         im = im.crop((max(0, box[0] - pad), max(0, box[1] - pad), min(im.width, box[2] + pad), min(im.height, box[3] + pad)))
     im.thumbnail((1700, 1700), Image.LANCZOS)
-    if src.lower().endswith('.png'):
+    if src.lower().endswith(('.png', '.pdf')):
         f = key + '.png'; im.save(os.path.join(OUT_R, f), 'PNG', optimize=True)
     else:
         f = key + '.jpg'; im.save(os.path.join(OUT_R, f), 'JPEG', quality=88, optimize=True, progressive=True)
@@ -416,7 +447,7 @@ def main():
                 er = entry(('atla', 'sw', 'pr')) if p['c'] in ('biały gładki', 'kaszmirowy mat') else entry(('atla', COL[p['c']], 'pr'))
                 spec, d0 = er['rys'], er['d']
             src = pick(d0, spec)
-            ckey = 'ca-%s-%s' % (fam if FAM[p['fam']] != 'minera-plus' else 'minera', '-'.join(x for x in (rk[1], sh) if x and x != '-'))
+            ckey = 'ca-%s-%s' % (fam, '-'.join(x for x in (rk[1], sh) if x and x != '-'))
             if (fam, sh) in RYS_SIZE:
                 ckey += '-%d' % p['a']
             RY[p['ref']] = dict(conv_rys(src, ckey))
@@ -424,9 +455,9 @@ def main():
             MISS.append(p['ref'])
     # serie: aranżacje (kolejność: kształty pr, kw, pol, 5k; kolory sw, ws, bs), packshot serii, liczniki plików
     order_sh = {'pr': 0, 'pr70': 0, 'kw': 1, 'pol': 2, 'pol80': 2, 'pol90': 2, '5k': 3, '': 0}
-    order_c = {'sw': 0, 'ws': 1, 'bs': 2, 'cm': 3, 'srebrny': 0, 'black': 1, '-': 0}
+    order_c = {'sw': 0, 'ws': 1, 'bs': 2, 'cm': 3, 'cs': 4, 'ct': 5, 'srebrny': 0, 'black': 1, '-': 0}
     SER = {}
-    PACK = {'Atla': 'ca-atla-sw-pr-p', 'Lena New': 'ca-lena-sw-pr-p', 'Minera': 'ca-minera-ws-pr-p', 'Minera Plus': 'ca-minera-ws-kw-p',
+    PACK = {'Atla': 'ca-atla-sw-pr-p', 'Lena New': 'ca-lena-sw-pr-p', 'Minera': 'ca-minera-ws-pr-p', 'Minera Plus': 'ca-minera-plus-sw-kw-p',
             'Vina': 'ca-vina-sw-pr-p', 'Merida': 'ca-merida-sw-kw-p', 'Persena': 'ca-persena-sw-pr-p', 'Luma': 'ca-luma-sw-kw-p',
             'Panel Luma': 'ca-panel-luma-sw-pol90-p', 'Orion': 'ca-orion-srebrny-p', 'Nośnik do brodzika': 'ca-nosnik-br-kw-p',
             'Nośnik do wanien': 'ca-nosnik-w-pr-p'}
@@ -435,7 +466,7 @@ def main():
         mine = [p for p in prods if p['fam'] == fam]
         keys = sorted({product_key(p)[0] for p in mine}, key=lambda k: (order_sh.get(k[2], 9), order_c.get(k[1], 9)))
         scenes = []
-        if code != 'minera-plus':                       # Minera Plus: bez aranżacji (nie ma własnych; brodzik płaski ≠ zintegrowany)
+        if True:
             for k in sorted([k for k in SCN if k[0] == code], key=lambda k: (order_sh.get(k[2], 9), order_c.get(k[1], 9))):
                 scenes += [x for x in SCN[k] if x not in scenes]
         packs = list(dict.fromkeys(IM[p['ref']] for p in mine)) + \

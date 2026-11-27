@@ -20,3 +20,4 @@ Mapa serii Castoramy na serie katalogowe (modele 3D, zdjęcia serii na zamówien
   Minera / Minera Plus — bez przypisania (brak modelu 3D).
   32_castorama_modele_3d.py [--plan]   -> assets\cad\* + assets\modele3d.js dla indeksów Castoramy (klucz EAN; baza brył czytana z folderu LM,
                                             parametr --src); potem 16_rozmiary_plikow.py. Rendery kontrolne: 10c -> _kontrola_3d
+  32b_freecad_step_obj.py              -> pomocniczy (FreeCADCmd 0.20): STEP Solido -> OBJ dla Minery Plus; wywołuje go 32 (--fam "Minera,Minera Plus" = tylko te serie)

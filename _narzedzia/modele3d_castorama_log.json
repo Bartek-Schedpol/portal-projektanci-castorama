@@ -1116,6 +1116,287 @@
    "modified": false,
    "log": [],
    "drain": null
+  },
+  "Schedpol_Minera_100x100x3-oN": {
+   "dims": [
+    100.0,
+    100.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 100x100",
+    "odpływ (33.3, 33.4) -> (35.0, 35.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.67 cm (dno 1.52)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    35.0,
+    35.0
+   ]
+  },
+  "Schedpol_Minera_90x90x3-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.54 cm (dno 1.39)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Minera_100x80x3-oN": {
+   "dims": [
+    100.0,
+    80.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 100x80",
+    "odpływ (33.3, 26.7) -> (35.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.67 cm (dno 1.52)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    35.0,
+    25.0
+   ]
+  },
+  "Schedpol_Minera_120x80x3-oN": {
+   "dims": [
+    80.0,
+    120.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.53 cm (dno 1.38)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    25.0,
+    45.0
+   ]
+  },
+  "Schedpol_Minera_140x80x3-oN": {
+   "dims": [
+    80.0,
+    140.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 80x120 -> 80x140",
+    "odpływ (25.0, 52.5) -> (25.0, 55.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.59 cm (dno 1.44)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    25.0,
+    55.0
+   ]
+  },
+  "Schedpol_Minera_100x90x3-oN": {
+   "dims": [
+    100.0,
+    90.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 100x90",
+    "odpływ (33.3, 30.0) -> (35.0, 30.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.73 cm (dno 1.58)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    35.0,
+    30.0
+   ]
+  },
+  "Schedpol_Minera_120x90x3-oN": {
+   "dims": [
+    90.0,
+    120.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.54 cm (dno 1.39)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    30.0,
+    45.0
+   ]
+  },
+  "Schedpol_Minera_140x90x3-oN": {
+   "dims": [
+    90.0,
+    140.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x120 -> 90x140",
+    "odpływ (30.0, 52.5) -> (30.0, 55.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.67 cm (dno 1.52)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    30.0,
+    55.0
+   ]
+  },
+  "Schedpol_Minera_100x100x3,5-R55-oN": {
+   "dims": [
+    100.0,
+    100.0,
+    3.5
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 0.5 cm (wysokość 3.0 cm)",
+    "wymiar 90x90 -> 100x100",
+    "odpływ (33.3, 33.4) -> (28.0, 28.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.12 cm (dno 1.97)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    28.0,
+    28.0
+   ]
+  },
+  "Schedpol_Minera_80x80x3-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.53 cm (dno 1.38)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Minera_90x80x3-oN": {
+   "dims": [
+    90.0,
+    80.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 80x80 -> 90x80",
+    "odpływ (28.1, 25.0) -> (30.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.59 cm (dno 1.44)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    30.0,
+    25.0
+   ]
+  },
+  "Schedpol_Minera_80x80x3-R55-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.53 cm (dno 1.38)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Minera_90x90x3-R55-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    3.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 1.54 cm (dno 1.39)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Minera_110x80x3-oN": {
+   "dims": [
+    80.0,
+    110.0,
+    3.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 80x120 -> 80x110",
+    "odpływ (25.0, 41.3) -> (25.0, 40.0)",
+    "maskownica płaska Ø100 mm, wierzch 1.58 cm (dno 1.43)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    25.0,
+    40.0
+   ]
+  },
+  "Schedpol_Minera-Plus_80x80x11-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    11.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 80x80",
+    "odpływ w bryle (bez maskownicy): (26.8, 26.8)",
+    "maskownica płaska Ø100 mm, wierzch 9.66 cm (dno 9.51)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Minera-Plus_90x90x11-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    11.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (30.1, 30.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.24 cm (dno 9.09)"
+   ],
+   "drain": null
+  },
+  "Schedpol_Minera-Plus_100x80x11-oN": {
+   "dims": [
+    100.1,
+    80.0,
+    11.0
+   ],
+   "modified": false,
+   "log": [
+    "odpływ w bryle (bez maskownicy): (-35.2, 25.1)",
+    "maskownica płaska Ø100 mm, wierzch 9.27 cm (dno 9.12)"
+   ],
+   "drain": null
   }
  },
  "orion": {
