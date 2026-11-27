@@ -1,8 +1,9 @@
 /* Filmy z oficjalnego kanału YouTube SCHEDPOL (youtube.com/@schedpol) — ID sprawdzone przez oEmbed 19.11.2026.
    Portal Castorama (26.11.2026): Akademia jak w portalu LM (decyzja użytkownika); usunięty film Ipsilon z leroymerlin.pl,
    fams przepięte na serie Castoramy (Balans→Minera, zintegrowane→Lena New/Vina/Merida/Persena, Nośnik→nośniki).
-   26.11.2026 (decyzja użytkownika): tylko filmy o produktach Schedpol dostępnych w Castoramie (brodziki kompozytowe — docinanie,
-   odpływy liniowe, nośniki do wanien) + poradnik i filmy o firmie; usunięte: Stabilsound, Wall Comfort, obudowy, najazd, zestaw naprawczy.
+   26.11.2026 (decyzja użytkownika): tylko filmy o produktach Schedpol dostępnych w Castoramie + poradnik i filmy o firmie;
+   27.11.2026: przywrócone filmy o montażu brodzików kompozytowych i zintegrowanych (Stabilsound / Stabilsound Plus) — decyzja użytkownika.
+   Usunięte: Wall Comfort, obudowy, najazd, zestaw naprawczy.
    Pominięte wcześniej: tytuły z twierdzeniami do korekty EmpCo
    („Antibac”, „idealne wygłuszenie”, „najwyższe właściwości izolacyjne”, „ekstremalnie wytrzymały”, DIN 51097),
    serie spoza oferty LM (Etrusco, Medium, Protos, Stabilsound…).
@@ -11,6 +12,11 @@ window.SP = window.SP || {};
 window.SP.ytChannel = 'https://www.youtube.com/@schedpol';
 window.SP.videos = [
   { id: 'Pi-RpbXVFWk', t: 'Docinanie brodzika kompozytowego bez bałaganu! Zobacz, jakie to proste!', kind: 'Montaż', g: 'brodziki', y: 2026, fams: ['Minera'] },
+  { id: 'NgdrtUwx9ic', t: 'Montaż i docinanie brodzika kompozytowego w technologii STABILSOUND PLUS® | Schedpol', kind: 'Montaż · technologia Stabilsound Plus', g: 'brodziki', y: 2021, fams: ['Minera'] },
+  { id: 'H92RaxaBTNI', t: 'Montaż brodzika STABILSOUND PLUS® na nośniku z podcięciem panelu | SCHEDPOL®', kind: 'Montaż · technologia Stabilsound Plus', g: 'brodziki', y: 2022, fams: ['Lena New', 'Vina', 'Merida', 'Persena'] },
+  { id: 'X-IB6cWoc5Q', t: 'STABILNE BRODZIKI WYSOKIE – DOCINANE NA WYMIAR! ŁATWY MONTAŻ BEZ PODKUWANIA - SCHEDPOL', kind: 'Prezentacja · brodziki wysokie', g: 'brodziki', y: 2023 },
+  { id: 'hZ-liL5so1U', t: 'Brodziki w technologii STABILSOUND® - cechy innowacyjnego brodzika. | Schedpol', kind: 'Prezentacja · technologia Stabilsound', g: 'brodziki', y: 2022 },
+  { id: '7ZoJDkV-WTA', t: 'Brodziki kompozytowe do nowoczesnych łazienek | SCHEDPOL® | Stabilsound Plus®', kind: 'Prezentacja · technologia Stabilsound Plus', g: 'brodziki', y: 2021 },
   { id: 'MroB--d6IdE', t: 'Montaż odpływu liniowego Schedpol bezkołnierzowego w podłodze – krok po kroku', kind: 'Montaż', g: 'odplywy', y: 2026, cats: ['odpływ liniowy'] },
   { id: '_cToQnNQMiA', t: 'Montaż odpływu liniowego | SCHEDPOL®', kind: 'Montaż', g: 'odplywy', y: 2019, cats: ['odpływ liniowy'] },
   { id: '2P3OgAbFNtA', t: 'Prosty montaż nośnika do wanien prostokątnych | SCHEDPOL®', kind: 'Montaż', g: 'wanny', y: 2022, fams: ['Nośnik do wanien'] },
