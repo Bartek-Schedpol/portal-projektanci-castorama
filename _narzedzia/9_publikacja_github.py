@@ -88,7 +88,7 @@ def root_pl():
     for f in ("index.html", "podstrony.html"):
         t = io.open(os.path.join(SRC, "v2", f), encoding="utf-8").read()
         t = t.replace("../assets/", "assets/").replace("../a-biblioteka/", "a-biblioteka/")
-        t = t.replace("url(hero-castorama.jpg)", "url(v2/hero-castorama.jpg)").replace('src="hero-castorama.jpg"', 'src="v2/hero-castorama.jpg"')
+        t = t.replace("url(hero-castorama-2.jpg)", "url(v2/hero-castorama-2.jpg)").replace('src="hero-castorama-2.jpg"', 'src="v2/hero-castorama-2.jpg"')
         t = t.replace('<script src="assets/data.js', '<script>window.SP_UP = "";</script>\n<script src="assets/data.js', 1)
         if f == "index.html":
             t = t.replace("</title>", "</title>\n" + LANG_DETECT, 1)
