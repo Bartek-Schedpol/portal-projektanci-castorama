@@ -3,7 +3,10 @@
    filmy, kontakt z BOK (tel./mail), dodanie do teczki. Nie zbiera danych osobowych ani treści formularzy poza frazą wyszukiwania.
    Identyfikator strony z panelu Umami: Settings → Websites → Website ID. Pusty = statystyki wyłączone. */
 (function () {
-  var WEBSITE_ID = '';   // 26.11.2026 kopia Castorama: ID portalu LM usunięte (inaczej ruch Castoramy liczyłby się do LM) — wpisać nowy Website ID z Umami
+  /* 27.11.2026: limit stron w darmowym Umami — portal Castorama korzysta z Website ID portalu LM. Rozdzielenie danych:
+     odsłony mają przedrostek /castorama/… (np. /castorama/v2/katalog), zdarzenia — właściwość portal: 'castorama'. */
+  var WEBSITE_ID = 'df4ffe92-0510-43c8-8db9-a02e0fff826a';
+  var PORTAL = 'castorama';
   var HOST = 'bartek-schedpol.github.io';                // zliczamy tylko stronę publiczną (nie podgląd lokalny)
   if (!WEBSITE_ID || location.hostname !== HOST) return;
 
@@ -25,7 +28,7 @@
     var h = location.hash || '', m = h.match(/^#\/([a-z]+)/), scr = m ? m[1] : 'start';
     if (/podstrony\.html/.test(location.pathname) && !m) scr = 'katalog';
     var ref = (h.match(/ref=(\d+)/) || [])[1];
-    return '/' + ver + '/' + scr + (scr === 'produkt' && ref ? '/' + ref : '');
+    return '/' + PORTAL + '/' + ver + '/' + scr + (scr === 'produkt' && ref ? '/' + ref : '');
   }
   var last = '';
   function pageview() {
@@ -35,7 +38,7 @@
   window.addEventListener('hashchange', function () { setTimeout(pageview, 50); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pageview); else pageview();
 
-  function ev(name, data) { send(function (um) { um.track(name, data); }); }
+  function ev(name, data) { data = data || {}; data.portal = PORTAL; send(function (um) { um.track(name, data); }); }
 
   /* kliknięcia: pobrania, kontakt, filmy, teczka */
   document.addEventListener('click', function (e) {

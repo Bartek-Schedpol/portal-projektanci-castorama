@@ -1920,7 +1920,7 @@
  "ca-minera-cs-pr-p": {
   "file": "ca-minera-cs-pr-p.webp",
   "w": 760,
-  "h": 618,
+  "h": 504,
   "kind": "pack",
   "alpha": true,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_prostokatny_900px.png",
@@ -1930,20 +1930,6 @@
    900
   ],
   "tb": true
- },
- "ca-minera-cs-pr-a1": {
-  "file": "ca-minera-cs-pr-a1.webp",
-  "w": 706,
-  "h": 1000,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_prostokatny_.jpg",
-  "base": "ca",
-  "orig": [
-   706,
-   1000
-  ],
-  "tb": false
  },
  "ca-minera-ct-pr-p": {
   "file": "ca-minera-ct-pr-p.webp",
@@ -1962,7 +1948,7 @@
  "ca-minera-cs-kw-p": {
   "file": "ca-minera-cs-kw-p.webp",
   "w": 760,
-  "h": 706,
+  "h": 585,
   "kind": "pack",
   "alpha": true,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_kwadrat_900px.png",
@@ -1972,20 +1958,6 @@
    900
   ],
   "tb": true
- },
- "ca-minera-cs-kw-a1": {
-  "file": "ca-minera-cs-kw-a1.webp",
-  "w": 706,
-  "h": 1000,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_kwadratowy_.jpg",
-  "base": "ca",
-  "orig": [
-   706,
-   1000
-  ],
-  "tb": false
  },
  "ca-minera-ct-kw-p": {
   "file": "ca-minera-ct-kw-p.webp",
@@ -2003,8 +1975,8 @@
  },
  "ca-minera-cs-pol-p": {
   "file": "ca-minera-cs-pol-p.webp",
-  "w": 760,
-  "h": 751,
+  "w": 691,
+  "h": 637,
   "kind": "pack",
   "alpha": true,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\Etrusco_Cashmere_Stone_półokrągły_900px_PNG.png",
@@ -2014,20 +1986,6 @@
    900
   ],
   "tb": true
- },
- "ca-minera-cs-pol-a1": {
-  "file": "ca-minera-cs-pol-a1.webp",
-  "w": 706,
-  "h": 1000,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco Cashmere stone\\etrusco_cashmere_stone_półokrągły_.jpg",
-  "base": "ca",
-  "orig": [
-   706,
-   1000
-  ],
-  "tb": false
  },
  "ca-minera-ct-pol-p": {
   "file": "ca-minera-ct-pol-p.webp",
@@ -2102,7 +2060,7 @@
  "ca-minera-sw-kw-p": {
   "file": "ca-minera-sw-kw-p.webp",
   "w": 760,
-  "h": 677,
+  "h": 597,
   "kind": "pack",
   "alpha": false,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_kwadrat_900px.jpg",
@@ -2113,24 +2071,10 @@
   ],
   "tb": false
  },
- "ca-minera-sw-kw-a1": {
-  "file": "ca-minera-sw-kw-a1.webp",
-  "w": 1130,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_kwadrat_1920px.jpg",
-  "base": "ca",
-  "orig": [
-   1356,
-   1920
-  ],
-  "tb": false
- },
  "ca-minera-sw-pr-p": {
   "file": "ca-minera-sw-pr-p.webp",
   "w": 760,
-  "h": 632,
+  "h": 525,
   "kind": "pack",
   "alpha": false,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_prostokat_900px.jpg",
@@ -2141,24 +2085,10 @@
   ],
   "tb": false
  },
- "ca-minera-sw-pr-a1": {
-  "file": "ca-minera-sw-pr-a1.webp",
-  "w": 1130,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_prostokat_1920px.jpg",
-  "base": "ca",
-  "orig": [
-   1356,
-   1920
-  ],
-  "tb": false
- },
  "ca-minera-sw-pol-p": {
   "file": "ca-minera-sw-pol-p.webp",
-  "w": 760,
-  "h": 737,
+  "w": 725,
+  "h": 674,
   "kind": "pack",
   "alpha": false,
   "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_polokragly_900px.jpg",
@@ -2169,24 +2099,10 @@
   ],
   "tb": false
  },
- "ca-minera-sw-pol-a1": {
-  "file": "ca-minera-sw-pol-a1.webp",
-  "w": 1130,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\01. Brodziki kompozytowe Stabilsound Plus\\02. Etrusco\\Etrusco_polokragly_1920px.jpg",
-  "base": "ca",
-  "orig": [
-   1356,
-   1920
-  ],
-  "tb": false
- },
  "ca-minera-plus-sw-kw-p": {
   "file": "ca-minera-plus-sw-kw-p.webp",
   "w": 760,
-  "h": 722,
+  "h": 653,
   "kind": "pack",
   "alpha": false,
   "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_kwadrat_1000px.jpg",
@@ -2197,24 +2113,10 @@
   ],
   "tb": false
  },
- "ca-minera-plus-sw-kw-a1": {
-  "file": "ca-minera-plus-sw-kw-a1.webp",
-  "w": 1600,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_kwadrat_4960px.jpg",
-  "base": "ca",
-  "orig": [
-   2500,
-   2500
-  ],
-  "tb": false
- },
  "ca-minera-plus-sw-pr-p": {
   "file": "ca-minera-plus-sw-pr-p.webp",
   "w": 760,
-  "h": 645,
+  "h": 567,
   "kind": "pack",
   "alpha": false,
   "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_prostokat_1000px.jpg",
@@ -2222,20 +2124,6 @@
   "orig": [
    1000,
    1000
-  ],
-  "tb": false
- },
- "ca-minera-plus-sw-pr-a1": {
-  "file": "ca-minera-plus-sw-pr-a1.webp",
-  "w": 1600,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\00. Solido\\Solido_prostokat_4960px.jpg",
-  "base": "ca",
-  "orig": [
-   2500,
-   2500
   ],
   "tb": false
  },
@@ -2278,34 +2166,6 @@
   "orig": [
    900,
    900
-  ],
-  "tb": false
- },
- "ca-persena-sw-pol-a1": {
-  "file": "ca-persena-sw-pol-a1.webp",
-  "w": 1130,
-  "h": 1600,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_1_1920px.jpg",
-  "base": "ca",
-  "orig": [
-   1356,
-   1920
-  ],
-  "tb": false
- },
- "ca-persena-sw-pol-a2": {
-  "file": "ca-persena-sw-pol-a2.webp",
-  "w": 1600,
-  "h": 1130,
-  "kind": "scene",
-  "alpha": false,
-  "src": "..\\01. E-commerce Schedpol 2026.02\\02. Brodziki zintegrowane Stabilsound Plus\\05. Grawello\\Grawello_2_1920px.jpg",
-  "base": "ca",
-  "orig": [
-   1920,
-   1356
   ],
   "tb": false
  },

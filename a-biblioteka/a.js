@@ -589,7 +589,7 @@
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000);
       toast('Paczka ZIP gotowa', zipName + ' · ' + mbLabel(blob.size / 1048576), 'download');
-      if (window.umami && window.umami.track) window.umami.track('pobranie', { plik: zipName, typ: 'zip', pliki: list.length });
+      if (window.umami && window.umami.track) window.umami.track('pobranie', { plik: zipName, typ: 'zip', pliki: list.length, portal: 'castorama' });
     }, function () {
       toast('Nie udało się przygotować paczki ZIP', 'sprawdź połączenie i spróbuj ponownie', 'info');
     }).then(function () {

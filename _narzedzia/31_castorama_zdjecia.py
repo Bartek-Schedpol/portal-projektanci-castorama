@@ -197,25 +197,23 @@ for (fam, col, sh) in [k for k in list(SRC) if k[1] == 'ws' and k[0] in ('atla',
             {'d': w['d'], 'pack': w['pack'][:1], 'tone': c2}
 
 # 27.11.2026 — baza e-commerce Schedpol (decyzja użytkownika: Minera = Etrusco, Minera Plus = Solido, Merida = Grando Plus,
-# Persena = Grawello, Lena New = Competia New). Packshoty Etrusco/Solido mają w kadrze syfon (element zestawu).
+# Persena = Grawello, Lena New = Competia New). Packshoty Etrusco/Solido mają w kadrze syfon — Minera/Minera Plus nie mają go
+# w komplecie, więc syfon (osobny obiekt obok brodzika) jest wycinany ('nosyf'); grzybek odpływu na brodziku zostaje.
+# Bez aranżacji z bazy e-commerce Schedpol (decyzja użytkownika 27.11.2026) — tylko packshoty i rysunki.
 # Minera cementowy kamień i Atla kaszmirowy kamień — nadal cyfrowo (brak zdjęć tych kolorów także w bazie e-commerce).
 EK, EZ = '#01. Brodziki kompozytowe Stabilsound Plus', '#02. Brodziki zintegrowane Stabilsound Plus'
 for sh, n1, n2 in (('kw', 'kwadrat', 'kwadrat'), ('pr', 'prostokat', 'prostokatny'), ('pol', 'polokragly', 'półokrągły')):
-    SRC[('minera', 'sw', sh)] = {'d': EK + '/02. Etrusco', 'pack': [('', r'^Etrusco_%s_900px\.jpg$' % n1)],
-                                 'arr': [('', r'^Etrusco_%s_1920px\.jpg$' % n1)]}
+    SRC[('minera', 'sw', sh)] = {'d': EK + '/02. Etrusco', 'pack': [('', r'^Etrusco_%s_900px\.jpg$' % n1)], 'nosyf': 1}
     SRC[('minera', 'cs', sh)] = {'d': EK + '/02. Etrusco Cashmere stone',
-                                 'pack': [('', r'^Etrusco_Cashmere_Stone_%s_900px(_PNG)?\.png$' % n2)],
-                                 'arr': [('', r'^etrusco_cashmere_stone_%s_\.jpg$' % ('kwadratowy' if sh == 'kw' else n2))]}
-SRC[('minera-plus', 'sw', 'kw')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_kwadrat_1000px\.jpg$')],
-                                    'arr': [('', r'^Solido_kwadrat_4960px\.jpg$')], 'rys': ('rys tech', r'^Solido kwadratowy.*\.jpg$')}
-SRC[('minera-plus', 'sw', 'pr')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_prostokat_1000px\.jpg$')],
-                                    'arr': [('', r'^Solido_prostokat_4960px\.jpg$')], 'rys': ('rys tech', r'^Solido prostokatny.*\.jpg$')}
+                                 'pack': [('', r'^Etrusco_Cashmere_Stone_%s_900px(_PNG)?\.png$' % n2)], 'nosyf': 1}
+SRC[('minera-plus', 'sw', 'kw')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_kwadrat_1000px\.jpg$')], 'nosyf': 1, 'rys': ('rys tech', r'^Solido kwadratowy.*\.jpg$')}
+SRC[('minera-plus', 'sw', 'pr')] = {'d': EZ + '/00. Solido', 'pack': [('', r'^Solido_prostokat_1000px\.jpg$')], 'nosyf': 1, 'rys': ('rys tech', r'^Solido prostokatny.*\.jpg$')}
 SRC[('merida', 'sw', 'pol')] = {'d': EZ + '/04. Grando Plus', 'pack': [('', r'^GrandoPlus_półokrągły_900px\.jpg$')],
                                 'rys': ('rys tech', r'półokrągłe.*\.jpg$')}
 SRC[('persena', 'sw', 'kw')] = {'d': EZ + '/05. Grawello', 'pack': [('', r'^Grawello_kwadratowy_900px\.jpg$')],
                                 'rys': ('rys tech', r'kwadratowe.*\.pdf$')}
 SRC[('persena', 'sw', 'pol')] = {'d': EZ + '/05. Grawello', 'pack': [('', r'^Grawello_półokrągły_900px\.jpg$')],
-                                 'arr': [('', r'^Grawello_\d_1920px\.jpg$')], 'rys': ('rys tech', r'półokrągłe.*\.pdf$')}
+                                 'rys': ('rys tech', r'półokrągłe.*\.pdf$')}
 for sh, n in (('kw', r'kwadratowe 2021'), ('pr', r'prostokatne 2021'), ('pol', r'polokragle 2021'), ('5k', r'pieciokatne 2021')):
     SRC[('lena', 'bs', sh)]['rys'] = ('#' + EZ[1:] + '/02. Competia New Black Stone/rys tech', n + r'\.jpg$')
 
@@ -312,14 +310,53 @@ def tone(im, rgb):
     return out
 
 
-def conv(src, key, mode, tn=None):
+def only_main(im):
+    """Zostawia na packshocie tylko największy spójny obiekt (brodzik); inne obiekty (syfon obok) → tło."""
+    from collections import deque
+    from PIL import ImageFilter
+    im = im.convert('RGBA'); a = im.getchannel('A'); tb = a.getextrema()[0] < 250
+    m = a.point(lambda v: 255 if v > 8 else 0) if tb else ImageOps.invert(im.convert('L')).point(lambda v: 255 if v > 10 else 0)
+    s = 4; w, h = m.width // s, m.height // s
+    sm = m.resize((w, h), Image.NEAREST).filter(ImageFilter.MaxFilter(3)); px = sm.load()
+    lab = [[0] * w for _ in range(h)]; sizes = {}; n = 0
+    for y in range(h):
+        for x in range(w):
+            if px[x, y] and not lab[y][x]:
+                n += 1; q = deque([(x, y)]); lab[y][x] = n; c = 0
+                while q:
+                    cx, cy = q.popleft(); c += 1
+                    for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                        if 0 <= nx < w and 0 <= ny < h and px[nx, ny] and not lab[ny][nx]:
+                            lab[ny][nx] = n; q.append((nx, ny))
+                sizes[n] = c
+    if len(sizes) < 2:
+        return im, False
+    keep = max(sizes, key=sizes.get)
+    rm = Image.new('L', (w, h), 0); rp = rm.load()
+    for y in range(h):
+        for x in range(w):
+            if lab[y][x] and lab[y][x] != keep:
+                rp[x, y] = 255
+    rm = rm.resize(m.size, Image.NEAREST).filter(ImageFilter.MaxFilter(9))
+    if tb:
+        a2 = a.copy(); a2.paste(0, mask=rm); im.putalpha(a2)
+    else:
+        im.paste((255, 255, 255, 255), mask=rm)
+    return im, True
+
+
+def conv(src, key, mode, tn=None, nosyf=False):
     """mode: pack | arr | tex | x. Ten sam plik źródłowy (po treści) → ten sam klucz."""
-    h = md5(src) + mode + (tn or '')
+    h = md5(src) + mode + (tn or '') + ('-ns' if nosyf else '')
     if h in BYHASH:
         return BYHASH[h]
     im = Image.open(lp(src)); orig = im.size
     if mode == 'pack':
-        im = im.convert('RGBA'); a = im.getchannel('A'); tb = a.getextrema()[0] < 250
+        im = im.convert('RGBA')
+        if nosyf:
+            im, cut = only_main(im)
+            if not cut: print('  UWAGA: nie wycięto syfonu (stykający się obiekt?)', key)
+        a = im.getchannel('A'); tb = a.getextrema()[0] < 250
         box = a.point(lambda v: 255 if v > 8 else 0).getbbox() if tb else \
             ImageOps.invert(im.convert('L')).point(lambda v: 255 if v > 12 else 0).getbbox()
         if box:
@@ -407,7 +444,7 @@ def main():
         packs = []
         tn = e.get('tone') or ('ws' if k[1] == 'ws' else None)   # biały kamień: jednolity odcień wszystkich packshotów
         for i, spec in enumerate(e.get('pack', [])):
-            packs.append(conv(pick(e['d'], spec), nm + '-p' + ('' if i == 0 else str(i + 1)), 'pack', tn))
+            packs.append(conv(pick(e['d'], spec), nm + '-p' + ('' if i == 0 else str(i + 1)), 'pack', tn, e.get('nosyf')))
         e['_packs'] = packs
         if 'arr' in e and '_d_arr' not in e:
             ks, n = [], 0
