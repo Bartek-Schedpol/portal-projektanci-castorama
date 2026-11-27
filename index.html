@@ -132,7 +132,7 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 }
 .mb-coop2-h{display:flex;align-items:center;justify-content:space-between;gap:24px}.mb-coop2-h{flex-direction:row-reverse;justify-content:center;gap:40px}.mb-coop2-h>div:first-child{text-align:left}.mb-coop2 .mb-coop2-h .mb-eyebrow{color:#0074BE}.mb-coop2-h .mb-eyebrow:before{display:none}   /* 26.11: znak 30 lat i napisy obok siebie, wyśrodkowane; nadtytuł w niebieskim Castoramy */.mb-30{width:210px;flex:none}.mb-30 svg{width:100%;height:auto;display:block}.mb-stats.mb-stats3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:760px){.mb-30{width:104px;height:104px}.mb-stats.mb-stats3{grid-template-columns:1fr}.mb-stats.mb-stats3 div{border-right:0}}
-.hnews-box .hnews-bs .hnew-bs{grid-column:span 2}.hnews-box .hnews-bs .hnew-bs .hcat-txt b{font-size:32px}.hnew-tag.hnew-tag-bs{background:#B8902F;color:#fff}
+.hnews-box .hnews-bs .hnew-bs{grid-column:span 2}.hnews-box .hnews-bs .hnew-bs .hcat-txt b{font-size:32px}.hnew-tag.hnew-tag-bs{background:#B8902F;color:#fff}.hnew-tag.hnew-tag-best{background:#FFDD00;color:#1a1a1a}.hnew-tag.hnew-tag-new{background:#fff;color:#0074BE}
 @media (max-width:760px){.hnews-box .hnews-bs .hnew-bs{grid-column:span 1}}
 /* 26.11: paralaksa zdjęcia w hero — warstwa wyższa o 15%, przesuwana wolniej niż strona (bez background-attachment:fixed — nie działa na iOS) */
 .mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(v2/hero-castorama-3.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
@@ -227,22 +227,27 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 <div class="home mb-cur"><div class="wrap"><section class="home-block hnews-box" aria-labelledby="newsT">
             <div class="home-h home-h-row"><div><span class="home-k">Oferta 2026</span><h2 id="newsT">Serie w ofercie Castoramy</h2></div>
               <a class="link" href="podstrony.html#/katalog">Cały katalog <svg class="i i-arrow-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13.5 6.5L19 12l-5.5 5.5"></path></svg></a></div>
-            <div class="hnews hnews-bs"><a class="hcat hnew hnew-bs in" href="podstrony.html#/katalog?seria=Atla&amp;kolor=bia%C5%82y%20kamie%C5%84">
-                <img src="assets/img/ca-atla-ws-pr-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
-                <span class="hnew-tag">W ofercie</span>
-                <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
-                <span class="hcat-txt"><b>Atla · biały kamień</b><span>Brodzik akrylowy · Standard Plus® · 9 indeksów</span></span>
-              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Lena%20New">
+            <div class="hnews hnews-bs"><a class="hcat hnew hnew-bs in" href="podstrony.html#/katalog?seria=Lena%20New">
                 <img src="assets/img/ca-lena-sw-kw-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
-                <span class="hnew-tag">W ofercie</span>
+                <span class="hnew-tag hnew-tag-best">Bestseller</span>
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
                 <span class="hcat-txt"><b>Lena New</b><span>Brodzik zintegrowany · Stabilsafe® · 28 indeksów</span></span>
-              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Minera">
+              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Atla&amp;kolor=kaszmirowy%20kamie%C5%84">
+                <img src="assets/img/ca-atla-cm-pr-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
+                <span class="hnew-tag hnew-tag-new">Nowość</span>
+                <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
+                <span class="hcat-txt"><b>Atla · kaszmirowy kamień</b><span>Brodzik akrylowy · Standard Plus® · 11 indeksów</span></span>
+              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Vina">
+                <img src="assets/img/ca-vina-bs-pr-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
+                <span class="hnew-tag hnew-tag-bs">Na zamówienie</span>
+                <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
+                <span class="hcat-txt"><b>Vina</b><span>Brodzik zintegrowany · Stabilsafe® · 21 indeksów</span></span>
+              </a><a class="hcat hnew hnew-bs in" href="podstrony.html#/katalog?seria=Minera">
                 <img src="assets/img/ca-minera-bs-kw-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
-                <span class="hnew-tag">W ofercie</span>
+                <span class="hnew-tag hnew-tag-best">Bestseller</span>
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
                 <span class="hcat-txt"><b>Minera</b><span>Brodzik kompozytowy · Stabilsafe® · 52 indeksy</span></span>
-              </a><a class="hcat hnew hnew-bs in" href="podstrony.html#/katalog?seria=Atla&amp;kolor=czarny%20kamie%C5%84">
+              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Atla&amp;kolor=czarny%20kamie%C5%84">
                 <img src="assets/img/ca-atla-bs-kw-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
                 <span class="hnew-tag">W ofercie</span>
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
@@ -252,11 +257,6 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
                 <span class="hnew-tag">W ofercie</span>
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
                 <span class="hcat-txt"><b>Orion</b><span>Odpływ liniowy · 6 indeksów</span></span>
-              </a><a class="hcat hnew  hnew-s in" href="podstrony.html#/katalog?seria=Vina">
-                <img src="assets/img/ca-vina-bs-pr-a1.webp" alt="" decoding="async" style="object-position:50% 70%">
-                <span class="hnew-tag hnew-tag-bs">Na zamówienie</span>
-                <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
-                <span class="hcat-txt"><b>Vina</b><span>Brodzik zintegrowany · Stabilsafe® · 21 indeksów</span></span>
               </a></div>
           </section><section class="home-block" aria-labelledby="catT">
         <div class="home-h home-h-row"><div><span class="home-k">Oferta w Castoramie</span><h2 id="catT">Kategorie</h2></div>
