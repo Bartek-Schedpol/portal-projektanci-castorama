@@ -813,6 +813,7 @@
     const v = CAT_V[c.id] || {};
     const seen = {}, cols = [];
     ps.forEach(function (p) { if (p.hx && !seen[p.hx]) { seen[p.hx] = 1; cols.push([p.hx, p.c || '']); } });
+    cols.sort(function (a, b) { return colLum(b[0]) - colLum(a[0]); });
     const shp = SHAPE_SVG.filter(function (s) { return ps.some(function (p) { return s[0].test(p.shape || ''); }); });
     const nCad = ps.filter(function (p) { return cadFor(p); }).length;
     const meta = [];
@@ -972,7 +973,7 @@
   const COLORS = (function () {
     const m = {};
     SP.products.forEach(function (p) { if (p.c) { m[p.c] = m[p.c] || { v: p.c, l: p.c, hx: p.hx, n: 0 }; m[p.c].n++; } });
-    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return a.l.localeCompare(b.l, 'pl'); });   // alfabetycznie
+    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return colLum(b.hx) - colLum(a.hx) || a.l.localeCompare(b.l, 'pl'); });   // od najjaśniejszego (27.11)
   })();
   /* rozmiar: długość × szerokość (większy wymiar pierwszy), np. „100 × 80 cm”; odpływy — sama długość */
   function sizeKey(p) {
@@ -1048,7 +1049,7 @@
       const dir = C.sort === 'seria-za' ? -1 : 1;     // Seria Z–A: odwrotna kolejność serii, w serii bez zmian
       l.sort(function (x, y) {
         return dir * String(x.fam).localeCompare(String(y.fam), 'pl') || String(x.s).localeCompare(String(y.s), 'pl') ||
-          String(x.c).localeCompare(String(y.c), 'pl') || area(x) - area(y);
+          colCmp(x, y) || area(x) - area(y);
       });
     }
     return l;
@@ -1300,12 +1301,18 @@
   /* ten sam wymiar i kształt, inny kolor — w tej samej serii */
   /* „Harmony” i „Harmony Black” to ta sama seria w dwóch kolorach (nazwa koloru w nazwie serii) */
   function serieBase(s) { return String(s || '').replace(/\s+Black$/i, ''); }
+  /* kolejność kolorów w całym portalu (27.11.2026): od najjaśniejszego do najciemniejszego — jasność z kodu hx */
+  function colLum(hx) {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hx || ''); if (!m) return -1;
+    const n = parseInt(m[1], 16); return 0.2126 * (n >> 16 & 255) + 0.7152 * (n >> 8 & 255) + 0.0722 * (n & 255);
+  }
+  function colCmp(a, b) { return colLum(b.hx) - colLum(a.hx) || String(a.c || '').localeCompare(String(b.c || ''), 'pl'); }
   function colorVariants(p) {
     const k = sizeKey(p);
     if (!k || !p.c) return [];
     return SP.products.filter(function (x) {
       return x.ref !== p.ref && x.fam === p.fam && serieBase(x.s) === serieBase(p.s) && x.c && x.c !== p.c && sizeKey(x) === k && (x.shape || '') === (p.shape || '');
-    }).sort(function (a, b) { return a.c.localeCompare(b.c, 'pl'); });
+    }).sort(colCmp);
   }
   /* inne produkty o tych samych wymiarach boków (inne serie / kolory), ta sama kategoria */
   function sameSize(p, excl) {
@@ -1415,7 +1422,7 @@
           <h1 class="pd-title" id="pdT">${esc(titleOf(p))}</h1>
           ${pdVar ? '<p class="pd-var">' + pdVar + '</p>' : ''}
           <div class="pd-ref">${refChip(p, true)}<span>Kod produktu Castorama (EAN)</span></div>
-          ${cvar.length ? '<div class="pd-colors"><div class="pd-colors-h">' + ic('drop', 16) + '<b>Dostępne kolory w tym wymiarze</b><span>' + (cvar.length + 1) + ' ' + plural(cvar.length + 1, 'wariant', 'warianty', 'wariantów') + '</span></div><div class="pd-colors-l">' + [p].concat(cvar).map(function (x) {
+          ${cvar.length ? '<div class="pd-colors"><div class="pd-colors-h">' + ic('drop', 16) + '<b>Dostępne kolory w tym wymiarze</b><span>' + (cvar.length + 1) + ' ' + plural(cvar.length + 1, 'wariant', 'warianty', 'wariantów') + '</span></div><div class="pd-colors-l">' + [p].concat(cvar).sort(colCmp).map(function (x) {
             const on = x.ref === p.ref;
             return '<a class="cvar' + (on ? ' is-on' : '') + '" href="' + H('produkt', { ref: x.ref }) + '"' + (on ? ' aria-current="true"' : '') + ' title="' + esc(cap(x.c)) + ' · EAN ' + esc(x.ref) + '"><span class="cvar-img">' + pimg(x.im, '') + '</span><span class="cvar-n">' + dot(x.hx) + esc(cap(x.c)) + '</span><small class="mono">EAN ' + esc(x.ref) + '</small>' + (on ? '<span class="cvar-tag">Oglądasz</span>' : '') + '</a>';
           }).join('') + '</div></div>' : ''}
