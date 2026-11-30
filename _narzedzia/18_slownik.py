@@ -536,6 +536,7 @@ Strefa projektanta zbiera w jednym miejscu dane techniczne produktów Schedpol d
 Każda pozycja ma kod EAN, kod Schedpol, wymiary i rysunek techniczny; większość także model {n}D. | Every item has an EAN code, Schedpol code, dimensions and a technical drawing; most also have a 3D model. | -
 Kod EAN, gama i dostępność przy każdej pozycji | EAN code, range and availability for every item | -
 produkty w ofercie Castoramy | products in the Castorama range | -
+produktów w ofercie Castoramy | products in the Castorama range | -
 na zamówienie (kod marżowy) | made to order (margin code) | -
 Serie w ofercie Castoramy | Series in the Castorama range | -
 Na zamówienie | Made to order | -
@@ -544,6 +545,7 @@ Oferta 2026 | Range 2026 | -
 W ofercie | In range | -
 serii Schedpol | Schedpol series | -
 {n} produktów w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}; pozycje na kodach marżowych — na zamówienie. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}; margin-code items — made to order. | -
+{n} produktów w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}. | -
 do zabudowy płytkami | for tiling | -
 Do zabudowy płytkami | For tiling | -
 Dostępność | Availability | -

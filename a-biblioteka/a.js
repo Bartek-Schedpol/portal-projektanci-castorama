@@ -994,7 +994,7 @@
   })();
   /* dostępność w Castoramie: gama A/B/C, „zapytaj” (pusta gama / #N/A), „zam” (kod marżowy) */
   const DOST = [{ v: 'A', l: 'Gama A', mono: true }, { v: 'B', l: 'Gama B', mono: true }, { v: 'C', l: 'Gama C', mono: true },
-    { v: 'zapytaj', l: 'Zapytaj o dostępność' }, { v: 'zam', l: 'Na zamówienie (kod marżowy)' }];
+    { v: 'zapytaj', l: 'Zapytaj o dostępność' }].concat(SP.hideZam ? [] : [{ v: 'zam', l: 'Na zamówienie (kod marżowy)' }]);
   const FACETS = [
     { id: 'cat', label: 'Kategoria', get: function (p) { return p.cat; }, opts: SP.cats.map(function (c) { return { v: c.id, l: c.label }; }) },
     { id: 'fam', label: 'Seria', get: function (p) { return p.fam; }, opts: SP.series.map(function (s) { return { v: s.fam, l: s.fam, n: SP.products.filter(function (p) { return p.fam === s.fam; }).length }; }).sort(function (a, b) { return b.n - a.n || a.l.localeCompare(b.l, 'pl'); }), collapse: 8 },   // najwięcej produktów u góry
@@ -1151,7 +1151,7 @@
         <div>
           <span class="eyebrow">Katalog · oferta w Castoramie</span>
           <h1 class="page-title" style="margin-top:18px">Katalog produktów</h1>
-          <p class="page-sub">${SP.products.length} produktów w ${SP.series.length} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama 2026.07; pozycje na kodach marżowych — na zamówienie.</p>
+          <p class="page-sub">${SP.products.length} produktów w ${SP.series.length} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama 2026.07${SP.hideZam ? '.' : '; pozycje na kodach marżowych — na zamówienie.'}</p>
         </div>
         <label class="cat-search">${ic('search', 18)}<span class="sr">Filtruj katalog</span>
           <input id="catQ" type="search" placeholder="Filtruj: EAN, kod Schedpol, seria, wymiar, kolor…" value="${esc(C.q)}" autocomplete="off" spellcheck="false"><kbd>/</kbd>

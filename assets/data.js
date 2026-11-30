@@ -3,6 +3,19 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
 
 /* ---- pomocnicze (wspólne dla makiet) ---- */
 (function (SP) {
+  /* TYMCZASOWO (30.11.2026, decyzja użytkownika): ukryte indeksy na kodach marżowych (pole zam).
+     Przywrócenie: SP.hideZam = false; oraz Start (v2/index.html) z kopii _narzedzia/_kopie/start-przed-ukryciem-zam.html */
+  SP.hideZam = true;
+  if (SP.hideZam) {
+    SP.products = SP.products.filter(function (p) { return !p.zam; });
+    var fn = {}, fc = {};
+    SP.products.forEach(function (p) { fn[p.fam] = (fn[p.fam] || 0) + 1; fc[p.fam + '|' + p.c] = 1; });
+    SP.series = SP.series.filter(function (s) { return fn[s.fam]; });
+    SP.series.forEach(function (s) {
+      s.n = fn[s.fam];
+      if (s.colors) s.colors = s.colors.filter(function (c) { return fc[s.fam + '|' + c.n]; });
+    });
+  }
   SP.base = SP.base || ((window.SP_UP != null ? window.SP_UP : '../') + 'assets/img/');
   SP.src = function (k) { var i = SP.img[k]; return i ? SP.base + i.f : ''; };
   SP.isCutout = function (k) { var i = SP.img[k]; return !!(i && i.tb); };
@@ -20,6 +33,7 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
     { id: 'brodzik', label: 'Brodziki' }, { id: 'odpływ liniowy', label: 'Odpływy liniowe' }, { id: 'nośnik', label: 'Nośniki' },
     { id: 'akcesoria', label: 'Akcesoria' }
   ];
+  if (SP.hideZam) SP.cats = SP.cats.filter(function (c) { return SP.products.some(function (p) { return p.cat === c.id; }); });
   SP.catLabel = function (id) { var c = SP.cats.filter(function (c) { return c.id === id; })[0]; return c ? c.label : id; };
   SP.search = function (q) {          // szukanie po nr ref., serii, wymiarze, kolorze
     q = String(q || '').toLowerCase().replace(/×/g, 'x').replace(/\s+/g, ' ').trim();
