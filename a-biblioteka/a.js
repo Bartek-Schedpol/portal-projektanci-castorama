@@ -29,10 +29,11 @@
     { k: 'packshot', l: 'Packshoty' }, { k: 'aranżacja', l: 'Aranżacje' }, { k: 'rysunek', l: 'Rysunki' },
     { k: 'infografika', l: 'Infografiki' }, { k: 'opis', l: 'Opisy' }, { k: 'instrukcja', l: 'Instrukcje' },
     { k: 'zdjęcie dodatkowe', l: 'Zdjęcia dodatkowe' }, { k: 'film', l: 'Film' }, { k: 'karta', l: 'Karty produktów' }
-  ];
+  ].filter(function (x) { return !(SP.hideKarty && x.k === 'karta'); });
   /* karta produktu PDF jest dla każdego indeksu — dopisz do liczników serii (ok. 0,2 MB na kartę) */
   SP.series.forEach(function (s) {
     if (!s.files) s.files = {};
+    if (SP.hideKarty) { delete s.files.karta; return; }
     if (!s.files.karta) { s.files.karta = s.n; s.mb = (s.mb || 0) + s.n * 0.2; }
   });
   const FT_MAIN = ['packshot', 'aranżacja', 'rysunek', 'infografika', 'opis'];
@@ -203,13 +204,13 @@
     { k: 'aranzacja', l: 'Aranżacje', dir: 'Aranzacje' },
     { k: 'grafika', l: 'Przekroje i infografiki', dir: 'Przekroje i infografiki' },
     { k: 'dokument', l: 'Instrukcje i karty gwarancyjne', dir: 'Instrukcje i karty gwarancyjne' }
-  ];
+  ].filter(function (x) { return !(SP.hideKarty && x.k === 'karta'); });
   function kbOf(href) { const k = String(href || '').split('?')[0].replace(/^\.\.\/assets\//, ''); return (SP.kb && SP.kb[k]) || 0; }
   function extOfPath(path) { return ((String(path).split('?')[0].match(/\.([a-z0-9]+)$/i) || [])[1] || '').toUpperCase(); }
   function filesFor(p) {
     const f = [], base = fileBase(p);
     const add = function (o) { o.mb = kbOf(o.href) / 1024 || o.mb || 0; f.push(o); };
-    add({ ext: 'PDF', name: 'Karta-produktu_' + p.ref + '.pdf', desc: 'Karta produktu PDF, A4 — parametry, EAN, kod Schedpol, rysunek techniczny, gwarancja', href: kartaPdf(p), view: kartaView(p), karta: true, typ: 'karta' });
+    if (!SP.hideKarty) add({ ext: 'PDF', name: 'Karta-produktu_' + p.ref + '.pdf', desc: 'Karta produktu PDF, A4 — parametry, EAN, kod Schedpol, rysunek techniczny, gwarancja', href: kartaPdf(p), view: kartaView(p), karta: true, typ: 'karta' });
     const cad = cadFor(p);
     if (cad) {                                      // prawdziwe modele: assets/cad (10_modele_3d.py)
       const glb = (cad.files.filter(function (x) { return x.ext === 'GLB'; })[0] || {}).f;
@@ -416,7 +417,7 @@
       <td>${p.g ? '<span class="mono">' + esc(p.g) + '</span>' : '<small class="muted">' + (p.zam ? 'na zamówienie' : 'zapytaj') + '</small>'}</td>
       <td>${ftsHTML(p)}</td>
       <td><div class="t-act">
-        <a class="icon-btn" href="${esc(kartaPdf(p))}" download aria-label="Pobierz kartę produktu PDF ${esc(p.ref)}" title="Karta produktu PDF">${ic('file', 16)}</a>
+        ${SP.hideKarty ? '' : '<a class="icon-btn" href="' + esc(kartaPdf(p)) + '" download aria-label="Pobierz kartę produktu PDF ' + esc(p.ref) + '" title="Karta produktu PDF">' + ic('file', 16) + '</a>'}
         <button type="button" class="icon-btn" data-act="add-product" data-ref="${esc(p.ref)}" aria-label="Dodaj pliki produktu ${esc(p.ref)} do Plików" title="Dodaj pliki do Plików">${ic(inTeczka('p:' + p.ref) ? 'check' : 'plus', 16)}</button>
         <a class="icon-btn" href="${href}" aria-label="Otwórz kartę produktu ${esc(p.ref)}" title="Karta produktu">${ic('arrow-right', 16)}</a>
       </div></td>
@@ -633,7 +634,7 @@
       const url = m[1] === 'p' ? base + '#/produkt?ref=' + m[2] : base + '#/katalog?seria=' + encodeURIComponent(m[2]);
       return '• ' + x.title + (x.sub ? ' (' + x.sub + ')' : '') + '\n  ' + url;
     });
-    const body = 'Dzień dobry,\n\nprzesyłam linki do plików produktów Schedpol w ofercie Castoramy (karty produktów, modele 3D, rysunki, instrukcje):\n\n' + lines.join('\n') + '\n\nPliki są dostępne bez logowania.';
+    const body = 'Dzień dobry,\n\nprzesyłam linki do plików produktów Schedpol w ofercie Castoramy (' + (SP.hideKarty ? '' : 'karty produktów, ') + 'modele 3D, rysunki, instrukcje):\n\n' + lines.join('\n') + '\n\nPliki są dostępne bez logowania.';
     location.href = 'mailto:?subject=' + encodeURIComponent('Pliki produktów Schedpol — Castorama') + '&body=' + encodeURIComponent(body);
   }
   function tzListHTML() {
@@ -836,7 +837,7 @@
     const mb = SP.series.reduce(function (a, s) { return a + (s.mb || 0); }, 0);
     const tiles = [
       { ic: 'grid', t: 'Katalog z filtrami', d: 'Szukaj po kodzie EAN, kodzie Schedpol, serii, wymiarze, kolorze i kształcie — ' + total + ' indeksów Schedpol.', href: H('katalog') },
-      { ic: 'zip', t: 'Paczki plików serii', d: 'Packshoty, aranżacje, rysunki i karty produktów całej serii w jednym pliku ZIP.', href: H('pliki') },
+      { ic: 'zip', t: 'Paczki plików serii', d: SP.hideKarty ? 'Packshoty, aranżacje i rysunki całej serii w jednym pliku ZIP.' : 'Packshoty, aranżacje, rysunki i karty produktów całej serii w jednym pliku ZIP.', href: H('pliki') },
       { ic: 'cube', t: 'Baza CAD Decor', d: 'Modele 3D „' + CAD.name + '” — aktualizacja ' + CAD.date + ', ' + mbLabel(CAD.mb) + '.', href: H('start', { sek: 'cad', keep: 1 }) },
       { ic: 'clipboard', t: 'Instrukcje i karty gwarancyjne', d: 'Instrukcja montażu i karta gwarancyjna Stabilsafe przypisane do indeksu — do pobrania w PDF.', href: H('pliki', { typ: 'dokumenty' }) }
     ];
@@ -848,7 +849,7 @@
           <div class="home-copy">
             <div class="hero-partner rv"><img class="lm-logo" src="${UP}assets/znaki/castorama.png?v=2" alt="Castorama" width="214" height="28"><span>Strefa architekta i projektanta</span></div>
             <h1 class="home-title rv" id="heroT" style="--d:60ms">Projektuj łazienki z produktami Schedpol</h1>
-            <p class="hero-lead rv" style="--d:120ms">Karty produktów PDF, rysunki techniczne, packshoty, instrukcje montażu i modele 3D w bazie CAD Decor — dla ${total} indeksów z oferty Castoramy.</p>
+            <p class="hero-lead rv" style="--d:120ms">${SP.hideKarty ? 'Rysunki techniczne' : 'Karty produktów PDF, rysunki techniczne'}, packshoty, instrukcje montażu i modele 3D w bazie CAD Decor — dla ${total} indeksów z oferty Castoramy.</p>
             <div class="bigsearch rv" id="bigBox" style="--d:180ms" role="search">
               ${ic('search', 22)}
               <input id="bigSearch" type="search" placeholder="EAN, kod Schedpol, seria, wymiar, kolor…" autocomplete="off" spellcheck="false" aria-label="Szukaj w bibliotece" aria-controls="bigList">
@@ -1429,9 +1430,9 @@
           <div class="pd-act">
           <div class="pd-cta">
             <button class="btn btn-primary" type="button" data-act="add-product-sel">Dodaj do Plików <span class="btn-ic">${ic('arrow-right', 16)}</span></button>
-            <a class="btn btn-primary btn-karta" href="${esc(kartaView(p))}">${ic('file', 16)} Karta produktu PDF</a>
+            ${SP.hideKarty ? '' : '<a class="btn btn-primary btn-karta" href="' + esc(kartaView(p)) + '">' + ic('file', 16) + ' Karta produktu PDF</a>'}
           </div>
-          <p class="pd-karta"><a class="link" href="${esc(kartaPdf(p))}" download>${ic('download', 15)} Pobierz kartę A4 PDF</a></p>
+          ${SP.hideKarty ? '' : '<p class="pd-karta"><a class="link" href="' + esc(kartaPdf(p)) + '" download>' + ic('download', 15) + ' Pobierz kartę A4 PDF</a></p>'}
           <p class="pd-note">${ic('info', 16)} Cena i dostępność: w Castoramie.</p>
           </div>
           ${pdSizes(p)}

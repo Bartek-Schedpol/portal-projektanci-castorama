@@ -537,6 +537,11 @@ Każda pozycja ma kod EAN, kod Schedpol, wymiary i rysunek techniczny; większo�
 Kod EAN, gama i dostępność przy każdej pozycji | EAN code, range and availability for every item | -
 produkty w ofercie Castoramy | products in the Castorama range | -
 produktów w ofercie Castoramy | products in the Castorama range | -
+Rysunki techniczne, modele {n}D i packshoty do każdej pozycji z oferty Castoramy — wyszukasz je po kodzie EAN. | Technical drawings, 3D models and packshots for every item in the Castorama range — find them by EAN code. | -
+Rysunek, model {n}D i packshoty — pobierasz osobno albo wszystko naraz w ZIP | Drawing, 3D model and packshots — download separately or all at once as a ZIP | -
+Instrukcje montażu i karty gwarancyjne PDF | Installation manuals and warranty cards (PDF) | -
+Packshoty, aranżacje i rysunki całej serii w jednym pliku ZIP. | Packshots, arrangements and drawings for the whole series in one ZIP file. | -
+Rysunki techniczne, packshoty, instrukcje montażu i modele {n}D w bazie CAD Decor — dla {n} indeksów z oferty Castoramy. | Technical drawings, packshots, installation manuals and 3D models in the CAD Decor library — for {n} items in the Castorama range. | -
 na zamówienie (kod marżowy) | made to order (margin code) | -
 Serie w ofercie Castoramy | Series in the Castorama range | -
 Na zamówienie | Made to order | -

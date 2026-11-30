@@ -6,6 +6,8 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
   /* TYMCZASOWO (30.11.2026, decyzja użytkownika): ukryte indeksy na kodach marżowych (pole zam).
      Przywrócenie: SP.hideZam = false; oraz Start (v2/index.html) z kopii _narzedzia/_kopie/start-przed-ukryciem-zam.html */
   SP.hideZam = true;
+  /* TYMCZASOWO (30.11.2026): ukryte karty produktów PDF (przyciski, pliki w Centrum plików i paczkach ZIP). Przywrócenie: SP.hideKarty = false */
+  SP.hideKarty = true;
   if (SP.hideZam) {
     SP.products = SP.products.filter(function (p) { return !p.zam; });
     var fn = {}, fc = {};
