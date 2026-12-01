@@ -111,6 +111,9 @@ Okruszki | Breadcrumbs | Navigare
 Galeria produktu | Product gallery | Galerie produs
 Poprzednie miniatury | Previous thumbnails | Miniaturile anterioare
 Następne miniatury | Next thumbnails | Miniaturile următoare
+Wysokość | Height | -
+Pełny ekran | Full screen | -
+Model 3D na pełnym ekranie | 3D model in full screen | -
 Kolor | Colour | Culoare
 Wymiar | Size | Dimensiune
 Kształt | Shape | Formă

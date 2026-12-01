@@ -969,8 +969,8 @@
   /* ==========================================================================
      Ekran: Katalog
      ========================================================================== */
-  const PARAM = { cat: 'cat', fam: 'seria', shape: 'ksztalt', size: 'rozmiar', color: 'kolor', brand: 'marka', gama: 'gama' };
-  const C = { q: '', f: { cat: [], fam: [], shape: [], size: [], color: [], brand: [], gama: [] }, sort: 'seria', view: 'grid', limit: 24, open: {} };
+  const PARAM = { cat: 'cat', fam: 'seria', shape: 'ksztalt', size: 'rozmiar', height: 'wysokosc', color: 'kolor', brand: 'marka', gama: 'gama' };
+  const C = { q: '', f: { cat: [], fam: [], shape: [], size: [], height: [], color: [], brand: [], gama: [] }, sort: 'seria', view: 'grid', limit: 24, open: {} };
   const COLORS = (function () {
     const m = {};
     SP.products.forEach(function (p) { if (p.c) { m[p.c] = m[p.c] || { v: p.c, l: p.c, hx: p.hx, n: 0 }; m[p.c].n++; } });
@@ -993,6 +993,12 @@
       return m[k];
     }).sort(function (a, b) { return a.s - b.s; });
   })();
+  /* 01.12 (jak LM): wysokość produktu (pole h, cm) — rosnąco */
+  const HEIGHTS = (function () {
+    const m = {};
+    SP.products.forEach(function (p) { if (p.h != null && p.h !== '') { const k = String(p.h); m[k] = m[k] || { v: k, l: k.replace(/\./g, ',') + ' cm', n: 0 }; m[k].n++; } });
+    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return parseFloat(a.v) - parseFloat(b.v) || a.v.localeCompare(b.v); });
+  })();
   /* dostępność w Castoramie: gama A/B/C, „zapytaj” (pusta gama / #N/A), „zam” (kod marżowy) */
   const DOST = [{ v: 'A', l: 'Gama A', mono: true }, { v: 'B', l: 'Gama B', mono: true }, { v: 'C', l: 'Gama C', mono: true },
     { v: 'zapytaj', l: 'Zapytaj o dostępność' }].concat(SP.hideZam ? [] : [{ v: 'zam', l: 'Na zamówienie (kod marżowy)' }]);
@@ -1001,9 +1007,10 @@
     { id: 'fam', label: 'Seria', get: function (p) { return p.fam; }, opts: SP.series.map(function (s) { return { v: s.fam, l: s.fam, n: SP.products.filter(function (p) { return p.fam === s.fam; }).length }; }).sort(function (a, b) { return b.n - a.n || a.l.localeCompare(b.l, 'pl'); }), collapse: 8 },   // najwięcej produktów u góry
     { id: 'shape', label: 'Kształt', get: function (p) { return p.shape; }, opts: ['kwadratowy', 'prostokątny', 'półokrągły', 'pięciokątny'].map(function (v) { return { v: v, l: cap(v) }; }) },
     { id: 'size', label: 'Rozmiar (długość × szerokość)', get: function (p) { return sizeKey(p); }, opts: SIZES, collapse: 10, mono: true, hideZero: true },
+    { id: 'height', label: 'Wysokość', get: function (p) { return p.h != null ? String(p.h) : ''; }, opts: HEIGHTS, collapse: 8, mono: true, hideZero: true },
     { id: 'color', label: 'Kolor', get: function (p) { return p.c; }, opts: COLORS, collapse: 7 },
     { id: 'gama', label: 'Dostępność', get: function (p) { return p.zam ? 'zam' : (p.g || 'zapytaj'); }, opts: DOST,
-      hint: 'Gama wg przeglądu oferty Castorama 2026.07. Pozycje na kodach marżowych — na zamówienie.' }
+      hint: 'Gama wg przeglądu oferty Castorama 2026.07.' + (SP.hideZam ? '' : ' Pozycje na kodach marżowych — na zamówienie.') }
   ];
   function facetById(id) { return FACETS.filter(function (F) { return F.id === id; })[0]; }
   function optLabel(F, v) { const o = F.opts.filter(function (x) { return x.v === v; })[0]; return o ? o.l : v; }

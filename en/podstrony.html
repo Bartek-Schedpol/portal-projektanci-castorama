@@ -8,8 +8,8 @@
 <meta name="description" content="Portal Schedpol dla projektantów — oferta w Castoramie: wyszukaj produkt, pobierz pliki, karty produktów, instrukcje i filmy.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../assets/fonts/fonts.css?v=20261130a4">
-<link rel="stylesheet" href="../a-biblioteka/a.css?v=20261130a4">
+<link rel="stylesheet" href="../assets/fonts/fonts.css?v=20261201a">
+<link rel="stylesheet" href="../a-biblioteka/a.css?v=20261201a">
 <style>
 body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbt{background:#0E0E0E;color:#C9C9C9;font-size:12.5px}.mbt-in{max-width:1400px;margin:0 auto;padding:0 var(--gut,32px);display:flex;justify-content:space-between;align-items:center;height:38px}
@@ -136,7 +136,9 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbg-lb{position:fixed;inset:0;z-index:1000;background:rgba(255,255,255,.97);display:flex;align-items:center;justify-content:center}
 .mbg-lb img{max-width:92vw;max-height:86vh;object-fit:contain;display:block}
 .mbg-lb button{position:absolute;border:0;background:#141414;color:#fff;border-radius:50%;width:48px;height:48px;font-size:22px;cursor:pointer;display:grid;place-items:center}
-.mbg-lb .x{top:20px;right:20px}.mbg-lb .pv{left:20px;top:50%;transform:translateY(-50%)}.mbg-lb .nx{right:20px;top:50%;transform:translateY(-50%)}
+.mbg-lb .x{top:20px;right:20px}.mbg-lb .lb-pv{left:20px;top:50%;transform:translateY(-50%)}.mbg-lb .lb-nx{right:20px;top:50%;transform:translateY(-50%)}   /* 01.12: klasy lb-pv/lb-nx — dawne .pv kolidowało z oknem podglądu plików (a.css) */
+.mbg-lb model-viewer{width:min(92vw,1400px);height:82vh;background:transparent;--poster-color:transparent}.mbg-lb model-viewer[hidden]{display:none}
+.mbg-fs{position:absolute;right:14px;bottom:14px;z-index:4;display:inline-flex;align-items:center;gap:7px;border:0;border-radius:99px;background:#141414;color:#fff;font:600 13px Inter,sans-serif;padding:9px 14px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.22)}.mbg-fs:hover{background:#000}   /* 01.12: model 3D na pełnym ekranie */
 .mbg-lb .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:13px;color:#555}
 /* 26.11: nagłówek podstron jak na Starcie — linki po prawej, lupa w kółku, język, biały przycisk „Centrum plików” (z licznikiem listy Pliki) */
 .mbx .nav-in{max-width:1240px;height:78px;padding:0 32px;gap:36px}
@@ -194,19 +196,28 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
     t.addEventListener('click',function(e){ var b=e.target.closest('.gal-thumb'); if(b) setTimeout(function(){ b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'}); },30); });
   }
   function lightbox(start){
-    var items=[].slice.call(document.querySelectorAll('#app .gal-thumb')).filter(function(b){return !/is-3d|3d/i.test(b.className)&&b.querySelector('img');}).map(function(b){return {src:b.querySelector('img').getAttribute('src'),cap:b.getAttribute('aria-label')||'',pack:/is-pack/.test(b.className)};});
+    var items=[].slice.call(document.querySelectorAll('#app .gal-thumb')).filter(function(b){return /is-3d/.test(b.className)||b.querySelector('img');}).map(function(b){return /is-3d/.test(b.className)?{mv:true,btn:b,src:'#3d'}:{src:b.querySelector('img').getAttribute('src'),cap:b.getAttribute('aria-label')||'',pack:/is-pack/.test(b.className)};});
     if(!items.length)return; var i=Math.max(0,items.findIndex(function(x){return x.src===start;}));
     var o=document.createElement('div'); o.className='mbg-lb'; o.setAttribute('role','dialog'); o.setAttribute('aria-label','Zdjęcie na pełnym ekranie');
-    o.innerHTML='<img alt=""><button class="x" type="button" aria-label="Zamknij">&#10005;</button>'+(items.length>1?'<button class="pv" type="button" aria-label="Poprzednie">&#8249;</button><button class="nx" type="button" aria-label="Następne">&#8250;</button>':'')+'<div class="cap"></div>';
+    o.innerHTML='<img alt=""><button class="x" type="button" aria-label="Zamknij">&#10005;</button>'+(items.length>1?'<button class="lb-pv" type="button" aria-label="Poprzednie">&#8249;</button><button class="lb-nx" type="button" aria-label="Następne">&#8250;</button>':'')+'<div class="cap"></div>';
     document.body.appendChild(o); document.body.style.overflow='hidden';
     var im=o.querySelector('img'), cap=o.querySelector('.cap');
-    function show(){ im.src=items[i].src; im.className=items[i].pack?'is-pack':''; cap.textContent=(i+1)+' / '+items.length; }
+    var mv3=null;
+    function put3d(){ var st=document.querySelector('#galStage model-viewer'); if(!st){ return false; } if(mv3)mv3.remove(); mv3=st.cloneNode(true); mv3.removeAttribute('ar-status'); o.insertBefore(mv3,im); return true; }
+    function show(){ var it=items[i];
+      if(it.mv){ im.hidden=true; cap.textContent=(i+1)+' / '+items.length;
+        if(!put3d()){ it.btn.click(); var n=0,t=setInterval(function(){ if(put3d()||++n>30)clearInterval(t); },100); } return; }
+      if(mv3){mv3.remove();mv3=null;} im.hidden=false; im.src=it.src; im.className=it.pack?'is-pack':''; cap.textContent=(i+1)+' / '+items.length; }
     function go(d){ i=(i+d+items.length)%items.length; show(); }
     function close(){ o.remove(); document.body.style.overflow=''; document.removeEventListener('keydown',key); }
     function key(e){ if(e.key==='Escape')close(); else if(e.key==='ArrowRight')go(1); else if(e.key==='ArrowLeft')go(-1); }
-    o.addEventListener('click',function(e){ if(e.target===o||e.target.classList.contains('x'))close(); else if(e.target.classList.contains('pv'))go(-1); else if(e.target.classList.contains('nx'))go(1); });
+    o.addEventListener('click',function(e){ if(e.target===o||e.target.classList.contains('x'))close(); else if(e.target.classList.contains('lb-pv'))go(-1); else if(e.target.classList.contains('lb-nx'))go(1); });
     document.addEventListener('keydown',key); show(); o.querySelector('.x').focus();
   }
+  function fsBtn(){ var st=document.getElementById('galStage'); if(!st)return; var has=!!st.querySelector('model-viewer'), b=st.querySelector('.mbg-fs');
+    if(has&&!b){ b=document.createElement('button'); b.type='button'; b.className='mbg-fs'; b.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Pełny ekran'; b.setAttribute('aria-label','Model 3D na pełnym ekranie'); b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();lightbox('#3d');}); st.appendChild(b); }
+    else if(!has&&b) b.remove(); }
+  new MutationObserver(function(){ fsBtn(); }).observe(document.documentElement,{childList:true,subtree:true});
   document.addEventListener('click',function(e){ var img=e.target.closest&&e.target.closest('#galStage img'); if(img&&document.body.classList.contains('mbp')){ e.preventDefault(); lightbox(img.getAttribute('src')); } });
   function sync(){
     var s=scr(); document.body.classList.toggle('mbp',s==='produkt'); if(s==='start'){var k=(location.hash.match(/sek=([a-z]+)/)||[])[1];if(k==='cad'){location.replace('podstrony.html#/pliki');}else{location.replace('index.html'+(k==='kontakt'?'#sek-kontakt':''));}return;}
@@ -225,10 +236,10 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
   window.addEventListener('hashchange',function(){setTimeout(sync,0);});
 })();
 </script>
-<script src="../assets/staty.js?v=20261130a4" defer></script>
+<script src="../assets/staty.js?v=20261201a" defer></script>
 <style>.i18n-wait body{visibility:hidden}</style>
-<script src="../assets/i18n-en.js?v=20261130a4"></script>
-<script src="../assets/i18n.js?v=20261130a4"></script>
+<script src="../assets/i18n-en.js?v=20261201a"></script>
+<script src="../assets/i18n.js?v=20261201a"></script>
 </head>
 <body>
 <a class="skip" href="#app">Przejdź do treści</a>
@@ -310,17 +321,17 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 <div class="scrim" id="scrim" data-act="close-all"></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="../assets/data.js?v=20261130a4"></script>
-<script src="../assets/bokmapa.js?v=20261130a4"></script>
-<script src="../assets/rozmiary.js?v=20261130a4"></script>
-<script src="../assets/packshoty.js?v=20261130a4"></script>
-<script src="../assets/rysunki.js?v=20261130a4"></script>
-<script src="../assets/dokumenty.js?v=20261130a4"></script>
-<script src="../assets/filmy.js?v=20261130a4"></script>
-<script src="../assets/modele3d.js?v=20261130a4"></script>
-<script src="../assets/icons.js?v=20261130a4"></script>
+<script src="../assets/data.js?v=20261201a"></script>
+<script src="../assets/bokmapa.js?v=20261201a"></script>
+<script src="../assets/rozmiary.js?v=20261201a"></script>
+<script src="../assets/packshoty.js?v=20261201a"></script>
+<script src="../assets/rysunki.js?v=20261201a"></script>
+<script src="../assets/dokumenty.js?v=20261201a"></script>
+<script src="../assets/filmy.js?v=20261201a"></script>
+<script src="../assets/modele3d.js?v=20261201a"></script>
+<script src="../assets/icons.js?v=20261201a"></script>
 <script>window.SPP_SOLO = 1;</script>
-<script src="../assets/proto.js?v=20261130a4"></script>
-<script src="../a-biblioteka/a.js?v=20261130a4"></script>
+<script src="../assets/proto.js?v=20261201a"></script>
+<script src="../a-biblioteka/a.js?v=20261201a"></script>
 </body>
 </html>
