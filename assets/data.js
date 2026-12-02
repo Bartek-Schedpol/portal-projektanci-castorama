@@ -5,11 +5,14 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
 (function (SP) {
   /* TYMCZASOWO (30.11.2026, decyzja użytkownika): ukryte indeksy na kodach marżowych (pole zam).
      Przywrócenie: SP.hideZam = false; oraz Start (v2/index.html) z kopii _narzedzia/_kopie/start-przed-ukryciem-zam.html */
-  SP.hideZam = true;
+  /* 02.12.2026 (decyzja użytkownika): brodziki na kodach marżowych z powrotem widoczne; nadal ukryte pozostałe
+     pozycje na kodach marżowych (Panel Luma, kategoria akcesoria) — SP.hideZamAkc. Pełne przywrócenie: SP.hideZamAkc = false */
+  SP.hideZam = false;
+  SP.hideZamAkc = true;
   /* TYMCZASOWO (30.11.2026): ukryte karty produktów PDF (przyciski, pliki w Centrum plików i paczkach ZIP). Przywrócenie: SP.hideKarty = false */
   SP.hideKarty = true;
-  if (SP.hideZam) {
-    SP.products = SP.products.filter(function (p) { return !p.zam; });
+  if (SP.hideZam || SP.hideZamAkc) {
+    SP.products = SP.products.filter(function (p) { return !p.zam || (!SP.hideZam && p.cat === 'brodzik'); });
     var fn = {}, fc = {};
     SP.products.forEach(function (p) { fn[p.fam] = (fn[p.fam] || 0) + 1; fc[p.fam + '|' + p.c] = 1; });
     SP.series = SP.series.filter(function (s) { return fn[s.fam]; });
@@ -35,7 +38,7 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
     { id: 'brodzik', label: 'Brodziki' }, { id: 'odpływ liniowy', label: 'Odpływy liniowe' }, { id: 'nośnik', label: 'Nośniki' },
     { id: 'akcesoria', label: 'Akcesoria' }
   ];
-  if (SP.hideZam) SP.cats = SP.cats.filter(function (c) { return SP.products.some(function (p) { return p.cat === c.id; }); });
+  if (SP.hideZam || SP.hideZamAkc) SP.cats =SP.cats.filter(function (c) { return SP.products.some(function (p) { return p.cat === c.id; }); });
   SP.catLabel = function (id) { var c = SP.cats.filter(function (c) { return c.id === id; })[0]; return c ? c.label : id; };
   SP.search = function (q) {          // szukanie po nr ref., serii, wymiarze, kolorze
     q = String(q || '').toLowerCase().replace(/×/g, 'x').replace(/\s+/g, ' ').trim();
