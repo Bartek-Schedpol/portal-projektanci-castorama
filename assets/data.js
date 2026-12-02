@@ -8,7 +8,8 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
   /* 02.12.2026 (decyzja użytkownika): brodziki na kodach marżowych z powrotem widoczne; nadal ukryte pozostałe
      pozycje na kodach marżowych (Panel Luma, kategoria akcesoria) — SP.hideZamAkc. Pełne przywrócenie: SP.hideZamAkc = false */
   SP.hideZam = false;
-  SP.hideZamAkc = true;
+  /* 02.12.2026 (decyzja użytkownika): Panel Luma (akcesoria na kodzie marżowym) też widoczny */
+  SP.hideZamAkc = false;
   /* TYMCZASOWO (30.11.2026): ukryte karty produktów PDF (przyciski, pliki w Centrum plików i paczkach ZIP). Przywrócenie: SP.hideKarty = false */
   SP.hideKarty = true;
   if (SP.hideZam || SP.hideZamAkc) {
