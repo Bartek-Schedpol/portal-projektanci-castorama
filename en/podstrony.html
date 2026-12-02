@@ -146,7 +146,7 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbx .nav-links{margin-left:auto;gap:28px}
 .mbx .nav-links a{padding:10px 0 6px;font-size:16.5px;font-weight:500;color:#fff;opacity:.86;background:transparent!important;border-radius:0;height:auto;line-height:1.4}
 .mbx .nav-links a:hover{opacity:1}
-.mbx .nav-links a.is-on{opacity:1;box-shadow:none;border-bottom:2px solid var(--brand)}
+.mbx .nav-links a.is-on{opacity:1;box-shadow:none;border-bottom:2px solid #0074BE}@media (min-width:981px){.mbx .nav-links a{padding:10px 0}.mbx .nav-links a.is-on{padding-bottom:14px}}/* 02.12: kreska i odstępy jak na Starcie */
 .mbx .nav-tools{gap:12px}
 .mbx .nav-search{width:40px;height:40px;padding:0;justify-content:center;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);color:#fff}
 .mbx .nav-search span,.mbx .nav-search kbd{display:none}
@@ -238,8 +238,8 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 </script>
 <script src="../assets/staty.js?v=20261201a" defer></script>
 <style>.i18n-wait body{visibility:hidden}</style>
-<script src="../assets/i18n-en.js?v=20261201a"></script>
-<script src="../assets/i18n.js?v=20261201a"></script>
+<script src="../assets/i18n-en.js?v=20261202a"></script>
+<script src="../assets/i18n.js?v=20261202a"></script>
 </head>
 <body>
 <a class="skip" href="#app">Przejdź do treści</a>
@@ -299,7 +299,7 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
   <div class="cmd-box">
     <div class="cmd-field">
       <i data-i="search" data-size="20"></i>
-      <input id="cmdInput" type="search" placeholder="EAN, kod Schedpol, seria, wymiar, kolor…" autocomplete="off" spellcheck="false" aria-label="Szukaj w bibliotece" aria-controls="cmdList">
+      <input id="cmdInput" type="search" inputmode="search" enterkeyhint="search" placeholder="EAN, kod Schedpol, seria, wymiar, kolor…" autocomplete="off" spellcheck="false" aria-label="Szukaj w bibliotece" aria-controls="cmdList">
       <button class="btn btn-sm btn-primary cmd-go" type="button" data-act="cmd-go">Szukaj</button><kbd>Esc</kbd>
     </div>
     <div class="sugg" id="cmdList"></div>
@@ -321,8 +321,8 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 <div class="scrim" id="scrim" data-act="close-all"></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="../assets/data.js?v=20261201a"></script>
-<script src="../assets/bokmapa.js?v=20261201a"></script>
+<script src="../assets/data.js?v=20261202a"></script>
+<script src="../assets/bokmapa.js?v=20261202a"></script>
 <script src="../assets/rozmiary.js?v=20261201a"></script>
 <script src="../assets/packshoty.js?v=20261201a"></script>
 <script src="../assets/rysunki.js?v=20261201a"></script>
@@ -332,6 +332,6 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 <script src="../assets/icons.js?v=20261201a"></script>
 <script>window.SPP_SOLO = 1;</script>
 <script src="../assets/proto.js?v=20261201a"></script>
-<script src="../a-biblioteka/a.js?v=20261201a"></script>
+<script src="../a-biblioteka/a.js?v=20261202a"></script>
 </body>
 </html>

@@ -8,6 +8,7 @@ window.I18N = {
 "Akademia": "Academy",
 "Kontakt": "Contact",
 "Centrum plików": "File centre",
+"Stuknij w pole, aby wyświetlić klawiaturę": "Tap the field to show the keyboard",
 "Portal architekta i projektanta": "Portal for architects and designers",
 "Strefa projektanta Schedpol": "Schedpol designer zone",
 "Katalog — Strefa projektanta Schedpol": "Catalogue — Schedpol designer zone",

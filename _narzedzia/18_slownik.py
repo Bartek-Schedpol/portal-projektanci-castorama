@@ -15,6 +15,7 @@ Pliki | Files | Fișiere
 Akademia | Academy | Academie
 Kontakt | Contact | Contact
 Centrum plików | File centre | Centru de fișiere
+Stuknij w pole, aby wyświetlić klawiaturę | Tap the field to show the keyboard | Atingeți câmpul pentru a afișa tastatura
 Portal architekta i projektanta | Portal for architects and designers | Portal pentru arhitecți și designeri
 Strefa projektanta Schedpol | Schedpol designer zone | Zona designerului Schedpol
 Katalog — Strefa projektanta Schedpol | Catalogue — Schedpol designer zone | Catalog — Zona designerului Schedpol

@@ -135,7 +135,7 @@
 @media (min-width:1081px){.hcats-v2 .hcat-1,.hcats-v2 .hcat-2{grid-row:span 2}}
 @media (max-width:760px){.hnews-box .hnews-bs .hnew-bs{grid-column:span 1}}
 /* 26.11: paralaksa zdjęcia w hero — warstwa wyższa o 15%, przesuwana wolniej niż strona (bez background-attachment:fixed — nie działa na iOS) */
-.mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(../v2/hero-castorama-3.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
+.mb-nav,body .mb-hero .mb-nav{position:fixed;top:0;left:0;right:0;z-index:60;background:transparent;transition:background-color .25s}body .mb-hero .mb-nav.is-scrolled{background:#141414;border-bottom-color:rgba(255,255,255,.08)}.mb-hero{padding-top:79px}html{scroll-padding-top:79px}   /* 02.12: pasek przypięty jak na podstronach */.mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(../v2/hero-castorama-3.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
 /* 27.11.2026: przycisk menu na telefonie (jak na podstronach) — ciemny panel z linkami i przełącznikiem języka */
 .mb-nav .mb-ic{flex:none}
 .mb-burger{display:none;position:relative;width:40px;height:40px;flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;padding:0}
@@ -154,8 +154,8 @@
 </style>
 <script src="../assets/staty.js?v=20261201a" defer></script>
 <style>.i18n-wait body{visibility:hidden}</style>
-<script src="../assets/i18n-en.js?v=20261201a"></script>
-<script src="../assets/i18n.js?v=20261201a"></script>
+<script src="../assets/i18n-en.js?v=20261202a"></script>
+<script src="../assets/i18n.js?v=20261202a"></script>
 </head>
 <body class="mbx">
 
@@ -183,7 +183,7 @@
     <div class="mb-float">
       <div class="mb-k"><span class="mb-sq"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>Znajdź produkt po kodzie&nbsp;EAN</div>
       <p>Wpisz kod EAN (na castorama.pl „Kod produktu”), kod Schedpol albo wymiar brodzika — od razu zobaczysz komplet plików.</p>
-      <form class="mb-inp" action="podstrony.html" onsubmit="var v=this.q.value.trim();location.href='podstrony.html#/katalog'+(v?'?q='+encodeURIComponent(v):'');return false"><input name="q" type="search" placeholder="np. 5902232650921, MA0161 lub 90 × 120" aria-label="Szukaj po kodzie EAN, kodzie Schedpol lub wymiarze" autocomplete="off"><button class="mb-szukaj" type="submit">Szukaj</button></form>
+      <form class="mb-inp" action="podstrony.html" onsubmit="var v=this.q.value.trim();location.href='podstrony.html#/katalog'+(v?'?q='+encodeURIComponent(v):'');return false"><input name="q" type="search" inputmode="search" enterkeyhint="search" placeholder="np. 5902232650921, MA0161 lub 90 × 120" aria-label="Szukaj po kodzie EAN, kodzie Schedpol lub wymiarze" autocomplete="off"><button class="mb-szukaj" type="submit">Szukaj</button></form>
       <div class="mb-mini"><span>DWG</span><span>3D · GLB/OBJ</span><span>Packshoty</span></div>
     </div>
   </div>
@@ -309,5 +309,6 @@ b.addEventListener('click',function(e){e.stopPropagation();set(!u.classList.cont
 document.addEventListener('click',function(e){if(u.classList.contains('is-open')&&!u.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
 u.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});})();</script>
+<script>/* 02.12: pasek menu przypięty u góry — nad zdjęciem przezroczysty, po przewinięciu czarny (jak na podstronach) */(function(){var n=document.querySelector('.mb-nav');if(!n)return;function f(){n.classList.toggle('is-scrolled',(window.pageYOffset||0)>4);}addEventListener('scroll',f,{passive:true});f();})();</script>
 </body>
 </html>

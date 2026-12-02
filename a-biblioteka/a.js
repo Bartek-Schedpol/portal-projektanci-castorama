@@ -1739,13 +1739,24 @@
     if (!f) return;
     f.classList.add('is-open'); scrim(true);
   }
+  /* 02.12 (popr.): ekran dotykowy bez klawiatury (kiosk, F11). Windows pokazuje klawiaturę ekranową, gdy pole dostaje fokus
+     ze STUKNIĘCIA. Fokus ustawiony skryptem jej nie wywołuje, a wcześniejsza próba (VirtualKeyboard API, policy=manual)
+     w Chrome/Edge na Windows potrafiła ją całkiem wyłączyć. Dlatego na ekranie dotykowym nie ustawiamy fokusu skryptem —
+     pole czeka na stuknięcie (wtedy Windows sam pokazuje klawiaturę) i ma podpowiedź. Na komputerze z myszą bez zmian. */
+  const DOTYK = (navigator.maxTouchPoints || 0) > 0;
+  function klawiatura(inp) {
+    if (!inp || inp.dataset.vk) return;
+    inp.dataset.vk = '1';
+    inp.insertAdjacentHTML('afterend', '<small class="vk-hint" style="display:block;margin:6px 2px 0;font-size:12.5px;color:#6b6b6b">Stuknij w pole, aby wyświetlić klawiaturę</small>');
+  }
   function openSearch() {
     closeAll();
     lastFocus = document.activeElement;
     const c = $('#cmd'), inp = $('#cmdInput');
     c.hidden = false; inp.value = '';
     cmdSearch.paint();
-    setTimeout(function () { inp.focus(); }, 30);
+    if (DOTYK) { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); klawiatura(inp); }
+    else setTimeout(function () { inp.focus(); }, 30);
   }
   function closeMenu() {
     $('#navLinks').classList.remove('is-open');
