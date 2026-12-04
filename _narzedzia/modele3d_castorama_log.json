@@ -11,7 +11,7 @@
     "odpływ (27.0, 27.0) -> (25.0, 25.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1336 ścian (1336 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -29,7 +29,7 @@
     "odpływ (32.0, 32.0) -> (30.0, 30.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1338 ścian (1338 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,
@@ -84,7 +84,7 @@
     "odpływ (22.8, 37.0) -> (20.0, 35.0)",
     "maskownica płaska Ø100 mm, wierzch 2.35 cm (dno 2.20)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1302 ścian (1302 jako warstwa pod skorupą)"
    ],
    "drain": [
     20.0,
@@ -103,7 +103,7 @@
     "odpływ (22.8, 47.0) -> (20.0, 45.0)",
     "maskownica płaska Ø100 mm, wierzch 2.34 cm (dno 2.19)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1302 ścian (1302 jako warstwa pod skorupą)"
    ],
    "drain": [
     20.0,
@@ -122,7 +122,7 @@
     "odpływ (22.8, 57.0) -> (20.0, 55.0)",
     "maskownica płaska Ø100 mm, wierzch 2.34 cm (dno 2.19)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1302 ścian (1302 jako warstwa pod skorupą)"
    ],
    "drain": [
     20.0,
@@ -141,7 +141,7 @@
     "odpływ (22.8, 32.0) -> (20.0, 30.0)",
     "maskownica płaska Ø100 mm, wierzch 2.35 cm (dno 2.20)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1302 ścian (1302 jako warstwa pod skorupą)"
    ],
    "drain": [
     20.0,
@@ -159,7 +159,7 @@
     "odpływ (27.0, 37.0) -> (25.0, 35.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1335 ścian (1335 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -177,7 +177,7 @@
     "odpływ (27.0, 47.0) -> (25.0, 45.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1335 ścian (1335 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -195,7 +195,7 @@
     "odpływ (27.0, 57.0) -> (25.0, 55.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1335 ścian (1335 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -213,7 +213,7 @@
     "odpływ (27.0, 32.0) -> (25.0, 30.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1337 ścian (1337 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -231,7 +231,7 @@
     "odpływ (32.0, 37.0) -> (30.0, 35.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1336 ścian (1336 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,
@@ -249,7 +249,7 @@
     "odpływ (32.0, 47.0) -> (30.0, 45.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1337 ścian (1337 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,
@@ -267,7 +267,7 @@
     "odpływ (32.0, 57.0) -> (30.0, 55.0)",
     "maskownica płaska Ø100 mm, wierzch 2.33 cm (dno 2.18)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1336 ścian (1336 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,
@@ -285,7 +285,7 @@
     "odpływ (27.0, 27.0) -> (25.0, 25.0)",
     "maskownica płaska Ø100 mm, wierzch 2.37 cm (dno 2.22)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1251 ścian (1251 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -303,7 +303,7 @@
     "odpływ (32.0, 32.0) -> (30.0, 30.0)",
     "maskownica płaska Ø100 mm, wierzch 2.37 cm (dno 2.22)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 0 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 1251 ścian (1251 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,
@@ -1402,7 +1402,7 @@
    "dims": [
     80.0,
     80.0,
-    5.0
+    5.1
    ],
    "modified": true,
    "log": [
@@ -1410,7 +1410,7 @@
     "odpływ (26.7, 26.7) -> (25.0, 25.0)",
     "maskownica płaska Ø100 mm, wierzch 2.62 cm (dno 2.47)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 117 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 236 ścian (95 jako warstwa pod skorupą)"
    ],
    "drain": [
     25.0,
@@ -1421,13 +1421,13 @@
    "dims": [
     90.0,
     90.0,
-    5.0
+    5.1
    ],
    "modified": false,
    "log": [
     "maskownica płaska Ø100 mm, wierzch 2.26 cm (dno 2.11)",
     "spód standardowy płaski (płyta)",
-    "laminat/płyta: 116 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+    "laminat/płyta: 251 ścian (135 jako warstwa pod skorupą)"
    ],
    "drain": [
     30.0,

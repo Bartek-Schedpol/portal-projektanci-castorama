@@ -309,7 +309,9 @@ def main():
         if fam_ in SERIES:
             # 26.11 (uwagi użytkownika): odpływ dokładnie wg rysunku (tolerancja 1 cm zamiast 3,5), płaski dekiel zlicowany z dnem
             # zamiast kopułki z katalogu 2021, bez warstwy „płyta/laminat” pod pojedynczą powierzchnią (przebijała przez akryl)
-            J.update({'find_drain': True, 'drain_tol': 1.0, 'cover': COVER[fam_], 'lam_safe': True})
+            # 04.12.2026 (użytkownik): spód Atli jak Ipsilon w LM (ta sama bryła Caspar New) — płyta w ramce akrylowej
+            # i kołnierz otworu odpływu, bez płaskiej płyty 1,5 mm nad posadzką (zasłaniała ramkę) -> lam_safe tylko dla innych serii
+            J.update({'find_drain': True, 'drain_tol': 1.0, 'cover': COVER[fam_], 'lam_safe': fam_ != 'Atla'})
         J.update(M['extra'])
         jobs[key] = J
     jf = os.path.join(OUT, '_jobs.json'); rf = os.path.join(OUT, '_pomiar.json')
