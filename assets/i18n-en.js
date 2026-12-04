@@ -534,6 +534,7 @@ window.I18N = {
 "Rysunki techniczne, modele {n}D i packshoty do każdej pozycji z oferty Castoramy — wyszukasz je po kodzie EAN.": "Technical drawings, {n}D models and packshots for every item in the Castorama range — find them by EAN code.",
 "Rysunek, model {n}D i packshoty — pobierasz osobno albo wszystko naraz w ZIP": "Drawing, {n}D model and packshots — download separately or all at once as a ZIP",
 "Instrukcje montażu i karty gwarancyjne PDF": "Installation manuals and warranty cards (PDF)",
+"Rysunki techniczne, modele {n}D i karty produktów do każdej pozycji z oferty Castoramy — wyszukasz je po kodzie EAN.": "Technical drawings, {n}D models and product sheets for every item in the Castorama range — find them by EAN code.",
 "Packshoty, aranżacje i rysunki całej serii w jednym pliku ZIP.": "Packshots, arrangements and drawings for the whole series in one ZIP file.",
 "Rysunki techniczne, packshoty, instrukcje montażu i modele {n}D w bazie CAD Decor — dla {n} indeksów z oferty Castoramy.": "Technical drawings, packshots, installation manuals and {n}D models in the CAD Decor library — for {n} items in the Castorama range.",
 "na zamówienie (kod marżowy)": "made to order (margin code)",

@@ -10,8 +10,8 @@ window.SP = {"meta": {"generated": "2026-11-26", "products": 192, "series": 12, 
   SP.hideZam = false;
   /* 02.12.2026 (decyzja użytkownika): Panel Luma (akcesoria na kodzie marżowym) też widoczny */
   SP.hideZamAkc = false;
-  /* TYMCZASOWO (30.11.2026): ukryte karty produktów PDF (przyciski, pliki w Centrum plików i paczkach ZIP). Przywrócenie: SP.hideKarty = false */
-  SP.hideKarty = true;
+  /* 30.11.2026 ukryte karty produktów PDF; 04.12.2026 przywrócone (decyzja użytkownika). Ponowne ukrycie: SP.hideKarty = true */
+  SP.hideKarty = false;
   if (SP.hideZam || SP.hideZamAkc) {
     SP.products = SP.products.filter(function (p) { return !p.zam || (!SP.hideZam && p.cat === 'brodzik'); });
     var fn = {}, fc = {};
