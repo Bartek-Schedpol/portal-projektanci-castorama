@@ -555,7 +555,9 @@ Oferta 2026 | Range 2026 | -
 W ofercie | In range | -
 serii Schedpol | Schedpol series | -
 {n} produktów w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}; pozycje na kodach marżowych — na zamówienie. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}; margin-code items — made to order. | -
+{n} produkty w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}; pozycje na kodach marżowych — na zamówienie. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}; margin-code items — made to order. | -
 {n} produktów w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}. | -
+{n} produkty w {n} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama {n}. | {n} products in {n} series. Every item has an EAN code, Schedpol code, dimensions and a full set of project files. Range per the Castorama offer overview {n}. | -
 do zabudowy płytkami | for tiling | -
 Do zabudowy płytkami | For tiling | -
 Dostępność | Availability | -
@@ -629,6 +631,14 @@ Głęboki brodzik akrylowy z podwójną warstwą wzmocnienia dna. Wysokość {n}
 Odpływ liniowy o długości {n}, {n} lub {n} cm, w wersji srebrnej albo czarnej. | Linear drain {n}, {n} or {n} cm long, in silver or black. | -
 Nośnik z EPS do zabudowy płytkami — podstawa pod brodzik {n}, {n} i {n} cm, wysokość {n} cm. | EPS support for tiling — base for {n}, {n} and {n} cm shower trays, height {n} cm. | -
 Nośnik z EPS do zabudowy płytkami — wanny prostokątne {n}–{n} cm (z elementami przedłużającymi) i półokrągłe. | EPS support for tiling — rectangular bathtubs {n}–{n} cm (with extension elements) and corner bathtubs. | -
+Kolor odwzorowany cyfrowo na podstawie zdjęcia wersji biały strukturalny | Colour rendered digitally from a photo of the white textured version | -
+Najazd do brodzika | Shower tray ramp | -
+najazd {n} | ramp {n} | -
+Najazd z łagodnym profilem do niskich brodzików — ułatwia wjazd wózkiem do strefy prysznica. Szerokość {n} cm, wysokość {n} cm. | Gently sloped ramp for low shower trays — makes it easier to roll a wheelchair into the shower area. Width {n} cm, height {n} cm. | -
+Tworzywo ABS i kompozyt akrylowy. | ABS plastic and acrylic composite. | -
+Długość {n} lub {n} cm, szerokość {n} cm, wysokość {n} cm. | Length {n} or {n} cm, width {n} cm, height {n} cm. | -
+Kolory: biały gładki i czarny strukturalny. | Colours: smooth white and black textured. | -
+Produkty z oferty w Castoramie, które można dobrać do tej serii w projekcie. | Products from the Castorama range that can be combined with this series in a project. | -
 """
 
 PHRASES = r"""
@@ -648,6 +658,14 @@ Zabudowa płytkami | Tiled enclosure | -
 zbliżenie | close-up | -
 kaszmirowy mat | cashmere matt | -
 cementowy kamień | cement stone | -
+biały strukturalny | white textured | -
+czarny strukturalny | black textured | -
+kaszmirowy strukturalny | cashmere textured | -
+cement strukturalny | cement textured | -
+Biały strukturalny | White textured | -
+Czarny strukturalny | Black textured | -
+Kaszmirowy strukturalny | Cashmere textured | -
+Cement strukturalny | Cement textured | -
 srebrny | silver | -
 acrylic shower tray z nośnikiem | acrylic shower tray with support | -
 Instrukcja montażu No | Installation manual No | -

@@ -1397,6 +1397,61 @@
     "maskownica płaska Ø100 mm, wierzch 9.27 cm (dno 9.12)"
    ],
    "drain": null
+  },
+  "Schedpol_Atla_80x80x4,5-5k-oN": {
+   "dims": [
+    80.0,
+    80.0,
+    5.0
+   ],
+   "modified": true,
+   "log": [
+    "wymiar 90x90 -> 80x80",
+    "odpływ (26.7, 26.7) -> (25.0, 25.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.62 cm (dno 2.47)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 117 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    25.0,
+    25.0
+   ]
+  },
+  "Schedpol_Atla_90x90x4,5-5k-oN": {
+   "dims": [
+    90.0,
+    90.0,
+    5.0
+   ],
+   "modified": false,
+   "log": [
+    "maskownica płaska Ø100 mm, wierzch 2.26 cm (dno 2.11)",
+    "spód standardowy płaski (płyta)",
+    "laminat/płyta: 116 ścian (0 jako warstwa pod skorupą) + płyta pod dnem"
+   ],
+   "drain": [
+    30.0,
+    30.0
+   ]
+  },
+  "Schedpol_Minera_100x100x3,5-oN": {
+   "dims": [
+    100.0,
+    100.0,
+    3.5
+   ],
+   "modified": true,
+   "log": [
+    "obudowa przedłużona o 0.5 cm (wysokość 3.0 cm)",
+    "wymiar 90x90 -> 100x100",
+    "odpływ (33.3, 33.4) -> (35.0, 35.0)",
+    "maskownica płaska Ø100 mm, wierzch 2.17 cm (dno 2.02)",
+    "spód kompozytowy"
+   ],
+   "drain": [
+    35.0,
+    35.0
+   ]
   }
  },
  "orion": {

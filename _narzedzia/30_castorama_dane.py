@@ -69,15 +69,22 @@ SER = {
                          'Nośnik z EPS do zabudowy płytkami — podstawa pod brodzik 70, 80 i 90 cm, wysokość 28 cm.', ['Do obłożenia płytkami.']),
   'Nośnik do wanien': ('nośnik', 'EPS', '', 'Nośnik EPS do wanien', 'Nośnik', GW_EPS,
                        'Nośnik z EPS do zabudowy płytkami — wanny prostokątne 120–140 cm (z elementami przedłużającymi) i półokrągłe.', ['Do obłożenia płytkami.']),
+  # 04.12.2026 (audyt castorama.pl, decyzja użytkownika): najazdy MAND są w sprzedaży na castorama.pl, nie ma ich we wsadzie 2026.07
+  'Najazd do brodzików': ('akcesoria', '', '', 'Najazd do brodzika', '', GW_GEN,
+                          'Najazd z łagodnym profilem do niskich brodzików — ułatwia wjazd wózkiem do strefy prysznica. Szerokość 26 cm, wysokość 3,5 cm.',
+                          ['Tworzywo ABS i kompozyt akrylowy.', 'Długość 78 lub 104 cm, szerokość 26 cm, wysokość 3,5 cm.',
+                           'Kolory: biały gładki i czarny strukturalny.']),
 }
 # kolor z arkusza → (nazwa PL, nazwa EN, RAL, hex)
+# 04.12.2026 (decyzja użytkownika po audycie): nazwy kolorów jak na castorama.pl — „strukturalny” zamiast „kamień”, „cement strukturalny”
 COL = {
   'biały, gładki': ('biały gładki', 'Smooth White', 'RAL 9003', '#F7F7F5'),
-  'biały strukturalny': ('biały kamień', 'White Stone', 'RAL 9003', '#EDEDEA'),
-  'czarny strukturalny': ('czarny kamień', 'Black Stone', 'RAL 9004', '#2A2A2B'),
-  'kaszmirowy strukturalny': ('kaszmirowy kamień', 'Cashmere Stone', 'RAL 9001', '#E9E0D2'),
+  'biały strukturalny': ('biały strukturalny', 'White Stone', 'RAL 9003', '#EDEDEA'),
+  'czarny strukturalny': ('czarny strukturalny', 'Black Stone', 'RAL 9004', '#2A2A2B'),
+  'kaszmirowy strukturalny': ('kaszmirowy strukturalny', 'Cashmere Stone', 'RAL 9001', '#E9E0D2'),
   'kaszmirowy mat': ('kaszmirowy mat', 'Cashmere Matt', 'RAL 9001', '#E6DDCF'),
-  'cementowy strukturalny': ('cementowy kamień', 'Cement Stone', '', '#9A9892'),
+  'cementowy strukturalny': ('cement strukturalny', 'Cement Stone', 'RAL 7038', '#9A9892'),
+  'cement strukturalny': ('cement strukturalny', 'Cement Stone', 'RAL 7038', '#9A9892'),
   'srebrny': ('srebrny', 'Silver', '', '#C9CCCF'),
   'czarny': ('czarny', 'Black', '', '#1F1F20'),
   'do zabudowy płytkami': ('do zabudowy płytkami', '', '', '#E4E1DA'),
@@ -105,7 +112,36 @@ def series_of(nazwa, opis):
     if n.startswith('Panel akrylowy do brodzika Luma'): return 'Panel Luma'
     if n.startswith('Nośnik do brodzika'): return 'Nośnik do brodzika'
     if n.startswith('Nośnik do wan') or n.startswith('Elemen'): return 'Nośnik do wanien'
+    if n.startswith('Najazd'): return 'Najazd do brodzików'
     return n
+
+
+# 04.12.2026 (audyt castorama.pl, decyzja użytkownika): produkty w sprzedaży na castorama.pl, których nie ma w kolumnach B–K wsadu.
+# Atla cement strukturalny — gama z listy Castoramy (kolumny N–O wsadu), dane z kart castorama.pl; najazdy MAND — karty castorama.pl.
+EXTRA = [
+  # (nazwa, numer katalogowy, EAN, opis, kształt / rozmiar, kolor / struktura)
+  ('Atla', 'MA2330/CT/ST', '5902627729232', 'Brodzik standardowy', 'kwadratowy, 80x80x4,5 cm', 'cement strukturalny'),
+  ('Atla', 'MA2331/CT/ST', '5902627729249', 'Brodzik standardowy', 'kwadratowy, 90x90x4,5 cm', 'cement strukturalny'),
+  ('Atla', 'MA2333/CT/ST', '5902627729218', 'Brodzik standardowy', 'półokrągły, 80x80x4,5 cm R55', 'cement strukturalny'),
+  ('Atla', 'MA2334/CT/ST', '5902627729225', 'Brodzik standardowy', 'półokrągły, 90x90x4,5 cm R55', 'cement strukturalny'),
+  ('Atla', 'MA2385/CT/ST', '5905805717823', 'Brodzik standardowy', 'prostokątny, 80x90x4,5 cm', 'cement strukturalny'),
+  ('Atla', 'MA2338/CT/ST', '5902627729263', 'Brodzik standardowy', 'prostokątny, 80x120x4,5 cm', 'cement strukturalny'),
+  ('Atla', 'MA2345/CT/ST', '5902627729270', 'Brodzik standardowy', 'prostokątny, 90x100x4,5 cm', 'cement strukturalny'),
+  ('Atla', 'MA2347/CT/ST', '5902627729287', 'Brodzik standardowy', 'prostokątny, 90x120x4,5 cm', 'cement strukturalny'),
+  ('Najazd do brodzików', 'MAND2', '5902082878810', 'Najazd', '78x26x3,5 cm', 'biały, gładki'),
+  ('Najazd do brodzików', 'MAND1', '5902082878803', 'Najazd', '104x26x3,5 cm', 'biały, gładki'),
+  ('Najazd do brodzików', 'MAND2/C/ST', '5902082878834', 'Najazd', '78x26x3,5 cm', 'czarny strukturalny'),
+  ('Najazd do brodzików', 'MAND1/C/ST', '5902082878827', 'Najazd', '104x26x3,5 cm', 'czarny strukturalny'),
+]
+
+
+def fix_h(s, shape, a, b, h):
+    """04.12.2026 (audyt castorama.pl, decyzja użytkownika): wysokości wg castorama.pl.
+    Atla pięciokątny: wsad 5 cm → 4,5 cm (castorama.pl i rysunek Caspar New pięciokątne 2026.01: 45 mm).
+    Minera kwadratowy 100×100: wsad 3 cm → 3,5 cm (castorama.pl)."""
+    if s == 'Atla' and shape == 'pięciokątny': return '4.5'
+    if s == 'Minera' and shape == 'kwadratowy' and a == 100 and b == 100: return '3.5'
+    return h
 
 
 def parse(row, sheet):
@@ -129,10 +165,13 @@ def parse(row, sheet):
         else: a, b, h = (d[0], num(d[1]), num(d[2]) if len(d) > 2 else None)
     else:
         a, b = num(d[0]), num(d[1]); h = str(num(d[2])) if len(d) > 2 else None
+        h = fix_h(s, shape, a, b, h)
     c = COL[kol]
     # tytuł wg wzoru castorama.pl
     if s == 'Orion':
         t = 'Odpływ liniowy Schedpol Orion %d cm %s' % (a, c[0])
+    elif s == 'Najazd do brodzików':
+        t = 'Najazd do brodzików Schedpol %s x %s cm %s' % (b, a, c[0])
     elif s.startswith('Nośnik'):
         t = '%s Schedpol %s' % (nazwa.replace('Elemeny', 'Elementy'), ks.replace('x', ' x '))
     else:
@@ -148,6 +187,10 @@ def parse(row, sheet):
 def main():
     wb = openpyxl.load_workbook(WSAD, read_only=True, data_only=True)
     prods, seen = [], {}
+    # 04.12.2026: lista gam Castoramy z arkusza oferty regularnej (kolumny N–O „Kod EAN Główny” / „Kategoria”) — uzupełnia pustą gamę
+    GAMA = {}
+    for r in list(wb.worksheets[0].iter_rows(values_only=True))[2:]:
+        if len(r) > 14 and r[13] and clean(r[14]) in ('A', 'B', 'C'): GAMA[str(int(float(r[13])))] = clean(r[14])
     for ws, sheet in zip(wb.worksheets, ('reg', 'sch', 'zam')):
         rows = [list(r) for r in ws.iter_rows(values_only=True) if any(c is not None for c in r)]
         hdr = [str(h) for h in rows[1]]
@@ -157,7 +200,14 @@ def main():
             if p['ref'] in seen:
                 print('DUPLIKAT EAN', p['ref'], p['sup'], '— zostaje', seen[p['ref']]['sup']); continue
             seen[p['ref']] = p; prods.append(p)
-    order = ['Atla', 'Lena New', 'Minera', 'Minera Plus', 'Vina', 'Merida', 'Persena', 'Luma', 'Panel Luma', 'Orion', 'Nośnik do brodzika', 'Nośnik do wanien']
+    for nazwa, kod, ean, opis, ks, kol in EXTRA:
+        if ean in seen: print('EXTRA już we wsadzie:', ean); continue
+        p = parse({'nazwa': nazwa, 'numer katalogowy': kod, 'kod EAN': ean, 'opis': opis, 'kształt / rozmiar': ks, 'kolor / struktura': kol}, 'reg')
+        seen[ean] = p; prods.append(p)
+    for p in prods:
+        if not p['zam'] and not p['g'] and GAMA.get(p['ref']): p['g'] = GAMA[p['ref']]
+    order = ['Atla', 'Lena New', 'Minera', 'Minera Plus', 'Vina', 'Merida', 'Persena', 'Luma', 'Panel Luma', 'Najazd do brodzików', 'Orion',
+             'Nośnik do brodzika', 'Nośnik do wanien']
     series = []
     for fam in order:
         ps = [p for p in prods if p['fam'] == fam]
@@ -174,8 +224,10 @@ def main():
     prods.sort(key=lambda p: (order.index(p['fam']), p['zam'], p['c'], p['shape'], str(p['a']), str(p['b'])))
     t = io.open(os.path.join(A, 'data.js'), encoding='utf-8').read()
     i = t.index('window.SP = ') + len('window.SP = '); old, end = json.JSONDecoder().raw_decode(t[i:]); tail = t[i + end:]
-    surfaces = [s for s in old['surfaces'] if s['pl'] in ('biały gładki', 'biały kamień', 'kaszmirowy kamień', 'czarny kamień')]
-    sp = {'meta': {'generated': '2026-11-26', 'products': len(prods), 'series': len(series), 'siec': 'Castorama',
+    REN = {'biały kamień': 'biały strukturalny', 'kaszmirowy kamień': 'kaszmirowy strukturalny', 'czarny kamień': 'czarny strukturalny'}
+    surfaces = [dict(s, pl=REN.get(s['pl'], s['pl'])) for s in old['surfaces']
+                if REN.get(s['pl'], s['pl']) in ('biały gładki', 'biały strukturalny', 'kaszmirowy strukturalny', 'czarny strukturalny')]
+    sp = {'meta': {'generated': '2026-12-04', 'products': len(prods), 'series': len(series), 'siec': 'Castorama',
                    'sources': ['wsad excel do przegladu 2026.07-roboczy.xlsx (Castorama)', 'Cennik kod marżowy 03.04.2025 — tylko technologia']},
           'img': {k: v for k, v in old['img'].items() if os.path.exists(os.path.join(A, 'img', v['f']))}, 'series': series, 'products': prods, 'contacts': old['contacts'], 'surfaces': surfaces}
     head = '/* Wygenerowano (_narzedzia/30_castorama_dane.py) z materiałów Schedpol dla Castoramy — klucz produktu: EAN. Bez cen. */\n'

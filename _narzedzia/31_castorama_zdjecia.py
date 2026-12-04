@@ -86,6 +86,9 @@ L, LB = '1.LENA/Lena NEW BIAŁY GŁADKI', '1.LENA/Lena NEW BLACK STONE'
 MB, MW = '2.MINERA/01. Minera Black Stone', '2.MINERA/02. Minera White Stone'
 AB, AS, AW = '3.ATLA/Atla Black Stone', '3.ATLA/Atla Smooth White', '3.ATLA/Atla White Stone'
 AC = '3.ATLA/Atla Cashmere mat'                       # 26.11.2026 — materiały od użytkownika (bez podfolderu „nie używać”)
+AT = '3.ATLA/Atla Cement Stone'                       # 04.12.2026 — Atla cement strukturalny (audyt castorama.pl)
+NW = '2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE'
+NB = '1. PODJAZDY DO BRODZIKÓW - BLACK STONE/Easyaccess Black Stone'
 MED = {'sw': 'MEDIUM/1. BIAŁY GŁADKI', 'ws': 'MEDIUM/2. BIAŁY KAMIEŃ', 'bs': 'MEDIUM/3. CZARNY KAMIEŃ'}
 NOS_PR = 'NOŚNIK/nośnik do wanien prostokątnych/~^1\\.1 '
 TILE = 'Zabudowa płytkami — zdjęcie poglądowe'
@@ -171,6 +174,27 @@ SRC = {
                               'x': [('1. Aranżacja', r'obudowania płytkami\.jpg$', TILE), ('1. Aranżacja', r'obudowy płytkami\.jpg$', TILE)]},
     ('nosnik-w', '-', 'pol'): {'d': 'NOŚNIK/2. NOŚNIK DO WANIEN PÓŁOKRĄGŁYCH GAMA X', 'pack': [('1. Packshot', r'PNG\.png$'), ('1. Packshot', r'PNG #2\.png$')],
                                'rys': ('3. Rys techniczny', r'JPG\.jpg$')},
+    # 04.12.2026 (audyt castorama.pl): Atla cement strukturalny — zdjęcia z folderu „Atla Cement Stone” (bez infografik i przekrojów — EmpCo)
+    ('atla', 'ct', 'kw'): {'d': AT + '/01. Kwadrat', 'pack': [('02. Packshot', r'kwadrat PNG\.png$'), ('02. Packshot', r'kwadrat PNG #2\.png$')],
+                           'arr': [('01. Aranżacja', r'\.jpg$')], 'rys': ('03. Rysunek techniczny', r'JPG\.jpg$'),
+                           'tex': ('04. zdjęcia dodatkowe', r'tekstura')},
+    ('atla', 'ct', 'pr'): {'d': AT + '/02. Prostokąt', 'pack': [('02. Packshot', r'prostokąt PNG\.png$')],
+                           'arr': [('01. Aranżacja', r'\.jpg$')], 'rys': ('03. Rysunek techniczny', r'JPG\.jpg$'),
+                           'tex': ('04. zdjęcia dodatkowe', r'tekstura')},
+    ('atla', 'ct', 'pol'): {'d': AT + '/03. Półokrągły', 'pack': [('02. Packshot', r'PNG\.png$')],
+                            'arr': [('01. Aranżacja', r'\.jpg$')], 'rys': ('03. Rysunek techniczny', r'JPG\.jpg$'),
+                            'tex': ('04. zdjęcia dodatkowe', r'tekstura')},
+    # 04.12.2026: najazdy do brodzików MAND (biały gładki = Smooth White, czarny strukturalny = Black Stone); pliki z „NIE”/„nie używać” pominięte
+    ('najazd', 'sw', '104'): {'d': NW, 'pack': [('2. Packshot', r'104x26x3_Smooth_White.*PNG #3\.png$')],
+                              'arr': [('1. Aranżacja/długi bok/wyższa jakość', r'^aranżacja.*\.jpg$')],
+                              'rys': ('3. rys. tech', r'JPG\.jpg$')},
+    ('najazd', 'sw', '78'): {'d': NW, 'pack': [('2. Packshot', r'76x26x3_Smooth_White.*PNG #3\.png$')],
+                             'arr': [('1. Aranżacja/Bok krótki/wyższa jakość', r'^aranżacja.*\.jpg$')],
+                             'rys': ('3. rys. tech', r'JPG\.jpg$')},
+    ('najazd', 'bs', '104'): {'d': NB, 'pack': [('2. Packshot', r'JPG\.jpg$')],
+                              'arr': [('1. Aranżacja/Długi bok', r'^Aranżacja.*\.jpg$')], 'rys': ('3. rys. tech', r'JPG\.jpg$')},
+    ('najazd', 'bs', '78'): {'d': NB, 'pack': [('2. Packshot', r'JPG\.jpg$')],
+                             'arr': [('1. Aranżacja/Krótki bok', r'^Aranżacja.*\.jpg$')], 'rys': ('3. rys. tech', r'JPG\.jpg$')},
 }
 for sh, sd in (('pr', '01. Prostokąt'), ('kw', '02. Kwadrat'), ('pol', '03. Półokrągły'), ('5k', '04. Pieciokąt')):   # Lena New czarny kamień
     SRC[('lena', 'bs', sh)] = {'d': LB + '/' + sd, 'pack': [('02. Packshot', r'png\.png$')], 'arr': [('', r'aranżacja.*\.jpg$')],
@@ -226,11 +250,13 @@ RYS_SIZE = {
 
 FAM = {'Atla': 'atla', 'Lena New': 'lena', 'Minera': 'minera', 'Minera Plus': 'minera-plus', 'Vina': 'vina', 'Merida': 'merida',
        'Persena': 'persena', 'Luma': 'luma', 'Panel Luma': 'panel-luma', 'Orion': 'orion',
-       'Nośnik do brodzika': 'nosnik-br', 'Nośnik do wanien': 'nosnik-w'}
-COL = {'biały gładki': 'sw', 'biały kamień': 'ws', 'czarny kamień': 'bs', 'kaszmirowy mat': 'cm', 'kaszmirowy kamień': 'cs',
-       'cementowy kamień': 'ct', 'srebrny': 'srebrny', 'czarny': 'black', 'do zabudowy płytkami': '-'}
+       'Nośnik do brodzika': 'nosnik-br', 'Nośnik do wanien': 'nosnik-w', 'Najazd do brodzików': 'najazd'}
+# 04.12.2026: nazwy kolorów jak na castorama.pl („strukturalny” zamiast „kamień”)
+COL = {'biały gładki': 'sw', 'biały strukturalny': 'ws', 'czarny strukturalny': 'bs', 'kaszmirowy mat': 'cm', 'kaszmirowy strukturalny': 'cs',
+       'cement strukturalny': 'ct', 'srebrny': 'srebrny', 'czarny': 'black', 'do zabudowy płytkami': '-'}
 SHP = {'kwadratowy': 'kw', 'prostokątny': 'pr', 'półokrągły': 'pol', 'pięciokątny': '5k', '': ''}
-COL_PL = {'sw': 'biały gładki', 'ws': 'biały kamień', 'bs': 'czarny kamień', 'cm': 'kaszmirowy mat', 'cs': 'kaszmirowy kamień', 'ct': 'cementowy kamień'}
+COL_PL = {'sw': 'biały gładki', 'ws': 'biały strukturalny', 'bs': 'czarny strukturalny', 'cm': 'kaszmirowy mat', 'cs': 'kaszmirowy strukturalny',
+          'ct': 'cement strukturalny'}
 SHP_PL = {'kw': 'kwadratowy', 'pr': 'prostokątny', 'pol': 'półokrągły', '5k': 'pięciokątny'}
 
 
@@ -242,13 +268,15 @@ def product_key(p):
         sh = 'pr70'
     if fam == 'panel-luma':
         sh = 'pol%d' % p['a']
+    if fam == 'najazd':
+        sh = str(p['a'])
     if fam == 'nosnik-w':
         sh = {'1.001': 'pr', '1.083': 'pol', '1.002': 'pr'}[p['sup']]
         if p['sup'] == '1.002':
             note.append('elementy przedłużające bez własnego zdjęcia — packshot nośnika prostokątnego (z przedłużką)')
     k = (fam, col, sh)
     if SRC.get(k, {}).get('tone') in ('cs', 'ct'):        # tylko gdy kolor powstaje cyfrowo (brak zdjęć tego koloru)
-        note.append('Kolor odwzorowany cyfrowo na podstawie zdjęcia wersji biały kamień')
+        note.append('Kolor odwzorowany cyfrowo na podstawie zdjęcia wersji biały strukturalny')
     if k not in SRC:                                    # inny kolor, ten sam kształt
         for c2 in ('ws', 'sw', 'bs'):
             if (fam, c2, sh) in SRC:
@@ -497,7 +525,7 @@ def main():
     PACK = {'Atla': 'ca-atla-sw-pr-p', 'Lena New': 'ca-lena-sw-pr-p', 'Minera': 'ca-minera-ws-pr-p', 'Minera Plus': 'ca-minera-plus-sw-kw-p',
             'Vina': 'ca-vina-sw-pr-p', 'Merida': 'ca-merida-sw-kw-p', 'Persena': 'ca-persena-sw-pr-p', 'Luma': 'ca-luma-sw-kw-p',
             'Panel Luma': 'ca-panel-luma-sw-pol90-p', 'Orion': 'ca-orion-srebrny-p', 'Nośnik do brodzika': 'ca-nosnik-br-kw-p',
-            'Nośnik do wanien': 'ca-nosnik-w-pr-p'}
+            'Nośnik do wanien': 'ca-nosnik-w-pr-p', 'Najazd do brodzików': 'ca-najazd-sw-104-p'}
     for s in SP['series']:
         fam = s['fam']; code = FAM[fam]
         mine = [p for p in prods if p['fam'] == fam]

@@ -24,7 +24,7 @@
   const CAD_URL = 'https://www.cadprojekt.com.pl/category/baza-modele3d/';
   const CAD_DOC = 'https://cadprojekt.com.pl/instrukcje-cad-decor-pro/';
   const VERIFIED = '11.2026';
-  const HINTS = ['5902232650921', 'Lena 90×90', 'Minera 80×120', 'czarny kamień', 'odpływ 80'];
+  const HINTS = ['5902232650921', 'Lena 90×90', 'Minera 80×120', 'czarny strukturalny', 'odpływ 80'];
   const FT = [
     { k: 'packshot', l: 'Packshoty' }, { k: 'aranżacja', l: 'Aranżacje' }, { k: 'rysunek', l: 'Rysunki' },
     { k: 'infografika', l: 'Infografiki' }, { k: 'opis', l: 'Opisy' }, { k: 'instrukcja', l: 'Instrukcje' },
@@ -115,6 +115,7 @@
     if (p.fam === 'Panele do brodzików') return 'Panel do brodzika ' + p.s.replace(/^Panel\s+/, '');
     if (p.fam === 'Obudowa uniwersalna') return 'Obudowa podpłytkowa do wanien ' + (p.shape === 'półokrągły' ? 'półokrągłych' : 'prostokątnych');
     if (TITLE[p.fam]) return TITLE[p.fam];
+    if (p.fam === 'Najazd do brodzików') return 'Najazd do brodzików ' + p.brand;   // 04.12.2026: bez powtórzenia nazwy (tytuł jak na castorama.pl)
     return typeShort(p) + ' ' + p.brand + ' ' + p.s;
   }
   function kickerHTML(p) {
@@ -135,7 +136,7 @@
     return p.brand + '_' + ser + (dim ? '_' + dim : '') + ver;
   }
   /* karta produktu PDF: prawdziwe pliki z _narzedzia/7_karty_pdf.py (szablon ../karta/index.html) */
-  const KARTY_V = '20261127cb';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
+  const KARTY_V = '20261204b';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
   /* 26.11: prefiks ścieżek — '../' dla stron w podfolderach (v2/, en/, ro/, a-biblioteka/), '' dla wersji PL w katalogu głównym (window.SP_UP) */
   const UP = window.SP_UP != null ? window.SP_UP : '../';
   function kartaPdf(p) { return UP + 'assets/karty/Karta-produktu_' + p.ref + '.pdf?v=' + KARTY_V; }
@@ -162,9 +163,9 @@
      + subtelna faktura barwy; mat/połysk. Zmienia się tylko materiał „akryl” — maskownice i pokrywy odpływu („metal”) zostają stalowe. */
   function finishFor(p) {
     const c = (p && p.c || '').toLowerCase();
-    const stone = /kamie/.test(c);
+    const stone = /struktur/.test(c);
     /* jasne barwy kamienne w oświetleniu podglądu wypadają zbyt blado — korekta pod packshot (kaszmir) */
-    const HX3D = { 'kaszmirowy kamień': '#D3C3A8', 'cementowy kamień': '#A9ACA7' };
+    const HX3D = { 'kaszmirowy strukturalny': '#D3C3A8', 'cement strukturalny': '#A9ACA7' };
     return { hx: HX3D[c] || (p && p.hx ? p.hx : '#F4F4F2'), stone: stone, rough: stone ? 0.86 : (/mat/.test(c) ? 0.7 : 0.22) };
   }
   let stoneTex = null;
@@ -801,7 +802,7 @@
     'brodzik': { img: 'ca-atla-sw-pol-a1', pos: '50% 70%' },
     'odpływ liniowy': { img: 'ca-orion-black-a1', pos: '50% 85%' },
     'nośnik': { img: 'ca-nosnik-w-pr-a1', pos: '50% 60%' },
-    'akcesoria': { noCols: 1, col: [['ca-panel-luma-sw-pol80-p', 'panel Luma 80'], ['ca-panel-luma-sw-pol90-p', 'panel Luma 90']] }
+    'akcesoria': { noCols: 1, col: [['ca-najazd-sw-104-p', 'najazd 104'], ['ca-panel-luma-sw-pol90-p', 'panel Luma 90']] }
   };
   const SHAPE_SVG = [
     [/kwadr/, 'kwadratowy', '<rect x="3" y="3" width="14" height="14"/>'],
@@ -1159,7 +1160,7 @@
         <div>
           <span class="eyebrow">Katalog · oferta w Castoramie</span>
           <h1 class="page-title" style="margin-top:18px">Katalog produktów</h1>
-          <p class="page-sub">${SP.products.length} produktów w ${SP.series.length} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama 2026.07${SP.hideZam ? '.' : '; pozycje na kodach marżowych — na zamówienie.'}</p>
+          <p class="page-sub">${SP.products.length} ${((n) => n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'produkty' : 'produktów')(SP.products.length)} w ${SP.series.length} seriach. Każda pozycja ma kod EAN, kod Schedpol, wymiary i komplet plików do projektu. Gama wg przeglądu oferty Castorama 2026.07${SP.hideZam ? '.' : '; pozycje na kodach marżowych — na zamówienie.'}</p>
         </div>
         <label class="cat-search">${ic('search', 18)}<span class="sr">Filtruj katalog</span>
           <input id="catQ" type="search" placeholder="Filtruj: EAN, kod Schedpol, seria, wymiar, kolor…" value="${esc(C.q)}" autocomplete="off" spellcheck="false"><kbd>/</kbd>
@@ -1226,7 +1227,7 @@
     if (/kaszmir/.test(c)) return 'c';
     if (/szar|cement/.test(c)) return 'g';
     if (/biały gładki/.test(c)) return 'sw';
-    if (/biały kamień/.test(c)) return 'ws';
+    if (/biały strukturalny/.test(c)) return 'ws';
     if (/bia/.test(c)) return 'w';
     return 'x';
   }
@@ -1359,7 +1360,7 @@
     const files = allFiles.filter(function (f) { return !f.doc; });
     const docFiles = allFiles.filter(function (f) { return f.doc; });
     PD = { p: p, files: files, docs: docFiles, all: allFiles, gal: gal };
-    const stone = p.cat === 'brodzik' && /kamień/.test(p.c || '') && (p.fam === 'Minera' || p.fam === 'Vina' || (p.fam === 'Atla' && p.c === 'kaszmirowy kamień'));   // antypoślizg wg cennika Castoramy 03.04.2025
+    const stone = p.cat === 'brodzik' && /strukturalny/.test(p.c || '') && (p.fam === 'Minera' || p.fam === 'Vina' || (p.fam === 'Atla' && p.c === 'kaszmirowy strukturalny'));   // antypoślizg wg cennika Castoramy 03.04.2025
     const tech = p.tn ? p.tn + (p.tn === 'Stabilsafe' ? '®' : '') + (p.tech ? ' · ' + p.tech : '') : (p.tech || '');
     const attrs = [
       ['Marka', esc(p.brand)],

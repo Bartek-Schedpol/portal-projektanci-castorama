@@ -1385,6 +1385,286 @@
   ],
   "tb": true
  },
+ "ca-atla-ct-kw-p": {
+  "file": "ca-atla-ct-kw-p.webp",
+  "w": 760,
+  "h": 591,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cement Stone\\01. Kwadrat\\02. Packshot\\Packshot Atla CeS 2500x2500px 300dpi kwadrat PNG.png",
+  "base": "ca",
+  "orig": [
+   2439,
+   2348
+  ],
+  "tb": true
+ },
+ "ca-atla-ct-kw-p2": {
+  "file": "ca-atla-ct-kw-p2.webp",
+  "w": 760,
+  "h": 760,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cement Stone\\01. Kwadrat\\02. Packshot\\Packshot Atla CeS 2500x2500px 300dpi kwadrat PNG #2.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-ct-kw-a1": {
+  "file": "ca-atla-ct-kw-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cement Stone\\01. Kwadrat\\01. Aranżacja\\Aranżacja Atla CeS 2500x2500px 300dpi kwadrat #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ct-kw-tex": {
+  "file": "ca-atla-ct-kw-tex.jpg",
+  "w": 720,
+  "h": 720,
+  "kind": "tex",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cement Stone\\01. Kwadrat\\04. zdjęcia dodatkowe\\tekstura cementowy strukturalny RAL7038.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-atla-ct-pr-p": {
+  "file": "ca-atla-ct-pr-p.webp",
+  "w": 760,
+  "h": 486,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cement Stone\\02. Prostokąt\\02. Packshot\\Packshot Atla CeS 2500x2500px 300dpi prostokąt PNG.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-atla-ct-pr-a1": {
+  "file": "ca-atla-ct-pr-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cement Stone\\02. Prostokąt\\01. Aranżacja\\Aranżacja Atla CeS 2500x2500px 300dpi prosotkąt.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-atla-ct-pol-p": {
+  "file": "ca-atla-ct-pol-p.webp",
+  "w": 760,
+  "h": 498,
+  "kind": "pack",
+  "alpha": true,
+  "src": "3.ATLA\\Atla Cement Stone\\03. Półokrągły\\02. Packshot\\Packshot Atla CeS 2500x2500px 300dpi półokrągły PNG.png",
+  "base": "ca",
+  "orig": [
+   2451,
+   2383
+  ],
+  "tb": true
+ },
+ "ca-atla-ct-pol-a1": {
+  "file": "ca-atla-ct-pol-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "3.ATLA\\Atla Cement Stone\\03. Półokrągły\\01. Aranżacja\\atla cement stone połokrągły.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-sw-104-p": {
+  "file": "ca-najazd-sw-104-p.webp",
+  "w": 760,
+  "h": 443,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\2. Packshot\\Packshot_Najazd_do_brodzików_104x26x3_Smooth_White_2500x2500px_300dpi_PNG #3.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-najazd-sw-104-a1": {
+  "file": "ca-najazd-sw-104-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\1. Aranżacja\\długi bok\\wyższa jakość\\aranżacja1_Najazd_do_brodzików_76x26x3_Smooth_White_2500x2500px_300dpi_PNG _3.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-najazd-sw-104-a2": {
+  "file": "ca-najazd-sw-104-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\1. Aranżacja\\długi bok\\wyższa jakość\\aranżacja_Najazd_do_brodzików_76x26x3_Smooth_White_2500x2500px_300dpi_PNG _3.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-najazd-sw-78-p": {
+  "file": "ca-najazd-sw-78-p.webp",
+  "w": 760,
+  "h": 518,
+  "kind": "pack",
+  "alpha": true,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\2. Packshot\\Packshot_Najazd_do_brodzików_76x26x3_Smooth_White_2500x2500px_300dpi_PNG #3.png",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": true
+ },
+ "ca-najazd-sw-78-a1": {
+  "file": "ca-najazd-sw-78-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\1. Aranżacja\\Bok krótki\\wyższa jakość\\Aranżacja1_Najazd_do_brodzików_76x26x3_Smooth_White_2500x2500px_300dpi_PNG _3.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-najazd-sw-78-a2": {
+  "file": "ca-najazd-sw-78-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\1. Aranżacja\\Bok krótki\\wyższa jakość\\aranżacja_Najazd_do_brodzików_76x26x3_Smooth_White_2500x2500px_300dpi_PNG _3.jpg",
+  "base": "ca",
+  "orig": [
+   3000,
+   3000
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-104-p": {
+  "file": "ca-najazd-bs-104-p.webp",
+  "w": 760,
+  "h": 468,
+  "kind": "pack",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\2. Packshot\\Packshot_Projazdy_do_brodzików_Easy_access_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-104-a1": {
+  "file": "ca-najazd-bs-104-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\1. Aranżacja\\Długi bok\\Aranżacja_Podjazd_Easy_access_Black_Stonw_2500x2500px_300dpi_Długi_Bok_JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-104-a2": {
+  "file": "ca-najazd-bs-104-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\1. Aranżacja\\Długi bok\\Aranżacja_Podjazd_Easy_access_Black_Stonw_2500x2500px_300dpi_Długi_Bok_jpg #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-78-a1": {
+  "file": "ca-najazd-bs-78-a1.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\1. Aranżacja\\Krótki bok\\Aranżacja_Podjazdy_do_brodzików_Easy_access_Black_Stone_2500x2500px_300dpi_krótki_bok_JPG #2.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-78-a2": {
+  "file": "ca-najazd-bs-78-a2.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\1. Aranżacja\\Krótki bok\\Aranżacja_Podjazdy_do_brodzików_Easy_access_Black_Stone_2500x2500px_300dpi_krótki_bok_JPG #3.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
+ "ca-najazd-bs-78-a3": {
+  "file": "ca-najazd-bs-78-a3.webp",
+  "w": 1600,
+  "h": 1600,
+  "kind": "scene",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\1. Aranżacja\\Krótki bok\\Aranżacja_Podjazdy_do_brodzików_Easy_access_Black_Stone_2500x2500px_300dpi_krótki_bok_JPG.jpg",
+  "base": "ca",
+  "orig": [
+   2500,
+   2500
+  ],
+  "tb": false
+ },
  "ca-lena-bs-pr-p": {
   "file": "ca-lena-bs-pr-p.webp",
   "w": 760,
@@ -2466,6 +2746,26 @@
   "kind": "draw",
   "alpha": false,
   "src": "ZEFIR\\2. półokrągły\\3. rysunek techniczny\\Rysunek_techniczny_Zefir_2500x2500px_300dpi_półokragły_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-najazd-sw.jpg": {
+  "file": "rys/ca-najazd-sw.jpg",
+  "w": 1700,
+  "h": 1270,
+  "kind": "draw",
+  "alpha": false,
+  "src": "2. PODJAZDY DO BRODZIKÓW - SMOOTH WHITE\\3. rys. tech\\Rysunek_techniczny_najazd_podjazd_do_brodzików_2500x2500px_300dpi_JPG.jpg",
+  "base": "ca",
+  "tb": false
+ },
+ "rys:ca-najazd-bs.jpg": {
+  "file": "rys/ca-najazd-bs.jpg",
+  "w": 1700,
+  "h": 1504,
+  "kind": "draw",
+  "alpha": false,
+  "src": "1. PODJAZDY DO BRODZIKÓW - BLACK STONE\\Easyaccess Black Stone\\3. rys. tech\\Rysunek_techniczny_Podazdy_do_brodzików_Easy_access_2500x2500px_300dpi_JPG.jpg",
   "base": "ca",
   "tb": false
  },

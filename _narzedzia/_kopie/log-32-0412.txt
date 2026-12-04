@@ -1,0 +1,38 @@
+Blender: 31 brył…
+
+POKRYCIE (indeksy z modelem / wszystkie, w tym skalowane):
+  Atla                  67 /  67   skalowane: 8
+  Lena New              28 /  28   skalowane: 16
+  Minera                52 /  52   skalowane: 26
+  Minera Plus            3 /   3   skalowane: 1
+  Vina                  21 /  21   skalowane: 0
+  Merida                 5 /   5   skalowane: 0
+  Persena                6 /   6   skalowane: 0
+  Luma                   4 /   4   skalowane: 0
+  Panel Luma             2 /   2   skalowane: 0
+  Najazd do brodzików    0 /   4   skalowane: 0
+  Orion                  6 /   6   skalowane: 0
+  Nośnik do brodzika     0 /   3   skalowane: 0
+  Nośnik do wanien       0 /   3   skalowane: 0
+  RAZEM 194 / 204 indeksów, unikalnych brył 31 (+ Orion), poprawionych: 24, błędów Blendera: 0
+
+BEZ MODELU (10):
+    4  Najazd do brodzików — brak mapy serii
+    6  Nośnik do brodzika, Nośnik do wanien — portal LM nie ma modeli nośników — nic do reużycia
+
+SKALOWANE:
+  Schedpol_Atla_80x80x4,5-5k-oN <- 2021 · CASPAR NEW · 5k 5h · skalowana z 90×90 do 80×80 cm (4 EAN)
+  Schedpol_Atla_100x70x4,5-oN <- 2021 · CASPAR NEW · 75x100x4,5 · skalowana z 100×75 do 100×70 cm (1 EAN)
+  Schedpol_Atla_120x70x4,5-oN <- 2021 · CASPAR NEW · 75x120x4,5 · skalowana z 120×75 do 120×70 cm (1 EAN)
+  Schedpol_Atla_140x70x4,5-oN <- 2021 · CASPAR NEW · 75x140x4,5 · skalowana z 140×75 do 140×70 cm (1 EAN)
+  Schedpol_Atla_90x70x4,5-oN <- 2021 · CASPAR NEW · 75x90x4,5 · skalowana z 90×75 do 90×70 cm (1 EAN)
+  Schedpol_Minera_100x100x3,5-oN <- 2021 · ETRUSCO · 90x90x3 · skalowana z 90×90 do 100×100 cm (3 EAN)
+  Schedpol_Minera_100x80x3-oN <- 2021 · ETRUSCO · 90x90x3 · skalowana z 90×90 do 100×80 cm (5 EAN)
+  Schedpol_Minera_140x80x3-oN <- 2021 · ETRUSCO · 80x120x3 · skalowana z 120×80 do 140×80 cm (3 EAN)
+  Schedpol_Minera_100x90x3-oN <- 2021 · ETRUSCO · 90x90x3 · skalowana z 90×90 do 100×90 cm (4 EAN)
+  Schedpol_Minera_140x90x3-oN <- 2021 · ETRUSCO · 90x120x3 · skalowana z 120×90 do 140×90 cm (3 EAN)
+  Schedpol_Minera_100x100x3,5-R55-oN <- 2021 · ETRUSCO · 90x90 R55 · skalowana z 90×90 do 100×100 cm (3 EAN)
+  Schedpol_Minera_90x80x3-oN <- 2021 · ETRUSCO · 80x80x3 · skalowana z 80×80 do 90×80 cm (3 EAN)
+  Schedpol_Minera_110x80x3-oN <- 2021 · ETRUSCO · 80x120x3 · skalowana z 120×80 do 110×80 cm (2 EAN)
+
+assets/cad: 215 plików, 29.6 MB

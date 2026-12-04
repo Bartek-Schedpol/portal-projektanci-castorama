@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const SP = window.SP;
-  const DATA_DATE = '11.2026';
+  const DATA_DATE = '12.2026';
   const TITLE = {
     'Nośnik': 'Nośnik uniwersalny do wanien',
     'Obudowa uniwersalna': 'Obudowa uniwersalna do wanien',
@@ -59,6 +59,7 @@
     if (p.fam === 'Panele do brodzików') return 'Panel do brodzika ' + p.s.replace(/^Panel\s+/, '');
     if (p.fam === 'Obudowa uniwersalna') return 'Obudowa podpłytkowa do wanien ' + (p.shape === 'półokrągły' ? 'półokrągłych' : 'prostokątnych');
     if (TITLE[p.fam]) return TITLE[p.fam];
+    if (p.fam === 'Najazd do brodzików') return 'Najazd do brodzików ' + p.brand;   // 04.12.2026: bez powtórzenia nazwy (tytuł jak na castorama.pl)
     return typeShort(p) + ' ' + p.brand + ' ' + p.s;
   }
   /* portal Castorama (26.11.2026): klucze zdjęć ca-<seria>-<kolor>-<kształt>-…: kolor sw/ws/bs/cm/cs, kształt kw/pr/pol/5k */
@@ -84,7 +85,7 @@
     if (/kaszmir/.test(c)) return 'c';
     if (/szar|cement/.test(c)) return 'g';
     if (/biały gładki/.test(c)) return 'sw';
-    if (/biały kamień/.test(c)) return 'ws';
+    if (/biały strukturalny/.test(c)) return 'ws';
     if (/bia/.test(c)) return 'w';
     return 'x';
   }
@@ -127,7 +128,7 @@
   const BOK_AREA = ['Polska zachodnia', 'Polska wschodnia i północna', 'Polska południowa'];
   function render(p) {
     const s = serieOf(p);
-    const stone = p.cat === 'brodzik' && /kamień/.test(p.c || '') && (p.fam === 'Minera' || p.fam === 'Vina' || (p.fam === 'Atla' && p.c === 'kaszmirowy kamień'));   // antypoślizg wg cennika Castoramy 03.04.2025
+    const stone = p.cat === 'brodzik' && /strukturalny/.test(p.c || '') && (p.fam === 'Minera' || p.fam === 'Vina' || (p.fam === 'Atla' && p.c === 'kaszmirowy strukturalny'));   // antypoślizg wg cennika Castoramy 03.04.2025
     const tech = p.tn ? p.tn + (p.tn === 'Stabilsafe' ? '®' : '') + (p.tech ? ' · ' + p.tech : '') : (p.tech || '');
     const params = [
       ['Marka', esc(p.brand)],
