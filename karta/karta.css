@@ -156,3 +156,9 @@ img.is-mult { mix-blend-mode: multiply; }
 /* 26.11.2026: podpis packshotu zastępczego / kolor odwzorowany cyfrowo */
 .pack { position: relative; }
 .pk-note { position: absolute; left: 3mm; bottom: 2mm; font-size: 6.4pt; color: #6b6b6b; }
+
+/* 04.12.2026: karta z dodatkowymi wierszami (głębokość, antypoślizg, kod marżowy) — dociśnięcie, żeby została 1 × A4 */
+.is-tight .params div { padding: .7mm 0; }
+.is-tight .draw { height: 60mm; }
+.is-tight .ttl { margin-top: 4mm; }
+

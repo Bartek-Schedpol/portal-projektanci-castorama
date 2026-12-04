@@ -638,6 +638,8 @@ Najazd z łagodnym profilem do niskich brodzików — ułatwia wjazd wózkiem do
 Tworzywo ABS i kompozyt akrylowy. | ABS plastic and acrylic composite. | -
 Długość {n} lub {n} cm, szerokość {n} cm, wysokość {n} cm. | Length {n} or {n} cm, width {n} cm, height {n} cm. | -
 Kolory: biały gładki i czarny strukturalny. | Colours: smooth white and black textured. | -
+Głębokość | Depth | -
+{n}% spadu | {n}% slope | -
 Produkty z oferty w Castoramie, które można dobrać do tej serii w projekcie. | Products from the Castorama range that can be combined with this series in a project. | -
 """
 

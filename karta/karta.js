@@ -136,6 +136,7 @@
       p.shape ? ['Kształt', esc(cap(p.shape))] : null,
       SP.dims(p) ? ['Wymiar', '<span class="num">' + esc(variant(p)) + '</span>'] : null,
       p.ver ? ['Wersja', esc(p.ver.charAt(0).toUpperCase() + p.ver.slice(1)) + (/LED/.test(p.ver) ? ' — wnęka przy posadzce na stopy i taśmę LED' : ' — panele do samej posadzki')] : null,
+      p.gl ? ['Głębokość', '<span class="num">' + esc(p.gl) + '</span>'] : null,   // 04.12.2026 (assets/glebokosc.js)
       p.c ? ['Kolor', dot(p.hx) + esc(cap(p.c)) + (p.ce || p.ral ? ' <small>' + esc([p.ce, p.ral].filter(Boolean).join(' · ')) + '</small>' : '')] : null,
       tech ? ['Technologia', esc(tech)] : null,
       stone ? ['Antypoślizgowość', 'klasa A <small>DIN EN 16165:2023, zał. A</small>'] : null,
@@ -220,6 +221,17 @@
         <p>Karta ma charakter informacyjny i nie stanowi oferty w rozumieniu Kodeksu cywilnego. Cena i dostępność: w Castoramie.
           Zdjęcia aranżacyjne są wizualizacjami poglądowymi; kolor na wydruku może odbiegać od rzeczywistego.</p>
       </footer>`;
+    fit();
+  }
+
+  /* 04.12.2026: po dodaniu wiersza „Głębokość” część kart (kody marżowe, antypoślizg) wychodziła poza A4 —
+     jeśli treść jest wyższa niż arkusz, ciaśniejsze wiersze parametrów i niższy rysunek (klasa .is-tight); treść bez zmian */
+  function fit() {
+    const sh = document.getElementById('sheet');
+    sh.classList.remove('is-tight');
+    const over = () => sh.scrollHeight > sh.clientHeight + 1;
+    if (over()) sh.classList.add('is-tight');
+    document.querySelectorAll('#sheet img').forEach(function (im) { if (!im.complete) im.addEventListener('load', function () { if (over()) sh.classList.add('is-tight'); }, { once: true }); });
   }
 
   function bar(p) {

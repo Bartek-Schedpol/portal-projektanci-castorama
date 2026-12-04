@@ -18,7 +18,7 @@ SRC = os.path.dirname(HERE)
 DST = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(SRC), "github-portal-castorama")
 
 DIRS = ["v2", "en", "a-biblioteka", "karta", "assets/fonts", "assets/img", "assets/znaki", "assets/karty", "assets/dokumenty", "assets/akademia", "assets/cad", "_narzedzia"]
-FILES = ["assets/data.js", "assets/bokmapa.js", "assets/filmy.js", "assets/modele3d.js", "assets/packshoty.js", "assets/rysunki.js", "assets/dokumenty.js", "assets/icons.js", "assets/proto.js", "assets/staty.js", "assets/rozmiary.js", "assets/i18n.js", "assets/i18n-en.js",
+FILES = ["assets/data.js", "assets/glebokosc.js", "assets/bokmapa.js", "assets/filmy.js", "assets/modele3d.js", "assets/packshoty.js", "assets/rysunki.js", "assets/dokumenty.js", "assets/icons.js", "assets/proto.js", "assets/staty.js", "assets/rozmiary.js", "assets/i18n.js", "assets/i18n-en.js",
          "assets/logo.svg", "assets/logo-white.svg", "assets/img-manifest.json"]
 SKIP = ("__pycache__", ".tmp", "Thumbs.db", "_audyt_odplyw", "_kontrola_3d")   # arkusze audytu tylko lokalnie
 

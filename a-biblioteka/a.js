@@ -136,7 +136,7 @@
     return p.brand + '_' + ser + (dim ? '_' + dim : '') + ver;
   }
   /* karta produktu PDF: prawdziwe pliki z _narzedzia/7_karty_pdf.py (szablon ../karta/index.html) */
-  const KARTY_V = '20261204b';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
+  const KARTY_V = '20261204d';   // wersja kart PDF — po każdym przegenerowaniu zmień, żeby przeglądarki nie podawały starych plików z pamięci podręcznej
   /* 26.11: prefiks ścieżek — '../' dla stron w podfolderach (v2/, en/, ro/, a-biblioteka/), '' dla wersji PL w katalogu głównym (window.SP_UP) */
   const UP = window.SP_UP != null ? window.SP_UP : '../';
   function kartaPdf(p) { return UP + 'assets/karty/Karta-produktu_' + p.ref + '.pdf?v=' + KARTY_V; }
@@ -1368,6 +1368,7 @@
       p.shape ? ['Kształt', esc(cap(p.shape))] : null,
       SP.dims(p) ? ['Wymiar', '<span class="mono">' + esc(dimsTxt(p)) + '</span>' + (p.fam === 'Obudowa uniwersalna' ? ' <small>' + (p.shape === 'półokrągły' ? 'rozwinięcie panelu × wysokość' : 'front + bok × wysokość') + '</small>' : '')] : null,
       p.ver ? ['Wersja', esc(cap(p.ver)) + ' <small>' + (/LED/.test(p.ver) ? 'wnęka przy posadzce — miejsce na stopy i taśmę LED' : 'panele do samej posadzki, bez wnęki') + '</small>'] : null,
+      p.gl ? ['Głębokość', '<span class="mono">' + esc(p.gl) + '</span>'] : null,   // 04.12.2026: z rysunku technicznego (assets/glebokosc.js)
       p.c ? ['Kolor', dot(p.hx, 'lg') + esc(cap(p.c)) + (p.ce || p.ral ? ' <small>' + esc([p.ce, p.ral].filter(Boolean).join(' · ')) + '</small>' : '')] : null,
       tech ? ['Technologia', esc(tech)] : null,
       ['Dostępność', p.g ? 'Gama <span class="mono">' + esc(p.g) + '</span>' : '<small>' + esc(availTxt(p)) + '</small>'],
