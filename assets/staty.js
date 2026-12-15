@@ -7,15 +7,15 @@
      odsłony mają przedrostek /castorama/… (np. /castorama/v2/katalog), zdarzenia — właściwość portal: 'castorama'. */
   var WEBSITE_ID = 'df4ffe92-0510-43c8-8db9-a02e0fff826a';
   var PORTAL = 'castorama';
-  var HOST = 'bartek-schedpol.github.io';                // zliczamy tylko stronę publiczną (nie podgląd lokalny)
-  if (!WEBSITE_ID || location.hostname !== HOST) return;
+  var HOSTY = ['bartek-schedpol.github.io', 'projektanci.schedpol.pl'];   // zliczamy tylko stronę publiczną (nie podgląd lokalny); 15.12: + domena firmowa
+  if (!WEBSITE_ID || HOSTY.indexOf(location.hostname) === -1) return;
 
   var s = document.createElement('script');
   s.defer = true;
   s.src = 'https://cloud.umami.is/script.js';
   s.setAttribute('data-website-id', WEBSITE_ID);
   s.setAttribute('data-auto-track', 'false');            // odsłony wysyłamy sami — portal ma podstrony na „#/”
-  s.setAttribute('data-domains', HOST);
+  s.setAttribute('data-domains', HOSTY.join(','));
   document.head.appendChild(s);
 
   var queue = [];
@@ -24,11 +24,11 @@
 
   /* czytelny adres odsłony: /v2/start, /v2/katalog, /v2/produkt/89189407, /v1/akademia … */
   function pageUrl() {
-    var lm = location.pathname.match(/\/(v2|en|ro)\//), ver = lm ? lm[1] : (/v1\.html/.test(location.pathname) ? 'v1' : 'v2');   // 26.11: PL w katalogu głównym liczona jako v2   // 25.11: także /en/ i /ro/
+    var lm = location.pathname.match(/\/(v2|en|ro)\//), ver = lm ? lm[1] : (/v1\.html/.test(location.pathname) ? 'v1' : 'v2'); ver = ver === 'v2' ? '' : '/' + ver;   // 15.12: PL bez „/v2” w statystykach   // 26.11: PL w katalogu głównym liczona jako v2   // 25.11: także /en/ i /ro/
     var h = location.hash || '', m = h.match(/^#\/([a-z]+)/), scr = m ? m[1] : 'start';
     if (/podstrony\.html/.test(location.pathname) && !m) scr = 'katalog';
     var ref = (h.match(/ref=(\d+)/) || [])[1];
-    return '/' + PORTAL + '/' + ver + '/' + scr + (scr === 'produkt' && ref ? '/' + ref : '');
+    return '/' + PORTAL + ver + '/' + scr + (scr === 'produkt' && ref ? '/' + ref : '');
   }
   var last = '';
   function pageview() {

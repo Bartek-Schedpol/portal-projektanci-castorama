@@ -238,7 +238,7 @@
     const b = document.getElementById('bar');
     if (/[?&]druk=1/.test(location.search)) { b.remove(); return; }
     /* 26.11: „Wróć do produktu” — karta otwiera się w tym samym oknie (także na tablecie, w trybie pełnoekranowym) */
-    const back = (/github\.io$/.test(location.hostname) ? '../podstrony.html' : '../v2/podstrony.html') + '#/produkt?ref=' + encodeURIComponent(p.ref);
+    const back = (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) ? '../v2/podstrony.html' : '../podstrony.html') + '#/produkt?ref=' + encodeURIComponent(p.ref);
     b.innerHTML = '<a class="btn btn-ghost btn-back" href="' + back + '" id="kBack">← Wróć do produktu</a>' +
       '<span>Karta produktu · EAN <b>' + esc(p.ref) + '</b></span>' +
       '<a class="btn" href="../assets/karty/Karta-produktu_' + esc(p.ref) + '.pdf" download>Pobierz PDF</a>' +

@@ -18,7 +18,7 @@ SRC = os.path.dirname(HERE)
 DST = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(SRC), "github-portal-castorama")
 
 DIRS = ["v2", "en", "a-biblioteka", "karta", "assets/fonts", "assets/img", "assets/znaki", "assets/karty", "assets/dokumenty", "assets/akademia", "assets/cad", "_narzedzia"]
-FILES = ["assets/data.js", "assets/glebokosc.js", "assets/bokmapa.js", "assets/filmy.js", "assets/modele3d.js", "assets/packshoty.js", "assets/rysunki.js", "assets/dokumenty.js", "assets/icons.js", "assets/proto.js", "assets/staty.js", "assets/rozmiary.js", "assets/i18n.js", "assets/i18n-en.js",
+FILES = ["assets/data.js", "assets/glebokosc.js", "assets/bokmapa.js", "assets/filmy.js", "assets/modele3d.js", "assets/packshoty.js", "assets/rysunki.js", "assets/dokumenty.js", "assets/icons.js", "assets/proto.js", "assets/staty.js", "assets/tytul.js", "assets/rozmiary.js", "assets/i18n.js", "assets/i18n-en.js",
          "assets/logo.svg", "assets/logo-white.svg", "assets/img-manifest.json"]
 SKIP = ("__pycache__", ".tmp", "Thumbs.db", "_audyt_odplyw", "_kontrola_3d")   # arkusze audytu tylko lokalnie
 
@@ -93,7 +93,6 @@ def root_pl():
         if f == "index.html":
             t = t.replace("</title>", "</title>\n" + LANG_DETECT, 1)
         io.open(os.path.join(DST, f), "w", encoding="utf-8", newline="").write(t)
-        io.open(os.path.join(DST, "v2", f), "w", encoding="utf-8", newline="\n").write(STUB % (f, f, f))
     a = os.path.join(DST, "a-biblioteka", "index.html")
     t = io.open(a, encoding="utf-8").read().replace("../v2/podstrony.html", "../podstrony.html").replace("../v2/index.html", "../index.html")
     io.open(a, "w", encoding="utf-8", newline="").write(t)
@@ -122,6 +121,7 @@ def main():
             sys.exit("BŁĄD: nie znaleziono odnośnika do proto.js — tryb SOLO nie został włączony")
     if os.path.exists(a): io.open(a, "w", encoding="utf-8", newline="").write(s)
     root_pl()                                           # 26.11.2026: PL w katalogu głównym (bez v2/ w adresie)
+    shutil.rmtree(os.path.join(DST, "v2"), ignore_errors=True)   # 15.12.2026: bez v2/ na serwerze — PL w katalogu głównym, zdjęcia hero w assets/img
     io.open(os.path.join(DST, "README.md"), "w", encoding="utf-8", newline="\n").write(README)
     io.open(os.path.join(DST, ".nojekyll"), "w").write("")
     io.open(os.path.join(DST, ".gitignore"), "w", encoding="utf-8").write("__pycache__/\n*.tmp\nThumbs.db\n")

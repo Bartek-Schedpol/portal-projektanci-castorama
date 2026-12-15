@@ -7,8 +7,9 @@
 <script>/* pierwsze wejście: język przeglądarki (pl → ta strona, pozostałe → en/); zapamiętany wybór ma pierwszeństwo */
 (function(){try{if(localStorage.getItem('sp-lang'))return;}catch(e){return;}var l=(navigator.language||'pl').toLowerCase();
 if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})();</script>
+<script src="assets/tytul.js?v=20261215a"></script>
 <meta name="robots" content="noindex,nofollow">
-<link rel="icon" href="data:,">
+<link rel="icon" href="assets/img/favicon-32.png?v=20261215a" sizes="32x32"><link rel="icon" href="assets/img/favicon.svg?v=20261215a" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261215a">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="a-biblioteka/a.css">
 <style>
@@ -20,7 +21,7 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 .mb-top{background:#0E0E0E;color:#C9C9C9;font-size:12.5px}.mb-top .mb-wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
 .mb-top span{display:inline-flex;align-items:center;gap:8px;margin-right:22px}.mb-top i{width:6px;height:6px;border-radius:50%;background:var(--lm);display:inline-block}
 /* hero */
-.mb-hero{position:relative;min-height:640px;color:#fff;background:#222 url(v2/hero-castorama-3.jpg) center 10%/cover no-repeat}
+.mb-hero{position:relative;min-height:640px;color:#fff;background:#222 url(assets/img/hero-castorama-3.jpg) center 10%/cover no-repeat}
 .mb-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.70) 42%,rgba(10,10,10,.15) 75%,rgba(10,10,10,.05) 100%)}
 .mb-nav{position:relative;z-index:2;border-bottom:1px solid rgba(255,255,255,.14)}.mb-nav .mb-wrap{display:flex;align-items:center;height:78px;gap:36px}
 .mb-nav img{height:30px}.mb-nav ul{display:flex;gap:30px;list-style:none;margin:0 0 0 auto;padding:0;font-size:16.5px;font-weight:500}.mb-nav ul a{display:inline-block;padding:10px 0}   /* 26.11: większe napisy i pola dotyku (tablet) */
@@ -135,7 +136,7 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 .hnews-box .hnews-bs .hnew-bs{grid-column:span 2}.hnews-box .hnews-bs .hnew-bs .hcat-txt b{font-size:32px}.hnew-tag.hnew-tag-bs{background:#B8902F;color:#fff}.hnew-tag.hnew-tag-best{background:#FFDD00;color:#1a1a1a}.hnew-tag.hnew-tag-new{background:#fff;color:#0074BE}
 @media (max-width:760px){.hnews-box .hnews-bs .hnew-bs{grid-column:span 1}}
 /* 26.11: paralaksa zdjęcia w hero — warstwa wyższa o 15%, przesuwana wolniej niż strona (bez background-attachment:fixed — nie działa na iOS) */
-.mb-nav,body .mb-hero .mb-nav{position:fixed;top:0;left:0;right:0;z-index:60;background:transparent;transition:background-color .25s}body .mb-hero .mb-nav.is-scrolled{background:#141414;border-bottom-color:rgba(255,255,255,.08)}.mb-hero{padding-top:79px}html{scroll-padding-top:79px}   /* 02.12: pasek przypięty jak na podstronach */.mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(v2/hero-castorama-3.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
+.mb-nav,body .mb-hero .mb-nav{position:fixed;top:0;left:0;right:0;z-index:60;background:transparent;transition:background-color .25s}body .mb-hero .mb-nav.is-scrolled{background:#141414;border-bottom-color:rgba(255,255,255,.08)}.mb-hero{padding-top:79px}html{scroll-padding-top:79px}   /* 02.12: pasek przypięty jak na podstronach */.mb-hero{overflow:hidden}.mb-hero-bg{position:absolute;left:0;right:0;top:0;height:118%;background:#222 url(assets/img/hero-castorama-3.jpg) center 10%/cover no-repeat;will-change:transform;z-index:0}.mb-hero:before{z-index:1}.mb-hero .mb-nav{z-index:3}
 /* 27.11.2026: przycisk menu na telefonie (jak na podstronach) — ciemny panel z linkami i przełącznikiem języka */
 .mb-nav .mb-ic{flex:none}
 .mb-burger{display:none;position:relative;width:40px;height:40px;flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;padding:0}
@@ -152,8 +153,8 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
 .home{--brand:#0074BE;--brand-ink:#005A94;--brand-tint:#E3EFF8}
 .mb-sup{--brand:#943330;--brand-ink:#7A2623}
 </style>
-<script src="assets/staty.js?v=20261204d" defer></script>
-<script src="assets/i18n.js?v=20261204d" defer></script>
+<script src="assets/staty.js?v=20261215b" defer></script>
+<script src="assets/i18n.js?v=20261215b" defer></script>
 </head>
 <body class="mbx">
 
@@ -243,7 +244,7 @@ if(l.indexOf('pl')===0)return;location.replace('en/index.html'+location.hash);})
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
                 <span class="hcat-txt"><b>Vina</b><span>Brodzik zintegrowany · Stabilsafe® · 21 indeksów</span></span>
               </a><a class="hcat hnew hnew-bs in" href="podstrony.html#/katalog?seria=Minera">
-                <img src="assets/img/ca-minera-ws-kw-a1m.webp" alt="" decoding="async" style="object-position:50% 100%">
+                <img src="assets/img/ca-minera-ws-kw-a1.webp" alt="" decoding="async" style="object-position:50% 100%">
                 <span class="hnew-tag hnew-tag-best">Bestseller</span>
                 <span class="hcat-go"><svg class="i i-arrow-up-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
                 <span class="hcat-txt"><b>Minera</b><span>Brodzik kompozytowy · Stabilsafe® · 52 indeksy</span></span>
