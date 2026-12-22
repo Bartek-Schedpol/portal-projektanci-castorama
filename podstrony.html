@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="assets/img/favicon-32.png?v=20261215a" sizes="32x32"><link rel="icon" href="assets/img/favicon.svg?v=20261215a" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261215a">
 <link rel="stylesheet" href="assets/fonts/fonts.css?v=20261204d">
-<link rel="stylesheet" href="a-biblioteka/a.css?v=20261204d">
+<link rel="stylesheet" href="a-biblioteka/a.css?v=20261222a">
 <style>
 body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbt{background:#0E0E0E;color:#C9C9C9;font-size:12.5px}.mbt-in{max-width:1400px;margin:0 auto;padding:0 var(--gut,32px);display:flex;justify-content:space-between;align-items:center;height:38px}
@@ -74,7 +74,7 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbp .pds-o.is-on{background:#141414;color:#fff;box-shadow:none}
 .mbp .attrs{border-top:1px solid var(--line)}
 .mbp .attrs>div{border-bottom:1px solid var(--line);padding:13px 0}
-.mbp .attrs dt{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8A8A8A}
+.mbp .attrs dt{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#63676F}
 .mbp .attrs dd{font-weight:600}
 /* cechy + gwarancja */
 .mbp .pd-two{gap:24px;margin-top:56px}
@@ -110,8 +110,8 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbo-hrs{border-color:var(--line);color:#444}
 .mbo-map path{stroke:#fff}.mbo-map.is-hov path{fill:#E6E4E0}
 .mbo-l,.mbo-terms{border-color:var(--line)}.mbo-r{border-color:var(--line);color:var(--ink)}.mbo-r:hover{background:#F7F6F3}
-.mbo-n{color:var(--brand)}.mbo-t small,.mbo-terms span{color:#7A7A7A}.mbo-c small{color:#555}
-.mbo-terms div+div{border-color:var(--line)}.mbo-terms b small{color:#7A7A7A}
+.mbo-n{color:var(--brand)}.mbo-t small,.mbo-terms span{color:#63676F}.mbo-c small{color:#555}
+.mbo-terms div+div{border-color:var(--line)}.mbo-terms b small{color:#63676F}
 /* kod EAN na niebieskim Castoramy z małym znakiem (26.11.2026, wzór z portalu LM) */
 .mbp .ref-lg{background:#0074BE;padding:5px 16px 5px 5px}
 .mbp .ref-lg .ref-k{font-size:0;color:transparent;background:#fff url(assets/znaki/castorama.png?v=2) center/84px auto no-repeat;width:98px;height:34px;padding:0;border-radius:99px}
@@ -151,7 +151,7 @@ body.mbx{--brand:#943330;--brand-ink:#7A2623}
 .mbx .nav-search{width:40px;height:40px;padding:0;justify-content:center;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);color:#fff}
 .mbx .nav-search span,.mbx .nav-search kbd{display:none}
 .mbx .nav-teczka{height:auto;padding:11px 20px;font-weight:600;font-size:14px;gap:8px;text-decoration:none}
-.mbx .nav-teczka .count{min-width:20px;height:20px;font-size:11px}
+.mbx .nav-teczka .count{min-width:20px;height:20px;font-size:12px}
 .mbx .nav-teczka .count.is-zero{display:none}
 @media (max-width:900px){.mbx .nav-in{height:64px;padding:0 8px 0 14px;gap:8px}.mbx .nav-links{margin-left:0}.mbx .nav-links a{padding:12px 0;border-bottom:0}.mbx .nav-tools{gap:8px;margin-left:auto}.mbx .brand-logo{height:20px!important}.mbx .nav-search{width:36px;height:36px}.mbx .nav-teczka{padding:8px 12px;font-size:12.5px;white-space:nowrap}.mbx .nav-teczka span{display:inline}}
 /* 27.11.2026: menu podstron jak na Starcie — przezroczyste, leży na zdjęciu (bez czarnego paska); przewija się razem ze stroną.
@@ -164,6 +164,9 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 /* 27.11.2026: znak Castoramy (wersja jednobarwna, biała) na banerze podstron — wiadomo, dla jakiej sieci jest portal */
 .mbb-logo{position:absolute;right:var(--gut,32px);bottom:50px;display:block;height:18px;width:auto;opacity:.9}
 @media (max-width:900px){.mbb-logo{position:static;height:15px;margin:18px 0 0 auto}}
+/* 22.12: pasek skrótów karty — nagłówek Castoramy przewija się ze stroną, więc pasek przykleja się do górnej krawędzi */
+.mbx{--jump-top:0px}.mbx .pd-jump{background:#fff}.mbp .crumbs{padding:20px 0 8px}
+@media (min-width:1081px){.mbx .pd-top>.pd-info{top:74px}}
 </style>
 <script>
 (function(){
@@ -237,7 +240,7 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 })();
 </script>
 <script src="assets/staty.js?v=20261215b" defer></script>
-<script src="assets/i18n.js?v=20261215b" defer></script>
+<script src="assets/i18n.js?v=20261222a" defer></script>
 </head>
 <body>
 <a class="skip" href="#app">Przejdź do treści</a>
@@ -329,9 +332,10 @@ body.mbx.mb-nob .nav,body.mbx.mb-nob .nav.is-scrolled{position:relative;backgrou
 <script src="assets/dokumenty.js?v=20261204d"></script>
 <script src="assets/filmy.js?v=20261204d"></script>
 <script src="assets/modele3d.js?v=20261204d"></script>
+<script src="assets/szukaj.js?v=20261222b"></script>
 <script src="assets/icons.js?v=20261204d"></script>
 <script>window.SPP_SOLO = 1;</script>
 <script src="assets/proto.js?v=20261204d"></script>
-<script src="a-biblioteka/a.js?v=20261204d"></script>
+<script src="a-biblioteka/a.js?v=20261222a"></script>
 </body>
 </html>

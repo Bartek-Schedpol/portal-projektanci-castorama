@@ -284,6 +284,8 @@ Zawartość paczki | Package contents | Conținutul pachetului
 Paczki plików dla całych serii | File packages for whole series | Pachete de fișiere pentru serii întregi
 {n} pliki · {n} MB · {n} serie produktów. Paczkę ZIP serii pobierzesz od razu (strzałka) albo dodasz do Plików i pobierzesz razem z innymi. | {n} files · {n} MB · {n} product series. Download a series ZIP right away (arrow) or add it to Files and download it with others. | {n} fișiere · {n} MB · {n} serii de produse. Descarcă imediat ZIP-ul seriei (săgeata) sau adaugă-l în Fișiere și descarcă-l împreună cu altele.
 {n} plików · {n} MB · {n} serii produktów. Paczkę ZIP serii pobierzesz od razu (strzałka) albo dodasz do Plików i pobierzesz razem z innymi. | {n} files · {n} MB · {n} product series. Download a series ZIP right away (arrow) or add it to Files and download it with others. | {n} fișiere · {n} MB · {n} serii de produse. Descarcă imediat ZIP-ul seriei (săgeata) sau adaugă-l în Fișiere și descarcă-l împreună cu altele.
+{n} pliki · {n} MB · {n} serii produktów. Paczkę ZIP serii pobierzesz od razu (strzałka) albo dodasz do Plików i pobierzesz razem z innymi. | {n} files · {n} MB · {n} product series. Download a series ZIP right away (arrow) or add it to Files and download it with others. | {n} fișiere · {n} MB · {n} serii de produse. Descarcă imediat ZIP-ul seriei (săgeata) sau adaugă-l în Fișiere și descarcă-l împreună cu altele.
+{n} plików · {n} MB · {n} serie produktów. Paczkę ZIP serii pobierzesz od razu (strzałka) albo dodasz do Plików i pobierzesz razem z innymi. | {n} files · {n} MB · {n} product series. Download a series ZIP right away (arrow) or add it to Files and download it with others. | {n} fișiere · {n} MB · {n} serii de produse. Descarcă imediat ZIP-ul seriei (săgeata) sau adaugă-l în Fișiere și descarcă-l împreună cu altele.
 Baza CAD Decor · {n} | CAD Decor library · {n} | Biblioteca CAD Decor · {n}
 Baza CAD Decor | CAD Decor library | Biblioteca CAD Decor
 Instrukcje i karty gw. | Manuals and warranty cards (PL) | Instrucțiuni și certificate de garanție (PL)
@@ -463,6 +465,21 @@ Montaż odpływu liniowego Schedpol bezkołnierzowego w podłodze – krok po kr
 Montaż brodzika STABILSOUND PLUS® na nośniku z podcięciem panelu | SCHEDPOL® | Installing a STABILSOUND PLUS® tray on a support with panel recess | SCHEDPOL® | Montajul cădiței STABILSOUND PLUS® pe suport cu degajare de panou | SCHEDPOL®
 Montaż i docinanie brodzika kompozytowego w technologii STABILSOUND PLUS® | Schedpol | Installing and cutting a composite STABILSOUND PLUS® tray | Schedpol | Montajul și tăierea cădiței compozite STABILSOUND PLUS® | Schedpol
 Docinanie brodzika kompozytowego bez bałaganu! Zobacz, jakie to proste! | Cutting a composite tray without the mess — see how it's done | Tăierea cădiței compozite fără mizerie — vezi cum se face
+Dane techniczne | Technical data | Date tehnice
+Zamówienie | Ordering | Comandă
+Na tej karcie | On this page | Pe această pagină
+Pobierz pliki (ZIP · {n} MB) | Download files (ZIP · {n} MB) | Descarcă fișierele (ZIP · {n} MB)
+Zobacz kartę produktu | View product sheet (PL) | Vezi fișa produsului (PL)
+Pobierz kartę PDF (A4) | Download PDF sheet (A4, PL) | Descarcă fișa PDF (A4, PL)
+Spadek dna | Tray fall | Panta fundului
+Aranżacja {n} | Interior view {n} | Amenajare {n}
+Aranżacja | Interior view | Amenajare
+Packshot {n} | Packshot {n} | Packshot {n}
+Może chodziło o: | Did you mean: | Poate căutai:
+Najbliższe rozmiary: | Closest sizes: | Cele mai apropiate dimensiuni:
+wynik z {n} | result of {n} | rezultat din {n}
+wyniki z {n} | results of {n} | rezultate din {n}
+Odtwórz film | Play video | Redă videoclipul
 Brodzik Sensea Ipsilon — montaż | Sensea Ipsilon shower tray — installation | Cădiță de duș Sensea Ipsilon — montaj
 Metamorfoza łazienki w {n}h z systemem Wall comfort Schedpol | Bathroom makeover in {n}h with the Schedpol Wall Comfort system | Renovarea băii în {n}h cu sistemul Schedpol Wall Comfort
 Metamorfoza łazienki w {n}h z systemem Wall comfort Schedpol + Łazienki dla seniora. | Bathroom makeover in {n}h with the Schedpol Wall Comfort system + bathrooms for seniors | Renovarea băii în {n}h cu sistemul Schedpol Wall Comfort + băi pentru seniori
@@ -544,7 +561,7 @@ produktów w ofercie Castoramy | products in the Castorama range | -
 Rysunki techniczne, modele {n}D i packshoty do każdej pozycji z oferty Castoramy — wyszukasz je po kodzie EAN. | Technical drawings, 3D models and packshots for every item in the Castorama range — find them by EAN code. | -
 Rysunek, model {n}D i packshoty — pobierasz osobno albo wszystko naraz w ZIP | Drawing, 3D model and packshots — download separately or all at once as a ZIP | -
 Instrukcje montażu i karty gwarancyjne PDF | Installation manuals and warranty cards (PDF) | -
-Rysunki techniczne, modele {n}D i karty produktów do każdej pozycji z oferty Castoramy — wyszukasz je po kodzie EAN. | Technical drawings, 3D models and product sheets for every item in the Castorama range — find them by EAN code. | -
+Rysunki techniczne, modele {n}D i karty produktów z oferty Castoramy — wyszukasz je po kodzie EAN. | Technical drawings, 3D models and product sheets for the Castorama range — find them by EAN code. | Desene tehnice, modele 3D și fișe de produs din oferta Castorama — le găsești după codul EAN.
 Packshoty, aranżacje i rysunki całej serii w jednym pliku ZIP. | Packshots, arrangements and drawings for the whole series in one ZIP file. | -
 Rysunki techniczne, packshoty, instrukcje montażu i modele {n}D w bazie CAD Decor — dla {n} indeksów z oferty Castoramy. | Technical drawings, packshots, installation manuals and 3D models in the CAD Decor library — for {n} items in the Castorama range. | -
 na zamówienie (kod marżowy) | made to order (margin code) | -

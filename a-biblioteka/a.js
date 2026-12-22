@@ -118,6 +118,7 @@
     if (p.fam === 'Najazd do brodzików') return 'Najazd do brodzików ' + p.brand;   // 04.12.2026: bez powtórzenia nazwy (tytuł jak na castorama.pl)
     return typeShort(p) + ' ' + p.brand + ' ' + p.s;
   }
+  SP.titleOf = titleOf;                                // 22.12: wyszukiwarka (assets/szukaj.js) szuka też po nazwie z karty
   function kickerHTML(p) {
     const t = typeShort(p);
     if (p.fam === 'Panele do brodzików') return esc(p.s);
@@ -206,7 +207,7 @@
     { k: 'grafika', l: 'Przekroje i infografiki', dir: 'Przekroje i infografiki' },
     { k: 'dokument', l: 'Instrukcje i karty gwarancyjne', dir: 'Instrukcje i karty gwarancyjne' }
   ].filter(function (x) { return !(SP.hideKarty && x.k === 'karta'); });
-  function kbOf(href) { const k = String(href || '').split('?')[0].replace(/^\.\.\/assets\//, ''); return (SP.kb && SP.kb[k]) || 0; }
+  function kbOf(href) { const k = String(href || '').split('?')[0].replace(/^(?:\.\.\/)?assets\//, ''); return (SP.kb && SP.kb[k]) || 0; }
   function extOfPath(path) { return ((String(path).split('?')[0].match(/\.([a-z0-9]+)$/i) || [])[1] || '').toUpperCase(); }
   function filesFor(p) {
     const f = [], base = fileBase(p);
@@ -291,6 +292,8 @@
     const used = {};
     return groups.map(function (g) {
       const fs = all.map(function (f, i) { return { f: f, i: i }; }).filter(function (x) { return !used[x.i] && g.test(x.f) && (used[x.i] = 1); });
+      const cnt = {}, tot = {};
+      fs.forEach(function (x) { tot[x.f.typ] = (tot[x.f.typ] || 0) + 1; });
       const rows = fs.map(function (x) {
         const f = x.f, parts = String(f.desc || '').split(' · ');
         const CADT = { DWG: 'AutoCAD 2D / 3D', OBJ: 'SketchUp · Blender · 3ds Max', '3DS': '3ds Max · CAD Decor' };
@@ -304,7 +307,15 @@
           return '<div class="pf-row is-cad">' + extBadge('CD3D') + '<div class="pf-t"><b>CAD Decor PRO · ' + esc(CAD.name) + '</b><small>' + esc(sub) + '</small></div>' +
             '<a class="btn btn-sm" href="' + H('start', { sek: 'cad', keep: 1 }) + '">Wstaw</a></div>';
         }
-        return '<div class="pf-row">' + extBadge(f.ext) + '<div class="pf-t"><b>' + esc(head) + '</b><small title="' + esc(f.name) + '">' + esc(sub || f.name) + '</small></div>' +
+        const isImg = /^(packshot|aranzacja|rysunek|grafika)$/.test(f.typ) && f.href;
+        let subT = sub || f.name;
+        if (isImg && (f.typ === 'packshot' || f.typ === 'aranzacja')) {      // 22.12: „Aranżacja 1, 2, 3…” zamiast kilku identycznych nazw
+          cnt[f.typ] = (cnt[f.typ] || 0) + 1;
+          if (f.typ === 'aranzacja') { head = 'Aranżacja'; subT = 'wizualizacja poglądowa · ' + sub; }
+          if (tot[f.typ] > 1) head += ' ' + cnt[f.typ];
+        }
+        if (isImg) subT = f.ext + ' · ' + subT;
+        return '<div class="pf-row">' + (isImg ? '<span class="pf-th"><img src="' + esc(f.href) + '" alt="" loading="lazy" decoding="async"></span>' : extBadge(f.ext)) + '<div class="pf-t"><b>' + esc(head) + '</b><small title="' + esc(f.name) + '">' + esc(subT) + '</small></div>' +
           '<div class="pf-act"><button class="icon-btn" type="button" data-act="preview-all" data-file="' + x.i + '" aria-label="Podgląd: ' + esc(f.name) + '" title="Podgląd przed pobraniem">' + ic('eye', 16) + '</button>' +
           (f.href ? '<a class="icon-btn" href="' + esc(f.href) + '" download aria-label="Pobierz: ' + esc(f.name) + '" title="Pobierz">' + ic('download', 16) + '</a>'
                   : '<button class="icon-btn" type="button" data-act="demo" data-msg="Makieta: pobieranie pliku" data-detail="' + esc(f.name) + '" aria-label="Pobierz: ' + esc(f.name) + '">' + ic('download', 16) + '</button>') + '</div></div>';
@@ -699,6 +710,17 @@
       ${ic('arrow-right', 16)}
     </a>`;
   }
+  /* 22.12: brak wyników → poprawiona literówka, najbliższe rozmiary albo fraza bez blokującego słowa (SP.suggest, assets/szukaj.js) */
+  function hintsHTML(q) {
+    const s = q && SP.suggest ? SP.suggest(q) : null;
+    if (!s || !(s.slowa.length || s.rozmiary.length)) return '';
+    const row = function (lab, list) {
+      return list.length ? '<div class="sugg"><span>' + lab + '</span>' + list.map(function (x) {
+        return '<a class="sugg-a" href="' + H('katalog', { q: x.q }) + '">' + esc(x.l) + ' <small>' + x.n + '</small></a>';
+      }).join('') + '</div>' : '';
+    };
+    return row('Może chodziło o:', s.slowa) + row('Najbliższe rozmiary:', s.rozmiary);
+  }
   function suggHTML(q) {
     q = String(q || '').trim();
     if (!q) {
@@ -712,7 +734,7 @@
     const res = SP.search(q), nq = norm(q);
     const fams = SP.series.filter(function (s) { return norm(s.fam).indexOf(nq) !== -1; }).slice(0, 3);
     if (!res.length && !fams.length) {
-      return '<div class="sg-empty"><b>Brak wyników dla „' + esc(q) + '”</b>Kod EAN ma 13 cyfr. Możesz też wpisać kod Schedpol (np. MA0161) albo serię i wymiar, np. Lena 90×90.</div>';
+      return '<div class="sg-empty"><b>Brak wyników dla „' + esc(q) + '”</b>' + (hintsHTML(q) || 'Kod EAN ma 13 cyfr. Możesz też wpisać kod Schedpol (np. MA0161) albo serię i wymiar, np. Lena 90×90.') + '</div>';
     }
     let h = '';
     if (res.length) h += '<div class="sg-h">Produkty</div>' + res.slice(0, 6).map(sgProduct).join('');
@@ -1122,7 +1144,7 @@
   function resultsHTML(list) {
     if (!list.length) {
       return `<div class="empty"><div class="empty-ic">${ic('search', 24)}</div><h3>Brak produktów dla tych kryteriów</h3>
-        <p>Usuń część filtrów albo zmień frazę. Kod EAN ma 13 cyfr — wpisz go w całości, np. 5902232650921.</p>
+        ${hintsHTML(C.q && !SP.search(C.q).length ? C.q : '') || '<p>Usuń część filtrów albo zmień frazę. Kod EAN ma 13 cyfr — wpisz go w całości, np. 5902232650921.</p>'}
         <button class="btn btn-dark" type="button" data-act="clear-filters">Wyczyść filtry</button></div>`;
     }
     const part = list.slice(0, C.limit);
@@ -1368,7 +1390,7 @@
       p.shape ? ['Kształt', esc(cap(p.shape))] : null,
       SP.dims(p) ? ['Wymiar', '<span class="mono">' + esc(dimsTxt(p)) + '</span>' + (p.fam === 'Obudowa uniwersalna' ? ' <small>' + (p.shape === 'półokrągły' ? 'rozwinięcie panelu × wysokość' : 'front + bok × wysokość') + '</small>' : '')] : null,
       p.ver ? ['Wersja', esc(cap(p.ver)) + ' <small>' + (/LED/.test(p.ver) ? 'wnęka przy posadzce — miejsce na stopy i taśmę LED' : 'panele do samej posadzki, bez wnęki') + '</small>'] : null,
-      p.gl ? ['Głębokość', '<span class="mono">' + esc(p.gl) + '</span>'] : null,   // 04.12.2026: z rysunku technicznego (assets/glebokosc.js)
+      p.gl ? [/spadu/.test(p.gl) ? 'Spadek dna' : 'Głębokość', '<span class="mono">' + esc(String(p.gl).replace(/\s*spadu/, '')) + '</span>'] : null,   // 04.12.2026: z rysunku technicznego (assets/glebokosc.js)
       p.c ? ['Kolor', dot(p.hx, 'lg') + esc(cap(p.c)) + (p.ce || p.ral ? ' <small>' + esc([p.ce, p.ral].filter(Boolean).join(' · ')) + '</small>' : '')] : null,
       tech ? ['Technologia', esc(tech)] : null,
       ['Dostępność', p.g ? 'Gama <span class="mono">' + esc(p.g) + '</span>' : '<small>' + esc(availTxt(p)) + '</small>'],
@@ -1387,7 +1409,7 @@
     if (p.c) pdBits.push('<span>' + dot(p.hx, 'lg') + esc(p.c) + '</span>');
     if (!pdBits.length && p.shape) pdBits.push('<span>' + esc(p.shape) + '</span>');
     const pdVar = pdBits.join('<i class="sep" aria-hidden="true"></i>');
-    const mbAll = files.reduce(function (a, f) { return a + (f.mb || 0); }, 0);
+    const zipMb = mbLabel(allFiles.reduce(function (a, f) { return a + (f.mb || 0); }, 0));
 
     app.innerHTML = `
     <div class="wrap pd">
@@ -1397,6 +1419,14 @@
         <a href="${H('katalog', { seria: p.fam })}">${esc(p.fam)}</a>${ic('chevron-right', 14)}
         <span class="mono" aria-current="page">EAN ${esc(p.ref)}</span>
       </nav>
+
+      <nav class="pd-jump" aria-label="Na tej karcie"><div class="pd-jump-in">
+        <button type="button" class="is-main" data-act="jump" data-to="fT">${ic('download', 15)} <span>Pliki do pobrania</span> <small>${allFiles.filter(function (f) { return f.href; }).length}</small></button>
+        <button type="button" data-act="jump" data-to="dT">Dane techniczne</button>
+        ${gw.lines.length ? '<button type="button" data-act="jump" data-to="gT">Gwarancja</button>' : ''}
+        ${vids.length ? '<button type="button" data-act="jump" data-to="vT"><span>Filmy</span> <small>' + Math.min(6, vids.length) + '</small></button>' : ''}
+        <button type="button" data-act="jump" data-to="ordT">Zamówienie</button>
+      </div></nav>
 
       <div class="pd-top">
         <section class="gal" aria-label="Galeria produktu">
@@ -1410,21 +1440,6 @@
             return '<button type="button" class="gal-thumb is-' + g.kind + (i === 0 ? ' is-on' : '') + '" data-act="gal" data-idx="' + i + '" aria-pressed="' + (i === 0) + '" aria-label="' +
               esc(g.kind === 'pack' ? 'Packshot' : g.cap) + ' ' + (i + 1) + ' z ' + gal.length + '"><img' + (g.kind === 'pack' && !SP.img[g.k].tb ? ' class="is-mult"' : '') + ' src="' + esc(SP.src(g.k)) + '" alt=""></button>';
           }).join('') + '</div>' : ''}
-          <div class="pd-order" aria-labelledby="ordT">
-            <h2 id="ordT">Nie ma tego produktu na stanie? Zamów!</h2>
-            <p class="pd-order-sub">${ic('clock', 14)} Biuro Obsługi Klienta Schedpol · ${esc(SP.contacts.hours)}</p>
-            <div class="pd-order-l">${SP.contacts.bok.map(function (b, i) {
-              return `<div class="sb bok">
-                ${bokMapSVG(String(i + 1))}
-                <div class="bok-txt"><b>${esc(b.n)}</b>
-                <small>${esc(BOK_AREA[String(i + 1)] || '')}</small>
-                <a class="mono" href="tel:+48${esc(b.tel.replace(/\s/g, ''))}">${ic('phone', 15)} ${esc(b.tel)}</a>
-                <a href="mailto:${esc(b.mail)}">${ic('mail', 15)} ${esc(b.mail)}</a></div></div>`;
-            }).join('')}</div>
-            <dl class="pd-order-terms">
-              <div><dt>Dropshipping od 1 produktu · realizacja do 4 dni</dt><dd><b>${esc(COOP[2].v)}</b> ${esc(COOP[2].u)}</dd></div>
-            </dl>
-          </div>
         </section>
 
         <section class="pd-info" aria-labelledby="pdT">
@@ -1438,10 +1453,11 @@
           }).join('') + '</div></div>' : ''}
           <div class="pd-act">
           <div class="pd-cta">
-            <button class="btn btn-primary" type="button" data-act="add-product-sel">Dodaj do Plików <span class="btn-ic">${ic('arrow-right', 16)}</span></button>
-            ${SP.hideKarty ? '' : '<a class="btn btn-primary btn-karta" href="' + esc(kartaView(p)) + '">' + ic('file', 16) + ' Karta produktu PDF</a>'}
+            <button class="btn btn-primary" type="button" data-act="zip-product">Pobierz pliki (ZIP · ${zipMb}) <span class="btn-ic">${ic('download', 16)}</span></button>
+            ${SP.hideKarty ? '' : '<a class="btn btn-primary btn-karta" href="' + esc(kartaView(p)) + '">' + ic('file', 16) + ' Zobacz kartę produktu</a>'}
           </div>
-          ${SP.hideKarty ? '' : '<p class="pd-karta"><a class="link" href="' + esc(kartaPdf(p)) + '" download>' + ic('download', 15) + ' Pobierz kartę A4 PDF</a></p>'}
+          <p class="pd-karta">${SP.hideKarty ? '' : '<a class="link" href="' + esc(kartaPdf(p)) + '" download>' + ic('download', 15) + ' Pobierz kartę PDF (A4)</a>'}
+            <button class="link" type="button" data-act="add-product-sel">${ic('plus', 15)} Dodaj do Plików</button></p>
           <p class="pd-note">${ic('info', 16)} Cena i dostępność: w Castoramie.</p>
           </div>
           ${pdSizes(p)}
@@ -1449,8 +1465,24 @@
             const on = x.ref === p.ref;
             return '<a class="cvar' + (on ? ' is-on' : '') + '" href="' + H('produkt', { ref: x.ref }) + '"' + (on ? ' aria-current="true"' : '') + ' title="' + esc(cap(x.ver)) + ' · EAN ' + esc(x.ref) + '"><span class="cvar-img">' + pimg(x.im, '') + '</span><span class="cvar-n">' + esc(cap(x.ver)) + '</span><small class="mono">EAN ' + esc(x.ref) + '</small>' + (on ? '<span class="cvar-tag">Oglądasz</span>' : '') + '</a>';
           }).join('') + '</div></div>' : ''}
-          <dl class="attrs">${attrs.map(function (a) { return '<div><dt>' + a[0] + '</dt><dd>' + a[1] + '</dd></div>'; }).join('')}</dl>
+          <dl class="attrs" id="dT">${attrs.map(function (a) { return '<div><dt>' + a[0] + '</dt><dd>' + a[1] + '</dd></div>'; }).join('')}</dl>
         </section>
+
+        <div class="pd-order" aria-labelledby="ordT">
+          <h2 id="ordT">Nie ma tego produktu na stanie? Zamów!</h2>
+          <p class="pd-order-sub">${ic('clock', 14)} Biuro Obsługi Klienta Schedpol · ${esc(SP.contacts.hours)}</p>
+          <div class="pd-order-l">${SP.contacts.bok.map(function (b, i) {
+            return `<div class="sb bok">
+              ${bokMapSVG(String(i + 1))}
+              <div class="bok-txt"><b>${esc(b.n)}</b>
+              <small>${esc(BOK_AREA[String(i + 1)] || '')}</small>
+              <a class="mono" href="tel:+48${esc(b.tel.replace(/\s/g, ''))}">${ic('phone', 15)} ${esc(b.tel)}</a>
+              <a href="mailto:${esc(b.mail)}">${ic('mail', 15)} ${esc(b.mail)}</a></div></div>`;
+          }).join('')}</div>
+          <dl class="pd-order-terms">
+            <div><dt>Dropshipping od 1 produktu · realizacja do 4 dni</dt><dd><b>${esc(COOP[2].v)}</b> ${esc(COOP[2].u)}</dd></div>
+          </dl>
+        </div>
       </div>
 
 
@@ -1473,7 +1505,7 @@
           <div><span class="home-k">${ic('folder', 14)} Centrum plików cyfrowych</span>
             <h2 id="fT">Materiały do pobrania dla architekta i projektanta</h2>
             <p>Komplet plików do projektu: ${esc(titleOf(p))}${SP.dims(p) ? ', ' + esc(variant(p)) : ''}. Każdy plik można obejrzeć przed pobraniem.</p></div>
-          <button class="btn pf-zip" type="button" data-act="add-product-sel">${ic('download', 16)} Pobierz całą paczkę (.ZIP · ${mbLabel(allFiles.reduce(function (a, f) { return a + (f.mb || 0); }, 0))})</button>
+          <button class="btn pf-zip" type="button" data-act="zip-product">${ic('download', 16)} Pobierz całą paczkę (.ZIP · ${zipMb})</button>
         </div>
         <div class="pf-cols">${pfCols(p, allFiles)}</div>
       </section>
@@ -1814,6 +1846,7 @@
     tzPaint();
     observeReveals();
     document.title = ({ start: 'Start', katalog: 'Katalog', produkt: 'Karta produktu', pliki: 'Centrum plików', akademia: 'Akademia' })[screen] + ' — Strefa projektanta Schedpol';
+    if (screen === 'produkt' && PD.p) document.title = titleOf(PD.p) + ', ' + [variant(PD.p), SP.dims(PD.p) ? PD.p.c : ''].filter(Boolean).join(', ') + ' — EAN ' + PD.p.ref;   // 22.12
     if (!firstRender) app.focus({ preventScroll: true });
     firstRender = false;
   }
@@ -1857,6 +1890,15 @@
       const cb = $$('.files-tbl input[data-file]');            // bez tabeli z zaznaczaniem: cała paczka
       const sel = cb.length ? cb.filter(function (i) { return i.checked; }).map(function (i) { return PD.files[+i.getAttribute('data-file')]; }) : PD.files.slice();
       addProduct(PD.p.ref, sel.concat(PD.docs || []));
+    }
+    else if (act === 'zip-product') {                    // 22.12: „Pobierz pliki” pobiera od razu (wcześniej tylko dodawał do listy Pliki)
+      if (!PD.p) return;
+      const it = { id: 'p:' + PD.p.ref, title: PD.p.s + ' ' + variant(PD.p), sub: 'EAN ' + PD.p.ref, im: PD.p.im };
+      zipDownload(zipList([it]), 'Schedpol_' + zipSafe('EAN' + PD.p.ref + ' ' + PD.p.s).replace(/\s+/g, '_') + '.zip', t);
+    }
+    else if (act === 'jump') {
+      const el = document.getElementById(t.getAttribute('data-to'));
+      if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     }
     else if (act === 'add-series') addSeries(t.getAttribute('data-fam'));
     else if (act === 'add-type') addType(t.getAttribute('data-fam'), t.getAttribute('data-type'));
