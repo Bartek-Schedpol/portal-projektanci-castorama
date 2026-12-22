@@ -136,7 +136,7 @@
       p.shape ? ['Kształt', esc(cap(p.shape))] : null,
       SP.dims(p) ? ['Wymiar', '<span class="num">' + esc(variant(p)) + '</span>'] : null,
       p.ver ? ['Wersja', esc(p.ver.charAt(0).toUpperCase() + p.ver.slice(1)) + (/LED/.test(p.ver) ? ' — wnęka przy posadzce na stopy i taśmę LED' : ' — panele do samej posadzki')] : null,
-      p.gl ? ['Głębokość', '<span class="num">' + esc(p.gl) + '</span>'] : null,   // 04.12.2026 (assets/glebokosc.js)
+      p.gl ? [/spadu/.test(p.gl) ? 'Spadek dna' : 'Głębokość', '<span class="num">' + esc(String(p.gl).replace(/\s*spadu/, '')) + '</span>'] : null,   // 04.12.2026 (assets/glebokosc.js)
       p.c ? ['Kolor', dot(p.hx) + esc(cap(p.c)) + (p.ce || p.ral ? ' <small>' + esc([p.ce, p.ral].filter(Boolean).join(' · ')) + '</small>' : '')] : null,
       tech ? ['Technologia', esc(tech)] : null,
       stone ? ['Antypoślizgowość', 'klasa A <small>DIN EN 16165:2023, zał. A</small>'] : null,
@@ -236,7 +236,18 @@
 
   function bar(p) {
     const b = document.getElementById('bar');
-    if (/[?&]druk=1/.test(location.search)) { b.remove(); return; }
+    if (/[?&]druk=1/.test(location.search)) {
+      /* 22.12.2026: wydruk do PDF — zdjęcie, które się nie wczytało, jest ponawiane; tytuł „zdjecia ok/wszystkie” czyta 7_karty_pdf.py i odrzuca kartę bez kompletu */
+      const im = [].slice.call(document.images);
+      const stan = function () { document.title = 'zdjecia ' + im.filter(function (i) { return i.complete && i.naturalWidth > 0; }).length + '/' + im.length; };
+      im.forEach(function (i) {
+        let n = 0; const src = i.src;
+        i.addEventListener('load', stan);
+        i.addEventListener('error', function () { stan(); if (n++ < 8 && src.indexOf('data:') !== 0) setTimeout(function () { i.src = src + (src.indexOf('?') === -1 ? '?' : '&') + 'proba=' + n; }, 150 * n); });
+      });
+      stan();
+      b.remove(); return;
+    }
     /* 26.11: „Wróć do produktu” — karta otwiera się w tym samym oknie (także na tablecie, w trybie pełnoekranowym) */
     const back = (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) ? '../v2/podstrony.html' : '../podstrony.html') + '#/produkt?ref=' + encodeURIComponent(p.ref);
     b.innerHTML = '<a class="btn btn-ghost btn-back" href="' + back + '" id="kBack">← Wróć do produktu</a>' +

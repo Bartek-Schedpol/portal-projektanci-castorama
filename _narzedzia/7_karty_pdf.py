@@ -10,7 +10,7 @@ Użycie:
   python 7_karty_pdf.py 89189409 9...   -> tylko wskazane
   python 7_karty_pdf.py --kontrola      -> tylko sprawdzenie gotowych plików (1 strona A4, fonty Roboto)
 """
-import os, sys, io, json, subprocess, tempfile, shutil, time
+import os, re, sys, io, json, subprocess, tempfile, shutil, time
 from concurrent.futures import ThreadPoolExecutor
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
@@ -21,7 +21,8 @@ BASE = "http://localhost:8768/karta/index.html?druk=1&ref="
 EDGE = r"C:\Program Files\Google\Chrome\Application\chrome.exe"   # Chrome: Edge 157 bez okna nie drukuje PDF (11.2026)
 if not os.path.exists(EDGE):
     EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-WORKERS = 6
+WORKERS = 3          # 22.12.2026: przy 6 naraz serwer podglądu gubił obrazy (na stronę trafiły 54 karty z brakami)
+PROBY = 4            # tyle razy karta jest drukowana, aż szablon zgłosi komplet zdjęć
 
 
 def refs_all():
@@ -35,27 +36,32 @@ def pdf_path(ref):
 
 
 def one(ref):
-    prof = tempfile.mkdtemp(prefix="edge-karta-")
-    try:
-        out = pdf_path(ref)
-        if os.path.exists(out):
-            os.remove(out)                                 # stary plik nie może „udawać” nowego, gdy serwer nie odpowiada
-        cmd =[EDGE, "--headless=new", "--disable-gpu", "--no-first-run", "--disable-extensions", "--user-data-dir=" + prof,
-               "--virtual-time-budget=15000", "--no-pdf-header-footer", "--print-to-pdf=" + out, BASE + ref]
-        subprocess.run(cmd, capture_output=True, timeout=120)
-        if not os.path.exists(out):
-            return ref, False
-        import fitz                                        # odchudzenie: zdjęcia do 180 dpi, podzbiór fontów
-        d = fitz.open(out)
-        d.set_metadata({"title": "Karta produktu %s" % ref, "author": "SCHEDPOL Sp. z o.o.", "subject": "Karta produktu dla projektantów — oferta w Castoramie"})
-        d.rewrite_images(dpi_threshold=170, dpi_target=150, quality=78)
-        d.subset_fonts()
-        tmp = out + ".tmp"
-        d.ez_save(tmp); d.close()
-        os.replace(tmp, out)
-        return ref, True
-    finally:
-        shutil.rmtree(prof, ignore_errors=True)
+    """Karta powstaje obok (plik .tmp) i zastępuje starą dopiero, gdy szablon zgłosi komplet zdjęć: tytuł „zdjecia n/n” (karta.js, druk=1)."""
+    import fitz
+    out = pdf_path(ref)
+    for proba in range(PROBY):
+        prof = tempfile.mkdtemp(prefix="edge-karta-")
+        raw = os.path.join(prof, "karta.pdf")
+        try:
+            cmd = [EDGE, "--headless=new", "--disable-gpu", "--no-first-run", "--disable-extensions", "--user-data-dir=" + prof,
+                   "--virtual-time-budget=15000", "--no-pdf-header-footer", "--print-to-pdf=" + raw, BASE + ref]
+            subprocess.run(cmd, capture_output=True, timeout=120)
+            if not os.path.exists(raw):
+                continue
+            d = fitz.open(raw)
+            m = re.search(r"zdjecia (\d+)/(\d+)", (d.metadata or {}).get("title") or "")
+            if not m or m.group(1) != m.group(2) or int(m.group(2)) < 2 or ref not in d[0].get_text():
+                d.close(); continue
+            d.set_metadata({"title": "Karta produktu %s" % ref, "author": "SCHEDPOL Sp. z o.o.", "subject": "Karta produktu dla projektantów — oferta w Castoramie"})
+            d.rewrite_images(dpi_threshold=170, dpi_target=150, quality=78)      # odchudzenie: zdjęcia do 150 dpi, podzbiór fontów
+            d.subset_fonts()
+            tmp = out + ".tmp"
+            d.ez_save(tmp); d.close()
+            os.replace(tmp, out)
+            return ref, True
+        finally:
+            shutil.rmtree(prof, ignore_errors=True)
+    return ref, False
 
 
 def kontrola(refs):
@@ -74,6 +80,8 @@ def kontrola(refs):
         if d.page_count != 1: bad.append((r, "%d stron" % d.page_count))
         if abs(w - 210) > 1 or abs(h - 297) > 1: bad.append((r, "format %.0f×%.0f" % (w, h)))
         if not all("Roboto" in f for f in fonts): bad.append((r, "fonty: %s" % ", ".join(sorted(fonts))))
+        T = " ".join(txt.split())                        # teksty zastępcze (alt) widoczne na karcie = obraz się nie wczytał
+        if "Znak gwarancji" in T or re.search(r"Rysunek techniczny [A-ZŁŚŻ][a-ząćęłńóśźż]+ ", T): bad.append((r, "brak obrazu (widać tekst zastępczy)"))
         if r not in txt: bad.append((r, "brak nr ref. w warstwie tekstowej"))
         # packshot (~94 mm przy 150 dpi ≈ 550 px) musi być w PDF; same ikonki (14–240 px) znaczą, że zdjęcia nie zdążyły się wczytać
         # (zdarza się przy generowaniu wielu kart naraz — 11.2026 na stronę trafiło 9 kart bez obrazków, a stara kontrola ich nie złapała)
