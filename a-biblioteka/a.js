@@ -811,7 +811,7 @@
     { l: 'Dropshipping od 1 produktu · realizacja do 4 dni', v: '+45 zł', u: 'netto dopłaty', i: 'truck' }   // 26.11: bez minimum zakupowego
   ];
   /* doradca techniczny — dane ze schedpol.pl/kontakt (sprawdzone 19.11.2026) */
-  const TECH = { n: 'Maciej Naskręt', role: 'Doradca techniczny — klient indywidualny i inwestycje', tel: '502 356 267', mail: 'doradcatechniczny@schedpol.pl' };
+  const TECH = { n: 'Doradca techniczny', role: 'Klient indywidualny i inwestycje', tel: '502 356 267', mail: 'doradcatechniczny@schedpol.pl' };
   const BOK_AREA = { '1': 'Polska zachodnia', '2': 'Polska wschodnia i północna', '3': 'Polska południowa' };
   function bokMapSVG(k) {
     const m = SP.bokMap; if (!m) return '';

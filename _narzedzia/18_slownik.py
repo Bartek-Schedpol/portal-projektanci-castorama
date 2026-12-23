@@ -88,7 +88,8 @@ BOK {n} · Południe | Customer Service {n} · South | Serviciul Clienți {n} ·
 Polska zachodnia | Western Poland | Polonia de vest
 Polska wschodnia i północna | Eastern and northern Poland | Polonia de est și de nord
 Polska południowa | Southern Poland | Polonia de sud
-Doradca techniczny — klient indywidualny i inwestycje | Technical advisor — private customers and projects | Consultant tehnic — clienți individuali și investiții
+Doradca techniczny | Technical advisor | Consultant tehnic
+Klient indywidualny i inwestycje | Private customers and projects | Clienți individuali și investiții
 Regiony Biura Obsługi Klienta | Customer Service regions | Regiunile Serviciului Clienți
 Brodzik Schedpol Balans w aranżacji łazienki | Schedpol Balans shower tray in a bathroom setting | Cădiță de duș Schedpol Balans într-un decor de baie
 Zamówienie przez BOK | Order via Customer Service | Comandă prin Serviciul Clienți
